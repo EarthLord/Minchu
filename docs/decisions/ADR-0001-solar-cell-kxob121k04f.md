@@ -44,7 +44,7 @@ a later version. Reasons:
   IADC pin.
 - Vmpp/VOC ≈ 81 % sets the harvester's MPPT ratio to 80 % (ADR-0003).
 - Assembly needs MSL 3 handling and low-temperature paste. Details are in
-  [DESIGN-NOTES item 1](../../hardware/earring-flex/DESIGN-NOTES.md).
+  [DESIGN-NOTES item 1](../../hardware/DESIGN-NOTES.md).
 
 ## Evidence
 

@@ -1,7 +1,7 @@
 # Board support: earring flex
 
 Firmware rules that come from the hardware design. Source and full detail:
-[hardware/earring-flex/DESIGN-NOTES.md](../../../hardware/earring-flex/DESIGN-NOTES.md)
+[hardware/DESIGN-NOTES.md](../../../hardware/DESIGN-NOTES.md)
 (item numbers in brackets). The pin plan there is *proposed* until the schematic is final.
 
 ## Power

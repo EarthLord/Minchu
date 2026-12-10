@@ -40,5 +40,5 @@ right above the solar cell.
 | Know what the design must achieve | [requirements.md](requirements.md) |
 | Understand why each part was chosen | [decisions/](decisions/) |
 | See the energy maths | [power-budget.md](power-budget.md) |
-| See the detailed circuit choices for the earring board | [../hardware/earring-flex/DESIGN-NOTES.md](../hardware/earring-flex/DESIGN-NOTES.md) |
+| See the detailed circuit choices for both boards | [../hardware/DESIGN-NOTES.md](../hardware/DESIGN-NOTES.md) |
 | Find datasheets | [references.md](references.md) |

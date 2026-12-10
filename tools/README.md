@@ -4,7 +4,7 @@ Software that runs on a PC or phone, not on the earring. Planned:
 
 | Tool | Purpose |
 |---|---|
-| `power-logger/` | Captures INA228 data from the eval board to CSV |
+| `power-logger/` | Reads the eval board's INA228s through a USB–I²C adapter and logs them to CSV |
 | `analysis/` | Shared plotting and analysis scripts used by validation reports |
 | `web-config/` | Web Bluetooth page for setting glitter patterns from a phone |
 

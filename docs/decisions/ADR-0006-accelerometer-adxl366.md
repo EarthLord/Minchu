@@ -37,7 +37,7 @@ detection and step detection on-chip.
 - There is no interrupt hold-off register. To limit glitter triggers to, say, one per 2 s, use loop
   mode with autosleep (TIME_INACT) and route the AWAKE state to an interrupt pin as a level signal.
 - Must sit on a stiffened, non-flexing part of the flex, or bending will cause false triggers.
-- Pins and decoupling: [DESIGN-NOTES item 4](../../hardware/earring-flex/DESIGN-NOTES.md).
+- Pins and decoupling: [DESIGN-NOTES item 4](../../hardware/DESIGN-NOTES.md).
 
 ## Evidence
 

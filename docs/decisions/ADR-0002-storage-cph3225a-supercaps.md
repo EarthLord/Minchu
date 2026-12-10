@@ -48,5 +48,5 @@ Another reason for choosing the supercap is the shipping restriction of Lithium 
 ## Evidence
 
 - Datasheet: see [references.md](../references.md).
-- Design details: [DESIGN-NOTES item 2](../../hardware/earring-flex/DESIGN-NOTES.md).
+- Design details: [DESIGN-NOTES item 2](../../hardware/DESIGN-NOTES.md).
 - To measure: leakage, refill time, real runtime.

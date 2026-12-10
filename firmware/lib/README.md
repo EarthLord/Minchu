@@ -8,4 +8,3 @@ Code used by more than one app. Planned modules (create each folder when its cod
 | `glitter/` | LED pattern engine: low-duty-cycle pulses, timed from low-energy peripherals |
 | `energy/` | Supercap voltage, light detection, AEM10330 status, brown-out policy |
 | `ble_config/` | GATT service for pattern settings and charge level |
-| `ina228/` | Current/charge monitor driver (eval board only) |

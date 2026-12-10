@@ -56,7 +56,7 @@ Use the EFR32BG27C140F768IM32-B, powered directly from the 1.79 V rail with no L
   plan (LEDs and accelerometer interrupts on ports A/B).
 - 38.4 MHz HFXO crystal is still needed for the radio; PD00/PD01 are free for GPIO.
 - Antenna (PCB trace or chip) is still TBD; poor efficiency is accepted.
-- Full decoupling, clocks, debug and pin plan: [DESIGN-NOTES item 5](../../hardware/earring-flex/DESIGN-NOTES.md).
+- Full decoupling, clocks, debug and pin plan: [DESIGN-NOTES item 5](../../hardware/DESIGN-NOTES.md).
 
 ## Evidence
 

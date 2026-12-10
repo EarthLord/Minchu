@@ -1,30 +1,35 @@
-# Earring flex board: design notes (v1)
+# Circuit design notes (v1)
 
-> **Temporary home.** These notes come from the original design brief. As each schematic sheet is
-> drawn, move its notes into a text box on that sheet and delete them here. When this file is
-> empty, delete it.
+> **Shared by both boards.** These notes describe the circuit common to the
+> [eval board](eval-rigid/README.md) and the [earring](earring-flex/README.md). Lines marked
+> **Eval board:** or **Earring:** apply to that board only.
 >
-> Why each part was chosen, and what was rejected: [docs/decisions/](../../docs/decisions/).
-> Datasheet file names below refer to [docs/references.md](../../docs/references.md).
+> **Temporary home.** These notes come from the original design brief. The eval board is drawn
+> first: as each of its schematic sheets is drawn, move the matching notes into a text box on that
+> sheet, and save the sheet as a design block in [lib/blocks/](lib/blocks/) so the earring can
+> reuse it. Delete each note here once it has moved. When this file is empty, delete it.
+>
+> **Eval board first.** The eval board is built and tested before the earring. Every "for later"
+> option below (DNP footprints, strap resistor pairs, spare supercap footprints, series resistor
+> positions) goes on the eval board. The earring board then carries only what eval testing shows
+> is needed, to save space. The exception is the antenna tuning π-pad, which has to be on the
+> earring because the antenna depends on the earring's own layout.
+>
+> Why each part was chosen, and what was rejected: [docs/decisions/](../docs/decisions/).
+> Datasheet file names below refer to [docs/references.md](../docs/references.md).
 > Items marked *(proposed)* are not final.
->
-> **Eval board first.** The [eval board](../eval-rigid/README.md) is built and tested before the
-> earring. Every "for later" option below (DNP footprints, strap resistor pairs, spare supercap
-> footprints, 0 Ω positions) goes on the eval board. The earring board then carries only what eval
-> testing shows is needed, to save space. The exception is the antenna tuning π-pad, which has to
-> be on the earring because the antenna depends on the earring's own layout.
 
 | Item | Decision record |
 |---|---|
-| 1. Solar cell | [ADR-0001](../../docs/decisions/ADR-0001-solar-cell-kxob121k04f.md) |
-| 2. Storage | [ADR-0002](../../docs/decisions/ADR-0002-storage-cph3225a-supercaps.md) |
-| 3. Harvester PMIC | [ADR-0003](../../docs/decisions/ADR-0003-harvester-aem10330.md), [ADR-0004](../../docs/decisions/ADR-0004-single-1v79-rail.md) |
-| 4. Accelerometer | [ADR-0006](../../docs/decisions/ADR-0006-accelerometer-adxl366.md) |
-| 5. BLE SoC | [ADR-0005](../../docs/decisions/ADR-0005-mcu-efr32bg27.md), [ADR-0004](../../docs/decisions/ADR-0004-single-1v79-rail.md) |
-| 6. LEDs | [ADR-0007](../../docs/decisions/ADR-0007-led-qblp655r-red.md) |
+| 1. Solar cell | [ADR-0001](../docs/decisions/ADR-0001-solar-cell-kxob121k04f.md) |
+| 2. Storage | [ADR-0002](../docs/decisions/ADR-0002-storage-cph3225a-supercaps.md) |
+| 3. Harvester PMIC | [ADR-0003](../docs/decisions/ADR-0003-harvester-aem10330.md), [ADR-0004](../docs/decisions/ADR-0004-single-1v79-rail.md) |
+| 4. Accelerometer | [ADR-0006](../docs/decisions/ADR-0006-accelerometer-adxl366.md) |
+| 5. BLE SoC | [ADR-0005](../docs/decisions/ADR-0005-mcu-efr32bg27.md), [ADR-0004](../docs/decisions/ADR-0004-single-1v79-rail.md) |
+| 6. LEDs | [ADR-0007](../docs/decisions/ADR-0007-led-qblp655r-red.md) |
 
 Firmware-relevant rules from these notes are collected in
-[firmware/boards/earring_flex/README.md](../../firmware/boards/earring_flex/README.md).
+[firmware/boards/earring_flex/README.md](../firmware/boards/earring_flex/README.md).
 
 1. **Solar cell: ANYSOLAR KXOB121K04F** (`KXOB121K04F-DATASHEET.pdf`)
    - Accepted for v1 even though it makes a large earring: 23 × 25 × 1.8 (±0.3) mm, 2.0 g.
@@ -33,25 +38,49 @@ Firmware-relevant rules from these notes are collected in
      Vmpp/VOC ≈ 81 %, so the harvester MPPT ratio is set to 80 % (item 3).
    - VOC (2.76 V) is above the 1.8 V I/O rail, so the cell must never connect directly to a GPIO or IADC pin.
    - Pads are on the back of the cell. It covers its whole 23 × 25 mm footprint, so no parts can sit
-     under it on the same side. Put it on the outward-facing flap of the folded flex.
+     under it on the same side.
+   - **Earring:** put it on the outward-facing flap of the folded flex, rotated 45° (ADR-0001).
    - Assembly: MSL 3 (bake per J-STD-033C if the bag is open). The vendor recommends **low-temperature
      Sn42/Bi58 paste with a 220 °C peak**, or hand soldering (5 s, < 400 °C).
 
-2. **Storage: Seiko CPH3225A-2K chip supercapacitor**, three in parallel, may change (`rev05-CPHCPM.pdf`)
+2. **Storage: Seiko CPH3225A-2K chip supercapacitor**, N in parallel (`rev05-CPHCPM.pdf`)
    - 11 mF, 3.3 V max use voltage, ESR 160 Ω (AC, discharged), 3.2 × 2.5 × 0.9 mm, operating
      −20 to +60 °C, reflowable (no more than 2 reflow passes).
    - Parallel only, all cells on the AEM10330 STO pin. No series stacking (BAL pin to GND).
    - Energy per cap, the 2-hour cap count and the refill estimate are in
-     [docs/power-budget.md](../../docs/power-budget.md).
-   - Lay out footprints for the expected maximum (e.g. 6) and populate as needed.
-   - Each cap's 160 Ω ESR cannot supply BLE radio peaks (≈ 5–10 mA on the rail) at low VSTO. Add a
-     low-leakage bulk MLCC of ≥ 100 µF effective on STO, next to the AEM10330, to carry the peaks.
-     It also filters switching ripple: Seiko warns that ripple charging degrades the cap.
-     *(proposed)*
+     [docs/power-budget.md](../docs/power-budget.md).
+   - **Eval board:** 11 caps: 1 wired directly to STO and 10 through DIP switches. Set the cap count
+     with the bank discharged, or with all caps at the same voltage: switching a discharged cap into
+     a charged bank shares charge and loses energy mid-test (the 160 Ω ESR keeps the inrush safe).
+   - **Eval board:** a jumper connects a 10 Ω resistor across the bank to drain it between tests.
+     - Close every DIP switch while draining; caps that are switched out keep their charge.
+     - Worst case (11 caps at 2.95 V) is ≈ 0.53 J. With the caps' combined ESR (≈ 15 Ω) in series,
+       the resistor sees ≈ 0.15 W at first; the bulk MLCC adds a brief higher spike. Use a 1206 or
+       larger, pulse-rated resistor.
+     - Expect ≈ 10 s to drain (time constant ≈ 3 s), longer if the caps' DC resistance is above
+       their 160 Ω AC ESR.
+     - Leave the jumper open in normal use.
+   - **Earring:** only the cap count that testing shows is needed.
+   - BLE only runs while the cell is harvesting strongly, never from storage alone (ADR-0002). Radio
+     bursts still pass through STO, because the AEM10330 refills LOAD from STO in short pulses. With
+     160 Ω ESR per cap, those pulses could pull the STO pin below the 1.0 V cut-off when the caps are
+     low. Add a low-leakage bulk MLCC of ≥ 100 µF effective at the STO pin, next to the AEM10330, to
+     carry the bursts. It also filters switching ripple: Seiko warns that ripple charging degrades
+     the cap. *(proposed)*
+   - **Eval board:** put the STO current-sense shunt (INA228) between the supercap bank and the STO
+     pin, with the bulk MLCC on the pin side. The MLCC then serves the bursts and the shunt sees the
+     bank's averaged current.
 
 3. **Energy harvesting PMIC: e-peas AEM10330** (`DS-AEM10330.pdf`, QFN-40 5 × 5 mm, MSL 1)
    - SRC = solar cell. STO = supercap bank (item 2). LOAD = the single system rail for BG27, ADXL366
      and LEDs.
+   - **Eval board, SRC input:** a jumper selects the solar cell or an external bench-supply header.
+     The external input has a series-resistor footprint (value TBD) so a stiff supply behaves more
+     like a cell to the MPPT. An INA228 measures source current and voltage between this selection
+     and the SRC pin.
+   - **Eval board, straps:** LOAD_CFG and STO_CFG on DIP switches. Check in the datasheet whether
+     the AEM10330 reads them only at start-up; if so, reset or power-cycle it after each change.
+     The custom-mode resistors (below) stay off the switches.
    - **LOAD_CFG[1:0] = H L → VLOAD,TYP = 1.79 V** (MIN 1.64 / MID 1.75 / MAX 1.82 V). The output
      supplies 30 mA in low-power mode.
    - **STO_CFG[3:0] = L H L H → single-cell supercapacitor preset: VOVCH 2.95 V, VCHRDY 1.20 V,
@@ -65,7 +94,8 @@ Firmware-relevant rules from these notes are collected in
        ≈ 20 % more energy per cap.
      - Switching to custom mode also needs STO_CFG = L H H H. Strap STO_CFG[1] with
        0 Ω-to-VINT / 0 Ω-to-GND footprint pairs so the mode can be changed by moving resistors.
-     - Keep these high-impedance nodes short and away from LIN/LOUT.
+     - Keep these high-impedance nodes short and away from LIN/LOUT. **Eval board:** no DIP
+       switches on these nodes.
    - Other configuration :
      - R_MPP = H L L (80 %).
      - T_MPP = L H (70.8 ms wait / 4.5 s period).
@@ -83,12 +113,16 @@ Firmware-relevant rules from these notes are collected in
      - CLOAD 47 µF (≥ 13 µF).
      - Layout: short LIN/LOUT with no ground pour under the inductor, and caps tight to the pins.
    - **Status pins:** ST_LOAD, ST_STO, ST_STO_RDY and ST_STO_OVDIS swing to VLOAD and may go straight to
-     GPIOs.
+     GPIOs. **Eval board:** test points on every AEM10330 output (status pins, SRC, STO, LOAD).
    - **Sensing for the BLE / charge-level feature**:
      - Supercap level: VSTO → high-value divider (≥ 10 MΩ total, ratio so 2.95 V reads < 1.7 V) →
        IADC pin, with ~100 nF at the ADC node. Leakage ≈ 0.15 µA.
      - Strong-light detection: SRC → high-value divider (≥ 10 MΩ total, ratio so 2.9 V reads < 1.7 V)
        → IADC pin. It is fed by the cell, so it draws nothing from storage in the dark.
+     - **Open question:** multi-megaohm dividers can drift with humidity and sweat, which is one
+       reason the AEM10330's pin straps were preferred over resistor strings. Alternatives: a
+       low-value divider switched on by a GPIO only while measuring, or the AEM10330 status pins.
+       **Eval board:** fit both the high-value and the GPIO-switched dividers and compare.
 
 4. **Accelerometer: ADI ADXL366** (`adxl366.pdf`, 12-terminal LGA 2.2 × 2.3 × 0.87 mm)
    - **VS and VDDIO both on the AEM10330 1.79 V rail** (part range 1.1–3.6 V). Resistance between VS and
@@ -143,36 +177,47 @@ Firmware-relevant rules from these notes are collected in
    - **Antenna: PCB trace or chip antenna, TBD.** Poor efficiency is acceptable because the phone is
      held next to the earring.
      - QFN32 matching network from the datasheet: L1 2.0 nH, C1 1.6 pF, L2 3.2 nH, C2 18 pF.
-     - Add a π-pad (0 Ω + 2 × DNP) for tuning on the flex.
+     - **Earring:** add a π-pad (0 Ω + 2 × DNP) for tuning on the flex.
+     - **Eval board:** its own antenna (e.g. a chip antenna) with its own matching. Its tuning
+       doesn't carry over to the earring.
      - Copper keepout on all layers under and around the antenna.
    - EM2 low-energy rules: LETIMER/PRS outputs and EM2 wake inputs only work on **ports A and B**
      (PA00–PA06, PB00–PB02 on QFN32). PRS GPIO inputs only from EXTI 0–7.
-   - Debug: SWCLK PA01, SWDIO PA02, optional SWV PA03, RESETn, plus GND and VTARGET (= rail) test pads.
-     The debugger does not supply power. Programming needs the rail up: provide a rail test pad, and
-     confirm with e-peas whether back-feeding LOAD is allowed. Otherwise charge from light during
-     programming.
+   - Debug: SWCLK PA01, SWDIO PA02, optional SWV PA03, RESETn, plus GND and VTARGET (= rail).
+     Most debuggers only sense VTARGET as the I/O reference and don't power the board, so the rail
+     must already be up for programming.
+     - **Eval board:** standard SWD header. Power SRC from the external supply header (item 3), so
+       LOAD comes up through the AEM10330 as normal and nothing is back-fed.
+     - **Earring:** charge from light, or use a rail test pad only if e-peas confirms that
+       back-feeding LOAD is allowed.
    - Pin plan *(proposed, final at schematic)*:
      - PA05 ← ACC_INT1; PB01 ← ACC_INT2.
-     - LEDs on PA00, PA04, PA06, PB00, PB02 (+ PA03 if SWV is dropped).
+     - LEDs on PA00, PA04, PA06, PB00, PB02 (+ PA03 if SWV is dropped). **Eval board:** 3 LEDs on
+       three of these.
      - SPI on PC00–PC03.
      - ST_LOAD and ST_STO_RDY on PC04/PC05 (or one of these freed for the SRC sense).
      - EN_SLEEP on PD00; VSTO sense on PD01 (IADC is routable on all ports).
 
-6. **LEDs: QT Brightek QBLP655R-R03-S2897**, quantity TBD (`QBLP655R-R03-S2897.pdf`)
+6. **LEDs: QT Brightek QBLP655R-R03-S2897**, eval board 3, earring quantity TBD (`QBLP655R-R03-S2897.pdf`)
    - Reverse-mount 1205 (3.2 × 1.2 × 1.1 mm), AlInGaP red, λD 618 nm typ, 140° viewing angle.
    - At 3 mA: VF 1.8 typ / 2.2 max (bin 1.6–2.2 V), IV 80 typ / 41 min mcd.
    - Absolute max: IF 30 mA, VR 5 V, operating −40 to +80 °C.
-   - Mounted on the inner side of the flex, shining out through a cutout. Footprint *(from earlier
-     review)*:
+   - **Earring:** mounted on the inner side of the flex, shining out through a cutout.
+     **Eval board:** same footprint, shining through a hole in the rigid board.
+     Footprint *(from earlier review)*:
      - Rounded-square cutout 1.7 × 1.6 mm, R0.3, drawn on the outline layer (not a drill).
      - Pad inner edges ≥ 1.15 mm from LED centre (JLC flex: ≥ 0.3 mm copper-to-cutout).
      - Coverlay opening +0.1 mm around the cutout.
      - Confirm the lens base size against QT's STEP model before ordering.
      - On thin flex the lens stands ~0.7 mm proud unless a stiffener ring is added.
-   - **Each LED has a 0 Ω (0402) resistor in series.** Current is set by the LED's VF curve and the
-     GPIO's output resistance at 1.79 V: ≈ 1 mA typical, a few mA for a low-VF bin. The 0 Ω position
-     lets a current-limit resistor be fitted later, for example if the rail is raised to 2.5 V:
-     R ≈ (2.5 − 1.8) V / 3 mA ≈ 220 Ω.
-   - Driven straight from BG27 port A/B GPIOs, GPIO → 0 Ω → cathode, anode to AEM10330 1.79 V rail.
+   - Current is set by the LED's VF curve and the GPIO's output resistance at 1.79 V: ≈ 1 mA
+     typical, a few mA for a low-VF bin. If the rail is raised to 2.5 V, a current-limit resistor of
+     R ≈ (2.5 − 1.8) V / 3 mA ≈ 220 Ω is needed.
+   - **Eval board:** each LED has a 330 Ω trimmer in series, with a jumper across it to short it,
+     and a test point on the GPIO side for checking glitter waveforms. 330 Ω covers the 2.5 V
+     fallback.
+   - **Earring:** a series resistor position only if eval testing shows it's needed.
+   - Driven straight from BG27 port A/B GPIOs, GPIO → (series resistor) → cathode, anode to the
+     AEM10330 1.79 V rail.
    - Red only, because of the 1.8 V rail. Blue, green and white LEDs need ≈ 2.7–3 V and are not
      possible without changing the rail.

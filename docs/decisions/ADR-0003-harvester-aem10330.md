@@ -49,7 +49,7 @@ Settings:
   assumes ≈ 0.9 µA. At a 5–10 µA load this matters, so confirm it and measure it on the eval board.
 - Programming may need the LOAD rail back-fed. Whether that's allowed is an open question for
   e-peas.
-- All pin settings and external parts: [DESIGN-NOTES item 3](../../hardware/earring-flex/DESIGN-NOTES.md).
+- All pin settings and external parts: [DESIGN-NOTES item 3](../../hardware/DESIGN-NOTES.md).
 
 ## Evidence
 

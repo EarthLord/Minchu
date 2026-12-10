@@ -41,7 +41,7 @@ The reverse-mount package is chosen for looks, even though it is bigger than the
   Confirm the lens size against the vendor's STEP model before ordering.
 - LED duty cycle drives the energy budget: ~1 mA at 1 % duty adds 10 µA per LED
   ([power-budget.md](../power-budget.md)).
-- Footprint rules: [DESIGN-NOTES item 6](../../hardware/earring-flex/DESIGN-NOTES.md).
+- Footprint rules: [DESIGN-NOTES item 6](../../hardware/DESIGN-NOTES.md).
 
 ## Evidence
 
