@@ -1,0 +1,44 @@
+# Board support: earring flex
+
+Firmware rules that come from the hardware design. Source and full detail:
+[hardware/earring-flex/DESIGN-NOTES.md](../../../hardware/earring-flex/DESIGN-NOTES.md)
+(item numbers in brackets). The pin plan there is *proposed* until the schematic is final.
+
+## Power
+
+- The BG27 runs straight from the AEM10330's 1.79 V rail; keep the DC-DC unused unless the
+  2.5 V fallback is fitted ([ADR-0004](../../../docs/decisions/ADR-0004-single-1v79-rail.md); item 5).
+- Drive AEM10330 **EN_SLEEP** from a GPIO (proposed PD00). It has a pull-down, so it's defined while
+  the MCU is off (item 3).
+- AEM10330 status pins ST_LOAD / ST_STO_RDY go to GPIOs (proposed PC04/PC05) (item 3).
+- Supercap voltage is read on the IADC through a high-value divider (proposed PD01); a second
+  divider from the solar cell detects strong light, which is when BLE is enabled (item 3).
+- Keep BLE TX at ≤ 0 dBm (item 5).
+
+## Clocks (item 5)
+
+- 38.4 MHz HFXO is fitted. There is **no LFXO**.
+- Use the LFRCO in precision mode (recalibrated from the HFXO) while BLE is active; plain LFRCO or
+  ULFRCO otherwise.
+
+## Low-energy pin rules (item 5)
+
+- LETIMER/PRS outputs and EM2 wake inputs only work on ports A and B (PA00–PA06, PB00–PB02).
+- PRS GPIO inputs only from EXTI 0–7.
+
+## Accelerometer: ADXL366 (item 4)
+
+- **Soft-reset on every boot** (write 0x52 to SOFT_RESET). A slowly decaying rail may not meet its
+  power-on-reset condition.
+- 4-wire SPI, mode 0, 1–8 MHz, on port C (proposed PC00–PC03).
+- INT1 → PA05 (EM4WU0, EXTI 5); INT2 → PB01 (EM4WU3, EXTI 1). Push-pull, no pull resistors.
+
+## LEDs (item 6)
+
+- GPIO sinks the cathode (LED on = pin low). Proposed pins: PA00, PA04, PA06, PB00, PB02
+  (+ PA03 if SWV is dropped).
+
+## Debug (item 5)
+
+- SWCLK PA01, SWDIO PA02, optional SWV PA03, RESETn. The debugger does not power the board: the rail
+  must be up (charged by light or supplied at the rail test pad).

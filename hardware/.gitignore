@@ -1,0 +1,16 @@
+# KiCad per-user state, caches and backups
+*.kicad_prl
+*-backups/
+fp-info-cache
+*.lck
+~*.lck
+_autosave-*
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.sch-bak
+
+# Generated fabrication output. CI builds these and attaches them to releases.
+fab/
+gerbers/
+*.zip

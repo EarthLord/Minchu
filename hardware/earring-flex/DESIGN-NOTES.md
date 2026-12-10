@@ -1,0 +1,172 @@
+# Earring flex board: design notes (v1)
+
+> **Temporary home.** These notes come from the original design brief. As each schematic sheet is
+> drawn, move its notes into a text box on that sheet and delete them here. When this file is
+> empty, delete it.
+>
+> Why each part was chosen, and what was rejected: [docs/decisions/](../../docs/decisions/).
+> Datasheet file names below refer to [docs/references.md](../../docs/references.md).
+> Items marked *(proposed)* are not final.
+
+| Item | Decision record |
+|---|---|
+| 1. Solar cell | [ADR-0001](../../docs/decisions/ADR-0001-solar-cell-kxob121k04f.md) |
+| 2. Storage | [ADR-0002](../../docs/decisions/ADR-0002-storage-cph3225a-supercaps.md) |
+| 3. Harvester PMIC | [ADR-0003](../../docs/decisions/ADR-0003-harvester-aem10330.md), [ADR-0004](../../docs/decisions/ADR-0004-single-1v79-rail.md) |
+| 4. Accelerometer | [ADR-0006](../../docs/decisions/ADR-0006-accelerometer-adxl366.md) |
+| 5. BLE SoC | [ADR-0005](../../docs/decisions/ADR-0005-mcu-efr32bg27.md), [ADR-0004](../../docs/decisions/ADR-0004-single-1v79-rail.md) |
+| 6. LEDs | [ADR-0007](../../docs/decisions/ADR-0007-led-qblp655r-red.md) |
+
+Firmware-relevant rules from these notes are collected in
+[firmware/boards/earring_flex/README.md](../../firmware/boards/earring_flex/README.md).
+
+1. **Solar cell: ANYSOLAR KXOB121K04F** (`KXOB121K04F-DATASHEET.pdf`)
+   - Accepted for v1 even though it makes a large earring: 23 × 25 × 1.8 (±0.3) mm, 2.0 g.
+     A smaller cell can follow in a later version.
+   - Electrical (1 sun, 25 °C): VOC 2.76 V, ISC 50.2 mA, Vmpp 2.23 V, Impp 47.2 mA, Pmpp 105.3 mW.
+     Vmpp/VOC ≈ 81 %, so the harvester MPPT ratio is set to 80 % (item 3).
+   - VOC (2.76 V) is above the 1.8 V I/O rail, so the cell must never connect directly to a GPIO or IADC pin.
+   - Pads are on the back of the cell. It covers its whole 23 × 25 mm footprint, so no parts can sit
+     under it on the same side. Put it on the outward-facing flap of the folded flex.
+   - Assembly: MSL 3 (bake per J-STD-033C if the bag is open). The vendor recommends **low-temperature
+     Sn42/Bi58 paste with a 220 °C peak**, or hand soldering (5 s, < 400 °C).
+
+2. **Storage: Seiko CPH3225A-2K chip supercapacitor**, three in parallel, may change (`rev05-CPHCPM.pdf`)
+   - 11 mF, 3.3 V max use voltage, ESR 160 Ω (AC, discharged), 3.2 × 2.5 × 0.9 mm, operating
+     −20 to +60 °C, reflowable (no more than 2 reflow passes).
+   - Parallel only, all cells on the AEM10330 STO pin. No series stacking (BAL pin to GND).
+   - Energy per cap, the 2-hour cap count and the refill estimate are in
+     [docs/power-budget.md](../../docs/power-budget.md).
+   - Lay out footprints for the expected maximum (e.g. 6) and populate as needed.
+   - Each cap's 160 Ω ESR cannot supply BLE radio peaks (≈ 5–10 mA on the rail) at low VSTO. Add a
+     low-leakage bulk MLCC of ≥ 100 µF effective on STO, next to the AEM10330, to carry the peaks.
+     It also filters switching ripple: Seiko warns that ripple charging degrades the cap.
+     *(proposed)*
+
+3. **Energy harvesting PMIC: e-peas AEM10330** (`DS-AEM10330.pdf`, QFN-40 5 × 5 mm, MSL 1)
+   - SRC = solar cell. STO = supercap bank (item 2). LOAD = the single system rail for BG27, ADXL366
+     and LEDs.
+   - **LOAD_CFG[1:0] = H L → VLOAD,TYP = 1.79 V** (MIN 1.64 / MID 1.75 / MAX 1.82 V). The output
+     supplies 30 mA in low-power mode.
+   - **STO_CFG[3:0] = L H L H → single-cell supercapacitor preset: VOVCH 2.95 V, VCHRDY 1.20 V,
+     VOVDIS 1.00 V.** This keeps the cap well under its 3.3 V rating, and lower charge voltage also
+     slows ageing.
+   - **Custom-mode resistors R1–R4** (VSTO → STO_OVDIS → STO_RDY → STO_OVCH → GND) are placed in the
+     layout, all **DNP**. Unused custom pins are left floating, as the datasheet requires.
+     - Values follow the datasheet equations: RT = R1 + R2 + R3 + R4, 1 MΩ ≤ RT ≤ 100 MΩ,
+       VOVDIS ≥ 1 V.
+     - Example for later use: VOVCH 3.2 V, VCHRDY 1.25 V, VOVDIS 1.05 V at RT ≈ 40 MΩ. This gives
+       ≈ 20 % more energy per cap.
+     - Switching to custom mode also needs STO_CFG = L H H H. Strap STO_CFG[1] with
+       0 Ω-to-VINT / 0 Ω-to-GND footprint pairs so the mode can be changed by moving resistors.
+     - Keep these high-impedance nodes short and away from LIN/LOUT.
+   - Other configuration :
+     - R_MPP = H L L (80 %).
+     - T_MPP = L H (70.8 ms wait / 4.5 s period).
+     - EN_HP = L (low-power mode).
+     - EN_STO_FT = GND: VOC is far below 5 V, so feed-through is never used.
+     - EN_STO_CH = LOAD.
+     - BAL = GND; ZMPP and CS_IN floating.
+     - STO_PRIO: H (storage first) by default, decided at the schematic stage.
+     - EN_SLEEP: driven by a BG27 GPIO, with a ≥ 1 MΩ pull-down so it is defined while the MCU is
+       off. It cannot float.
+   - External parts:
+     - LDCDC 10 µH (≥ 1 A peak, ≥ 10 MHz SRF, low DCR).
+     - CSRC 22 µF (≥ 13 µF after derating).
+     - CINT 10 µF (≥ 5 µF).
+     - CLOAD 47 µF (≥ 13 µF).
+     - Layout: short LIN/LOUT with no ground pour under the inductor, and caps tight to the pins.
+   - **Status pins:** ST_LOAD, ST_STO, ST_STO_RDY and ST_STO_OVDIS swing to VLOAD and may go straight to
+     GPIOs.
+   - **Sensing for the BLE / charge-level feature**:
+     - Supercap level: VSTO → high-value divider (≥ 10 MΩ total, ratio so 2.95 V reads < 1.7 V) →
+       IADC pin, with ~100 nF at the ADC node. Leakage ≈ 0.15 µA.
+     - Strong-light detection: SRC → high-value divider (≥ 10 MΩ total, ratio so 2.9 V reads < 1.7 V)
+       → IADC pin. It is fed by the cell, so it draws nothing from storage in the dark.
+
+4. **Accelerometer: ADI ADXL366** (`adxl366.pdf`, 12-terminal LGA 2.2 × 2.3 × 0.87 mm)
+   - **VS and VDDIO both on the AEM10330 1.79 V rail** (part range 1.1–3.6 V). Resistance between VS and
+     VDDIO must be ≤ 10 Ω.
+   - Decoupling: 0.1 µF on VS, 0.1 µF on VDDIO, and **0.2 µF (use 0.22 µF) on VREG_OUT**. The last
+     one is required.
+   - ADC_IN: unconnected or to GND.
+   - **INT1 and INT2 both go to EM4WU-capable pins** on the BG27 QFN32. Use the two that are also on
+     ports A/B, so the same signals can feed PRS/LETIMER in EM2:
+     - **INT1 → PA05 (GPIO.EM4WU0, EXTI 5)**
+     - **INT2 → PB01 (GPIO.EM4WU3, EXTI 1)**
+     - The other QFN32 EM4WU pins, PC00 (EM4WU6) and PC05 (EM4WU7), are on port C and are not
+       EM2/PRS-capable.
+     - INT pins are push-pull with bus keepers, so no pull resistors are needed.
+   - Interface: **SPI, 4-wire**, mode 0, 1–8 MHz, on port C pins.
+     I²C is the fallback if pins run short.
+   - Power-on reset: VS must fall below VRESET for ≥ 300 ms before power returns, which a slowly
+     decaying LOAD rail may not guarantee. Firmware must issue a soft reset (0x52 → SOFT_RESET) on
+     every MCU boot.
+   - Wake-up mode ≈ 191 nA; step counter +120 nA.
+   - Mount on a stiffened, non-flexing section so board bending does not cause false triggers.
+
+5. **BLE SoC: Silicon Labs EFR32BG27C140F768IM32-B** (`efr32bg27-datasheet.pdf`, `efr32xg27-rm.pdf`, `an0002.2-...pdf`)
+   - QFN32 4 × 4 mm, 0.4 mm pitch. Buck variant, 8 dBm max TX, 768 kB flash / 64 kB RAM, 18 GPIO.
+   - **Powered directly from the AEM10330 1.79 V rail, DC-DC not used:**
+     - DVDD shorted to VREGVDD, VREGSW left floating, VREGVSS to GND.
+     - AVDD, IOVDD, RFVDD and PAVDD on the same rail.
+     - Datasheet minimum in this mode is **1.71 V** on DVDD, AVDD, IOVDD, RFVDD and PAVDD. The
+       AEM10330 normally holds 1.75–1.82 V, but its VLOAD,MIN is 1.64 V, so the margin is only
+       ~40 mV. Verify on the bench under radio peaks. The fallback is LOAD_CFG = L H (2.50 V) with
+       the BG27 buck DC-DC in regulation (VREGVDD ≥ 2.2 V); that needs the buck inductor footprint
+       on VREGSW. *(proposed: lay out both a 0 Ω DVDD–VREGVDD link (fitted now) and a 2.2 µH VREGSW → DVDD
+       inductor (DNP). Fit one or the other, never both: the buck must not have DVDD tied to its
+       input.)*
+   - Decoupling per AN0002.2:
+     - VREGVDD/DVDD: 10 µF + 0.1 µF.
+     - DECOUPLE: 1 µF (X7R/X8L, ≤ 2.75 µF incl. tolerance), + optional 0.1 µF.
+     - AVDD: 1 µF + 10 nF.
+     - IOVDD: 1 µF + 0.1 µF.
+     - RFVDD and PAVDD: each ferrite + 1.0 µF + 100 nF + 120 pF.
+   - **Clocks:**
+     - **38.4 MHz HFXO crystal fitted**: ±50 ppm over temperature and ageing, ESR ≤ 60 Ω, CL ≈ 10 pF.
+       On-chip tuning caps, so no external load caps. HFXO pins are limited to 1.4 V.
+     - **No LFXO.** Low-frequency timing comes from the LFRCO. Its precision mode (±500 ppm,
+       recalibrated from the HFXO) is used when BLE is active; plain LFRCO or ULFRCO otherwise.
+     - PD00/PD01 are freed for GPIO.
+   - Expected current at 1.8 V, DC-DC off:
+     - EM2: ≈ 2.2 µA (full RAM, RTC on LFRCO).
+     - EM4: ≈ 0.14 µA.
+     - Radio: roughly 5–7 mA when active (estimate scaled from the 3 V buck figures). Keep TX at
+       ≤ 0 dBm.
+   - **Antenna: PCB trace or chip antenna, TBD.** Poor efficiency is acceptable because the phone is
+     held next to the earring.
+     - QFN32 matching network from the datasheet: L1 2.0 nH, C1 1.6 pF, L2 3.2 nH, C2 18 pF.
+     - Add a π-pad (0 Ω + 2 × DNP) for tuning on the flex.
+     - Copper keepout on all layers under and around the antenna.
+   - EM2 low-energy rules: LETIMER/PRS outputs and EM2 wake inputs only work on **ports A and B**
+     (PA00–PA06, PB00–PB02 on QFN32). PRS GPIO inputs only from EXTI 0–7.
+   - Debug: SWCLK PA01, SWDIO PA02, optional SWV PA03, RESETn, plus GND and VTARGET (= rail) test pads.
+     The debugger does not supply power. Programming needs the rail up: provide a rail test pad, and
+     confirm with e-peas whether back-feeding LOAD is allowed. Otherwise charge from light during
+     programming.
+   - Pin plan *(proposed, final at schematic)*:
+     - PA05 ← ACC_INT1; PB01 ← ACC_INT2.
+     - LEDs on PA00, PA04, PA06, PB00, PB02 (+ PA03 if SWV is dropped).
+     - SPI on PC00–PC03.
+     - ST_LOAD and ST_STO_RDY on PC04/PC05 (or one of these freed for the SRC sense).
+     - EN_SLEEP on PD00; VSTO sense on PD01 (IADC is routable on all ports).
+
+6. **LEDs: QT Brightek QBLP655R-R03-S2897**, quantity TBD (`QBLP655R-R03-S2897.pdf`)
+   - Reverse-mount 1205 (3.2 × 1.2 × 1.1 mm), AlInGaP red, λD 618 nm typ, 140° viewing angle.
+   - At 3 mA: VF 1.8 typ / 2.2 max (bin 1.6–2.2 V), IV 80 typ / 41 min mcd.
+   - Absolute max: IF 30 mA, VR 5 V, operating −40 to +80 °C.
+   - Mounted on the inner side of the flex, shining out through a cutout. Footprint *(from earlier
+     review)*:
+     - Rounded-square cutout 1.7 × 1.6 mm, R0.3, drawn on the outline layer (not a drill).
+     - Pad inner edges ≥ 1.15 mm from LED centre (JLC flex: ≥ 0.3 mm copper-to-cutout).
+     - Coverlay opening +0.1 mm around the cutout.
+     - Confirm the lens base size against QT's STEP model before ordering.
+     - On thin flex the lens stands ~0.7 mm proud unless a stiffener ring is added.
+   - **Each LED has a 0 Ω (0402) resistor in series.** Current is set by the LED's VF curve and the
+     GPIO's output resistance at 1.79 V: ≈ 1 mA typical, a few mA for a low-VF bin. The 0 Ω position
+     lets a current-limit resistor be fitted later, for example if the rail is raised to 2.5 V:
+     R ≈ (2.5 − 1.8) V / 3 mA ≈ 220 Ω.
+   - Driven straight from BG27 port A/B GPIOs, GPIO → 0 Ω → cathode, anode to AEM10330 1.79 V rail.
+   - Red only, because of the 1.8 V rail. Blue, green and white LEDs need ≈ 2.7–3 V and are not
+     possible without changing the rail.

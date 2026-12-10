@@ -1,0 +1,22 @@
+# Build output
+build/
+cmake_gcc/
+*.s37
+*.hex
+*.bin
+*.map
+*.axf
+*.elf
+*.o
+*.d
+
+# Simplicity Studio / slc generated files (regenerated from the .slcp)
+autogen/
+GNU ARM*/
+.settings/
+.project
+.cproject
+
+# The Silicon Labs SDK is never copied into this repo; pin its version in firmware/README.md
+simplicity_sdk*/
+gecko_sdk*/

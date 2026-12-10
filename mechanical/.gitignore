@@ -1,0 +1,5 @@
+# FreeCAD backups
+*.FCBak
+*.FCStd1
+# Slicer temp files
+*.gcode

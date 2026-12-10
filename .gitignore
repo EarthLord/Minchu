@@ -1,0 +1,27 @@
+# Minchu: repo-wide ignores. Tool-specific ignores live in
+# hardware/.gitignore, firmware/.gitignore and mechanical/.gitignore.
+
+# Local-only material, never published
+_archive/
+# Vendor PDFs are copyrighted; docs/references.md has the links instead
+datasheets/
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python (tools/, validation/ analysis scripts)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
