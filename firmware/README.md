@@ -4,9 +4,14 @@ Firmware for the EFR32BG27 ([ADR-0005](../docs/decisions/ADR-0005-mcu-efr32bg27.
 
 ## Toolchain
 
-- Silicon Labs **Simplicity SDK**: version to be pinned here once the first app builds.
-- The SDK is never copied into this repo (it has its own licences). Projects reference it through
-  their `.slcp` files; generated files (`autogen/`, build output) are git-ignored.
+- **Zephyr RTOS** (mainline), with Silicon Labs' `hal_silabs` module
+  ([ADR-0005](../docs/decisions/ADR-0005-mcu-efr32bg27.md)). Versions to be pinned here once the
+  first app builds.
+- The BLE link layer is a Silicon Labs binary blob (`west blobs fetch hal_silabs`); Zephyr provides
+  the BLE host.
+- PRS has no Zephyr API: configure it through the Silicon Labs HAL directly.
+- Fallback: Silicon Labs' own Simplicity SDK. Neither SDK is copied into this repo; generated and
+  build files are git-ignored.
 
 ## Layout
 

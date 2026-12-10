@@ -4,6 +4,9 @@
 light (see [requirements.md](requirements.md)). With supercapacitor storage, this target sets the
 number of caps.
 
+BLE is not in this budget: it only runs while the solar cell is harvesting strongly, never from
+storage alone (ADR-0002).
+
 Storage part and settings: [ADR-0002](decisions/ADR-0002-storage-cph3225a-supercaps.md),
 [ADR-0003](decisions/ADR-0003-harvester-aem10330.md).
 

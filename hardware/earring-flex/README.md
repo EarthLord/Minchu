@@ -5,6 +5,8 @@ cutouts.
 
 - **Process:** 4-layer, standard JLCPCB flex. Parts sourced and assembled by JLCPCB (global
   sourcing if needed).
+- **Built after the eval board.** The earring carries only what eval-board testing shows is
+  needed, to save space; no "just in case" footprints.
 - **Design notes:** [DESIGN-NOTES.md](DESIGN-NOTES.md) holds the detailed circuit choices until
   they move into the schematic.
 - **Why these parts:** [docs/decisions/](../../docs/decisions/).

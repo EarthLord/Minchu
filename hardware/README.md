@@ -5,8 +5,8 @@ for circuits shared between boards).
 
 | Board | Purpose | Status |
 |---|---|---|
-| [earring-flex/](earring-flex/) | The earring itself: 4-layer flex PCB that folds up | Design notes only |
-| [eval-rigid/](eval-rigid/) | Same circuit on a rigid bench board, with options and current measurement | Planned |
+| [earring-flex/](earring-flex/) | The earring itself: 4-layer flex PCB that folds up. Carries only what eval testing shows is needed. | Design notes only |
+| [eval-rigid/](eval-rigid/) | Same circuit on a rigid bench board, with options and current measurement. Built and tested first. | Planned, next |
 | [lib/](lib/) | Symbols, footprints, 3D models and circuit blocks shared by every board | Empty |
 
 ## Conventions

@@ -5,7 +5,8 @@
 Two folded flex-PCB flaps form the earring. A small solar cell charges a bank of chip
 supercapacitors, and a Bluetooth LE microcontroller blinks red LEDs at a very low duty cycle to
 make the glitter. An accelerometer wakes the glitter when the wearer's head moves. Hold a phone
-right next to the earring to change the glitter patterns over BLE.
+right next to the earring to change the glitter patterns over BLE, and shine the phone's torch on
+it to recharge the supercaps in about a minute.
 
 > **Status:** design phase. Parts are chosen for v1; no schematic or firmware yet.
 

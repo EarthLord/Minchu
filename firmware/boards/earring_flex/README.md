@@ -12,7 +12,9 @@ Firmware rules that come from the hardware design. Source and full detail:
   the MCU is off (item 3).
 - AEM10330 status pins ST_LOAD / ST_STO_RDY go to GPIOs (proposed PC04/PC05) (item 3).
 - Supercap voltage is read on the IADC through a high-value divider (proposed PD01); a second
-  divider from the solar cell detects strong light, which is when BLE is enabled (item 3).
+  divider from the solar cell detects strong light (item 3).
+- **Enable BLE only while the cell is harvesting strongly** (e.g. a phone torch), never from
+  storage alone ([ADR-0002](../../../docs/decisions/ADR-0002-storage-cph3225a-supercaps.md)).
 - Keep BLE TX at ≤ 0 dBm (item 5).
 
 ## Clocks (item 5)

@@ -7,6 +7,12 @@
 > Why each part was chosen, and what was rejected: [docs/decisions/](../../docs/decisions/).
 > Datasheet file names below refer to [docs/references.md](../../docs/references.md).
 > Items marked *(proposed)* are not final.
+>
+> **Eval board first.** The [eval board](../eval-rigid/README.md) is built and tested before the
+> earring. Every "for later" option below (DNP footprints, strap resistor pairs, spare supercap
+> footprints, 0 Ω positions) goes on the eval board. The earring board then carries only what eval
+> testing shows is needed, to save space. The exception is the antenna tuning π-pad, which has to
+> be on the earring because the antenna depends on the earring's own layout.
 
 | Item | Decision record |
 |---|---|
@@ -114,9 +120,9 @@ Firmware-relevant rules from these notes are collected in
        AEM10330 normally holds 1.75–1.82 V, but its VLOAD,MIN is 1.64 V, so the margin is only
        ~40 mV. Verify on the bench under radio peaks. The fallback is LOAD_CFG = L H (2.50 V) with
        the BG27 buck DC-DC in regulation (VREGVDD ≥ 2.2 V); that needs the buck inductor footprint
-       on VREGSW. *(proposed: lay out both a 0 Ω DVDD–VREGVDD link (fitted now) and a 2.2 µH VREGSW → DVDD
-       inductor (DNP). Fit one or the other, never both: the buck must not have DVDD tied to its
-       input.)*
+       on VREGSW. The eval board lays out both a 0 Ω DVDD–VREGVDD link (fitted) and a 2.2 µH
+       VREGSW → DVDD inductor (DNP). Fit one or the other, never both: the buck must not have DVDD
+       tied to its input. The earring board gets only the option eval testing selects.
    - Decoupling per AN0002.2:
      - VREGVDD/DVDD: 10 µF + 0.1 µF.
      - DECOUPLE: 1 µF (X7R/X8L, ≤ 2.75 µF incl. tolerance), + optional 0.1 µF.

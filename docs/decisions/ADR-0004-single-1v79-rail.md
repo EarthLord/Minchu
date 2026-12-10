@@ -14,14 +14,18 @@ raised to 3.3 V during LED pulses, mainly so blue and green LEDs could light.
 | Option | Notes |
 |---|---|
 | **One 1.79 V rail from the AEM10330 LOAD output; BG27 runs directly from it with its DC-DC unused** (chosen) | No extra regulator. BG27, ADXL366 and LEDs all share the rail. |
-| 2.50 V rail (AEM10330 LOAD_CFG = L H) with the BG27 buck DC-DC running | Kept as the fallback. More voltage margin; needs the buck inductor fitted. |
-| 3.0 V / 3.3 V rail from a separate buck-boost (earlier design) | Allowed blue/green LEDs; needed an extra chip. |
+| 2.50 V rail (AEM10330 LOAD_CFG = L H) with the BG27 buck DC-DC running | Kept as the fallback. More voltage margin, but needs the buck inductor fitted, and each LED then needs a series resistor that burns the extra ≈ 0.7 V (about a quarter of the LED energy). |
+| 3.0 V / 3.3 V rail from a separate buck-boost (earlier design) | Allowed blue/green LEDs, but the extra chip costs board space and quiescent current. |
 
 ## Decision
 
 Run everything from the AEM10330's 1.79 V LOAD output, with BG27 DVDD tied to VREGVDD and the DC-DC
-unused. Lay out both options: a 0 Ω DVDD–VREGVDD link (fitted) and a 2.2 µH VREGSW → DVDD inductor
-(not fitted). Fit one or the other, never both *(proposed)*.
+unused.
+
+The eval board lays out both options so the fallback can be tested: a 0 Ω DVDD–VREGVDD link
+(fitted) and a 2.2 µH VREGSW → DVDD inductor (not fitted). Fit one or the other, never both: the
+buck must not have DVDD tied to its input. The earring board gets only the option that eval
+testing selects.
 
 ## Consequences
 

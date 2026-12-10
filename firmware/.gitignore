@@ -10,13 +10,15 @@ cmake_gcc/
 *.o
 *.d
 
-# Simplicity Studio / slc generated files (regenerated from the .slcp)
+# Zephyr: build/ above covers west build output
+
+# Simplicity Studio / slc generated files, if the Simplicity SDK fallback is used
 autogen/
 GNU ARM*/
 .settings/
 .project
 .cproject
 
-# The Silicon Labs SDK is never copied into this repo; pin its version in firmware/README.md
+# SDKs are never copied into this repo; pin versions in firmware/README.md
 simplicity_sdk*/
 gecko_sdk*/
