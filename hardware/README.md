@@ -1,14 +1,14 @@
 # Hardware
 
-KiCad projects, one per board, sharing one library. KiCad 9 or later (it adds design blocks, used
-for circuits shared between boards).
+KiCad projects, one per board, sharing one library. KiCad 10 or later (the shared symbol library is
+saved in KiCad 10 format).
 
 | Board | Purpose | Status |
 |---|---|---|
 | [earring-flex/](earring-flex/) | The earring itself: 4-layer flex PCB that folds up. Carries only what eval testing shows is needed. | Design notes only |
 | [eval-rigid/](eval-rigid/) | Same circuit on a rigid bench board, with options and current measurement. Built and tested first. | Planned, next |
 | [DESIGN-NOTES.md](DESIGN-NOTES.md) | Circuit notes shared by both boards, until they move into the schematics | Temporary |
-| [lib/](lib/) | Symbols, footprints, 3D models and circuit blocks shared by every board | Empty |
+| [lib/](lib/) | Symbols, footprints and 3D models shared by every board | Empty |
 
 ## Conventions
 

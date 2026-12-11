@@ -6,8 +6,7 @@
 >
 > **Temporary home.** These notes come from the original design brief. The eval board is drawn
 > first: as each of its schematic sheets is drawn, move the matching notes into a text box on that
-> sheet, and save the sheet as a design block in [lib/blocks/](lib/blocks/) so the earring can
-> reuse it. Delete each note here once it has moved. When this file is empty, delete it.
+> sheet. Delete each note here once it has moved. When this file is empty, delete it.
 >
 > **Eval board first.** The eval board is built and tested before the earring. Every "for later"
 > option below (DNP footprints, strap resistor pairs, spare supercap footprints, series resistor
@@ -74,13 +73,19 @@ Firmware-relevant rules from these notes are collected in
 3. **Energy harvesting PMIC: e-peas AEM10330** (`DS-AEM10330.pdf`, QFN-40 5 × 5 mm, MSL 1)
    - SRC = solar cell. STO = supercap bank (item 2). LOAD = the single system rail for BG27, ADXL366
      and LEDs.
-   - **Eval board, SRC input:** a jumper selects the solar cell or an external bench-supply header.
-     The external input has a series-resistor footprint (value TBD) so a stiff supply behaves more
-     like a cell to the MPPT. An INA228 measures source current and voltage between this selection
-     and the SRC pin.
-   - **Eval board, straps:** LOAD_CFG and STO_CFG on DIP switches. Check in the datasheet whether
-     the AEM10330 reads them only at start-up; if so, reset or power-cycle it after each change.
-     The custom-mode resistors (below) stay off the switches.
+   - **Eval board, SRC input:** a break-before-make SPDT slide switch selects the solar cell or the
+     Qwiic cable's 3.3 V (the USB–I²C adapter that also powers the INA228s; there is no bench-supply
+     header). The Qwiic branch has a ferrite bead and bulk capacitor at its entry, so the harvester's
+     pulsed input current stays off the INA228 supply and I²C levels, then a series resistor so the
+     stiff supply behaves more like a cell to the MPPT: about 14 Ω gives the cell's full-sun Impp
+     ((3.3 V − 80 % MPPT point) / 47 mA); check the adapter's 3.3 V budget. Break-before-make
+     because 3.3 V is above the cell's 2.76 V VOC and would drive current back into the cell. An
+     INA228 measures source current and voltage between this selection and the SRC pin.
+   - **Eval board, straps:** LOAD_CFG[1:0] on a DPDT slide switch (both bits change between 1.79 V
+     and 2.5 V) and STO_CFG[1] on an SPDT slide switch (the only bit that differs between the
+     2.95 V preset and custom mode). The other straps are fixed. Check in the datasheet whether the
+     AEM10330 reads them only at start-up; if so, reset or power-cycle it after each change. The
+     custom-mode resistors (below) stay off the switches.
    - **LOAD_CFG[1:0] = H L → VLOAD,TYP = 1.79 V** (MIN 1.64 / MID 1.75 / MAX 1.82 V). The output
      supplies 30 mA in low-power mode.
    - **STO_CFG[3:0] = L H L H → single-cell supercapacitor preset: VOVCH 2.95 V, VCHRDY 1.20 V,
@@ -92,8 +97,8 @@ Firmware-relevant rules from these notes are collected in
        VOVDIS ≥ 1 V.
      - Example for later use: VOVCH 3.2 V, VCHRDY 1.25 V, VOVDIS 1.05 V at RT ≈ 40 MΩ. This gives
        ≈ 20 % more energy per cap.
-     - Switching to custom mode also needs STO_CFG = L H H H. Strap STO_CFG[1] with
-       0 Ω-to-VINT / 0 Ω-to-GND footprint pairs so the mode can be changed by moving resistors.
+     - Switching to custom mode also needs STO_CFG = L H H H. **Eval board:** STO_CFG[1] is on the
+       SPDT switch above. **Earring:** strap it for whichever mode testing chooses.
      - Keep these high-impedance nodes short and away from LIN/LOUT. **Eval board:** no DIP
        switches on these nodes.
    - Other configuration :
@@ -119,6 +124,8 @@ Firmware-relevant rules from these notes are collected in
        IADC pin, with ~100 nF at the ADC node. Leakage ≈ 0.15 µA.
      - Strong-light detection: SRC → high-value divider (≥ 10 MΩ total, ratio so 2.9 V reads < 1.7 V)
        → IADC pin. It is fed by the cell, so it draws nothing from storage in the dark.
+       **Eval board:** SRC reaches 3.3 V open-circuit on the Qwiic supply, so size its SRC divider
+       so 3.3 V reads < 1.7 V.
      - **Open question:** multi-megaohm dividers can drift with humidity and sweat, which is one
        reason the AEM10330's pin straps were preferred over resistor strings. Alternatives: a
        low-value divider switched on by a GPIO only while measuring, or the AEM10330 status pins.
@@ -186,8 +193,8 @@ Firmware-relevant rules from these notes are collected in
    - Debug: SWCLK PA01, SWDIO PA02, optional SWV PA03, RESETn, plus GND and VTARGET (= rail).
      Most debuggers only sense VTARGET as the I/O reference and don't power the board, so the rail
      must already be up for programming.
-     - **Eval board:** standard SWD header. Power SRC from the external supply header (item 3), so
-       LOAD comes up through the AEM10330 as normal and nothing is back-fed.
+     - **Eval board:** standard SWD header. Power SRC from the Qwiic 3.3 V (source switch on Qwiic,
+       item 3), so LOAD comes up through the AEM10330 as normal and nothing is back-fed.
      - **Earring:** charge from light, or use a rail test pad only if e-peas confirms that
        back-feeding LOAD is allowed.
    - Pin plan *(proposed, final at schematic)*:

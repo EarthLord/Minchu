@@ -1,0 +1,76 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "6ca1d337-68af-41ab-a040-a07cf5ba69d2")
+	(paper "A4")
+	(title_block
+		(title "Minchu eval board: accel")
+		(comment 1 "CERN-OHL-W-2.0")
+	)
+	(lib_symbols)
+	(text_box "TO DRAW\nACCELEROMETER\nADXL366 (ADXL367 on the same footprint) on 1V79, decoupling including 0.22 uF on VREG_OUT, 4-wire SPI and both INT pins.\nMove here: DESIGN-NOTES item 4.\nRead: ADR-0006."
+		(exclude_from_sim no)
+		(at 25.4 25.4 0)
+		(size 177.8 38.1)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "a61784c4-b917-47e4-bd51-da645ccfeb94")
+	)
+	(hierarchical_label "ACC_SPI{SCLK MOSI MISO CS}"
+		(shape bidirectional)
+		(at 50.8 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "506d8ff6-f70b-41df-b8f7-dda929a2fa5a")
+	)
+	(hierarchical_label "ACC_INT1"
+		(shape output)
+		(at 50.8 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bb2f7b17-7f63-4178-8592-172b39c382b6")
+	)
+	(hierarchical_label "1V79"
+		(shape input)
+		(at 50.8 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "eed08316-4c55-4bee-afa4-dbad6ee7487a")
+	)
+	(hierarchical_label "ACC_INT2"
+		(shape output)
+		(at 50.8 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fb438aac-8b7f-4a76-b21a-07a545a9f0cc")
+	)
+)

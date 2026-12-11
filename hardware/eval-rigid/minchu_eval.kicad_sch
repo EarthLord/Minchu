@@ -1,0 +1,1099 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "878a04e4-6953-4793-ac6a-6e1f386837ba")
+	(paper "A4")
+	(title_block
+		(title "Minchu eval board: circuit")
+		(comment 1 "CERN-OHL-W-2.0")
+	)
+	(lib_symbols)
+	(text_box "CONFIGURATION\nTo fill in as the sheets are drawn: every DIP switch, slide switch, jumper and solder bridge, with its default and what it changes. Mirror it on the silkscreen. Replace this box with a table."
+		(exclude_from_sim no)
+		(at 25.4 142.24 0)
+		(size 165.1 12.7)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "2168ba27-94b9-4806-bca6-a8ff7f0cf2a5")
+	)
+	(text_box "DESIGN INTENT (what the block layout doesn't show)\n\nEach shunt sits between two sheets, and the shunted net has a different name on either side (SRC_SEL / SRC, STO_BANK / STO). A wire that bypasses a shunt then fails ERC instead of giving a silently wrong reading.\n\nsensing taps SRC and STO on the harvester side of the shunts, so the INA228s include the dividers' current, which the earring's storage also pays.\n\nQWIIC_3V3 is the only net that crosses from the measurement side into the circuit, and it reaches the circuit only with the source switch on Qwiic. SRC then sits at 3.3 V open-circuit, above the cell's 2.76 V VOC, so everything on SRC (the SRC divider in particular) is sized for 3.3 V.\n\n1V79 is named for the default LOAD voltage. With the LOAD_CFG switch at 2.5 V (the radio fallback, DESIGN-NOTES item 5) the same net is at 2.5 V: LED current rises sharply, so keep the LED trimmers in circuit for that test.\n\nST_STO and ST_STO_OVDIS go to test points only, because the QFN32's 18 GPIOs are used up. Firmware sees storage only through ST_STO_RDY and the VSTO divider: an overdischarge is visible on the bench, not to the code.\n\nGND is the only global net, so every connection between blocks is drawn on this sheet.\n\nEvery symbol comes from hardware/lib/minchu.kicad_sym, so the project opens on any machine without other symbol libraries."
+		(exclude_from_sim no)
+		(at 309.88 20.32 0)
+		(size 121.92 88.9)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "88ac1f25-59bd-417b-8758-0ca30af83e41")
+	)
+	(junction
+		(at 93.98 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6326153e-dfb5-412c-ad9a-d0cfdb155943")
+	)
+	(junction
+		(at 99.06 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d6c9bf60-df36-45d4-a601-68413e298d9a")
+	)
+	(wire
+		(pts
+			(xy 43.18 35.56) (xy 58.42 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00a584c9-c186-4034-9d2a-d6f0388c36ce")
+	)
+	(wire
+		(pts
+			(xy 218.44 40.64) (xy 241.3 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03eaa156-ba20-44c4-9728-2499d058f826")
+	)
+	(wire
+		(pts
+			(xy 86.36 60.96) (xy 93.98 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12d4d292-3873-4a39-8e2c-bb9b5be76692")
+	)
+	(wire
+		(pts
+			(xy 218.44 45.72) (xy 241.3 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "136ea6d5-3d5e-4ae3-9548-f90af81a6f79")
+	)
+	(bus
+		(pts
+			(xy 218.44 71.12) (xy 241.3 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c7d25e4-b109-484d-866f-4cdf476b4ff5")
+	)
+	(wire
+		(pts
+			(xy 139.7 73.66) (xy 175.26 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e7efab0-32a0-4d77-ab97-24177ff34800")
+	)
+	(wire
+		(pts
+			(xy 43.18 40.64) (xy 58.42 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "335a877d-f5dd-4ace-a77c-7aef2b6ae4a8")
+	)
+	(bus
+		(pts
+			(xy 218.44 35.56) (xy 241.3 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "378c6f22-926c-4e3b-b2fa-759d94186d55")
+	)
+	(wire
+		(pts
+			(xy 139.7 93.98) (xy 175.26 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c50474f-6403-43ea-b3a4-e3c84a7ac9e6")
+	)
+	(wire
+		(pts
+			(xy 93.98 60.96) (xy 109.22 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a900baf-b7b6-458f-8726-20bb9a0ee104")
+	)
+	(wire
+		(pts
+			(xy 139.7 50.8) (xy 175.26 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5aecd615-57e2-4370-ac26-c19a7655603a")
+	)
+	(wire
+		(pts
+			(xy 93.98 60.96) (xy 93.98 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bd3caf1-7dd4-4b3b-9d97-304acb51f115")
+	)
+	(wire
+		(pts
+			(xy 139.7 104.14) (xy 175.26 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c44018e-cc70-4f73-ade4-a869cf9bb30b")
+	)
+	(wire
+		(pts
+			(xy 93.98 99.06) (xy 109.22 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ee51601-3d21-4228-b295-da5d2da58ffa")
+	)
+	(wire
+		(pts
+			(xy 139.7 35.56) (xy 175.26 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79766038-1b9f-4802-a571-74d9e5286fab")
+	)
+	(wire
+		(pts
+			(xy 233.68 50.8) (xy 241.3 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e5329b3-137a-44f7-837b-721ff3f19b40")
+	)
+	(wire
+		(pts
+			(xy 139.7 40.64) (xy 175.26 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e1dc3be-1384-4ab9-b7f2-f3c539389cc6")
+	)
+	(wire
+		(pts
+			(xy 99.06 35.56) (xy 99.06 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "958806ef-99b0-48d2-b97b-21dd9bfb1d49")
+	)
+	(wire
+		(pts
+			(xy 233.68 76.2) (xy 241.3 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d47e1c8-8901-47b5-a92b-ff3829554edc")
+	)
+	(wire
+		(pts
+			(xy 139.7 99.06) (xy 175.26 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5a3a89b-8685-43b7-898e-1b3c1cce05e3")
+	)
+	(wire
+		(pts
+			(xy 99.06 93.98) (xy 109.22 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a65f1872-a88c-4fb7-ab1a-54e1714fe2ac")
+	)
+	(wire
+		(pts
+			(xy 99.06 35.56) (xy 109.22 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2b03b09-31a6-45c8-8dc3-c687bcef3fb0")
+	)
+	(wire
+		(pts
+			(xy 43.18 60.96) (xy 58.42 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddc25a43-e349-43dd-a0ad-c7ec9c0048ca")
+	)
+	(wire
+		(pts
+			(xy 86.36 35.56) (xy 99.06 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3b5b25a-7928-4b35-b81d-950a3e8ae8e9")
+	)
+	(label "1V79"
+		(at 149.86 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "33733a02-8e56-4c3f-a865-63e9ef3fe7f0")
+	)
+	(label "1V79"
+		(at 233.68 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7345ce4e-1cfd-42ff-8460-9e8a67fda7bb")
+	)
+	(label "1V79"
+		(at 233.68 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a0888194-133e-4cef-9a2a-b0910786c1e8")
+	)
+	(sheet
+		(at 241.3 66.04)
+		(size 33.02 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 229 191 1)
+		)
+		(uuid "2f1a1886-5d74-492c-8d1d-9786c2893707")
+		(property "Sheetname" "leds"
+			(at 241.3 65.3284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "leds.kicad_sch"
+			(at 241.3 81.8646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LED[0..2]" input
+			(at 241.3 71.12 180)
+			(uuid "572e4a8d-5de3-409e-88a3-537f1d57d2b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1V79" input
+			(at 241.3 76.2 180)
+			(uuid "2ed60ef2-4362-4360-a21f-a438e3576c2b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 58.42 27.94)
+		(size 27.94 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 229 191 1)
+		)
+		(uuid "325813e0-38d5-4a15-8676-a8f78cab7226")
+		(property "Sheetname" "power_monitor"
+			(at 58.42 27.2284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_monitor.kicad_sch"
+			(at 58.42 69.1646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SRC_SEL" input
+			(at 58.42 35.56 180)
+			(uuid "18d753d0-d254-4e7f-a67c-d52544c65a66")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "STO_BANK" bidirectional
+			(at 58.42 60.96 180)
+			(uuid "d1f411ff-78f9-4706-91c2-67f3b1cd4698")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SRC" output
+			(at 86.36 35.56 0)
+			(uuid "cdfd27a5-0841-49e7-875e-b527ebb09cee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "STO" bidirectional
+			(at 86.36 60.96 0)
+			(uuid "305ea18f-5316-4e4b-b4dc-9a16c200e09d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "QWIIC_3V3" output
+			(at 58.42 40.64 180)
+			(uuid "b2a4178b-2daa-4470-be6c-b28b884b932e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 88.9)
+		(size 25.4 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 229 191 1)
+		)
+		(uuid "4aca9b7a-731a-46f3-8550-b65d176c08c5")
+		(property "Sheetname" "misc"
+			(at 17.78 88.1884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "misc.kicad_sch"
+			(at 17.78 102.1846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 109.22 27.94)
+		(size 30.48 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 229 191 1)
+		)
+		(uuid "61e4d91e-2bf3-4c15-8f3a-bac90e9697e6")
+		(property "Sheetname" "harvester"
+			(at 109.22 27.2284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "harvester.kicad_sch"
+			(at 109.22 79.3246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SRC" input
+			(at 109.22 35.56 180)
+			(uuid "79a4e2a9-6aa2-466c-ba2d-66dbfacb2da8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "STO" bidirectional
+			(at 109.22 60.96 180)
+			(uuid "9ea5db8d-e217-45d7-aae4-4b8cd927dfcf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ST_LOAD" output
+			(at 139.7 35.56 0)
+			(uuid "8e85a8d1-f21c-4e9c-950b-d5e5b2538fcb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ST_STO_RDY" output
+			(at 139.7 40.64 0)
+			(uuid "20727411-a836-4178-a043-ef098e3b5c23")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "EN_SLEEP" input
+			(at 139.7 50.8 0)
+			(uuid "fb68282a-1837-46a6-8284-fa948ad568a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "1V79" output
+			(at 139.7 73.66 0)
+			(uuid "0f3584c3-c1a1-428c-b493-78b8f48836c2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 241.3 30.48)
+		(size 33.02 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 229 191 1)
+		)
+		(uuid "7723ac80-6cba-40a0-b417-778da53829bf")
+		(property "Sheetname" "accel"
+			(at 241.3 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "accel.kicad_sch"
+			(at 241.3 56.4646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ACC_SPI{SCLK MOSI MISO CS}" bidirectional
+			(at 241.3 35.56 180)
+			(uuid "ffc503c5-57a3-4fea-b167-4ae162138cb6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ACC_INT1" output
+			(at 241.3 40.64 180)
+			(uuid "06eb24de-d199-4faf-860f-873f1e0d5ae7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ACC_INT2" output
+			(at 241.3 45.72 180)
+			(uuid "e693c402-a819-4be8-b700-ebec8afd2677")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1V79" input
+			(at 241.3 50.8 180)
+			(uuid "2262f93c-f5f2-4f0d-926c-cf2f02ed2f6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 55.88)
+		(size 25.4 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 229 191 1)
+		)
+		(uuid "77c74ec1-2380-42c0-a60b-a62d90d44ea1")
+		(property "Sheetname" "storage"
+			(at 17.78 55.1684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "storage.kicad_sch"
+			(at 17.78 69.1646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "STO_BANK" bidirectional
+			(at 43.18 60.96 0)
+			(uuid "8be4032f-ffe8-43bd-a260-ffe6455c4dce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 109.22 88.9)
+		(size 30.48 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 229 191 1)
+		)
+		(uuid "85293012-d1e4-4bdc-a7e7-bcd18dcf9865")
+		(property "Sheetname" "sensing"
+			(at 109.22 88.1884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sensing.kicad_sch"
+			(at 109.22 107.2646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SRC" input
+			(at 109.22 93.98 180)
+			(uuid "58001abf-d981-41e2-b9bc-47860d30af21")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "STO" input
+			(at 109.22 99.06 180)
+			(uuid "49fbf42d-b137-455f-b59d-6c3c1dfd6571")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SNS_SRC" output
+			(at 139.7 93.98 0)
+			(uuid "50a6ee8c-3337-4304-8393-017075b36241")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SNS_STO" output
+			(at 139.7 99.06 0)
+			(uuid "745559e1-2be7-4869-9ea2-ea0a48b36911")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SNS_EN" input
+			(at 139.7 104.14 0)
+			(uuid "74961bd5-d9ae-4460-8d21-8170fe53e2c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 175.26 27.94)
+		(size 43.18 81.28)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 229 191 1)
+		)
+		(uuid "89c4a836-4922-4819-9a76-34d9c6838879")
+		(property "Sheetname" "mcu"
+			(at 175.26 27.2284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 175.26 109.8046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ST_LOAD" input
+			(at 175.26 35.56 180)
+			(uuid "e014c5a3-45d6-4075-b6b3-f24f63f30cf1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ST_STO_RDY" input
+			(at 175.26 40.64 180)
+			(uuid "c918102e-f3f3-4f27-8379-84ab3ac3bbf8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EN_SLEEP" output
+			(at 175.26 50.8 180)
+			(uuid "fefcfebb-7469-4118-ba88-acf7b7096017")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1V79" input
+			(at 175.26 73.66 180)
+			(uuid "e3fa8f0c-155e-46ec-b6e3-b27998f4a616")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SNS_SRC" input
+			(at 175.26 93.98 180)
+			(uuid "0bf3e2e3-0198-4312-a7fc-16a5d3599d7f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SNS_STO" input
+			(at 175.26 99.06 180)
+			(uuid "c0b0e561-9e98-4b3d-b4b4-414ccee389a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SNS_EN" output
+			(at 175.26 104.14 180)
+			(uuid "94377620-5456-44d4-936d-66c68c0b620c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ACC_SPI{SCLK MOSI MISO CS}" bidirectional
+			(at 218.44 35.56 0)
+			(uuid "67d1b858-7002-432b-b0bf-38a1e134e149")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ACC_INT1" input
+			(at 218.44 40.64 0)
+			(uuid "e580a405-6603-435c-905d-afe0bfd6bcbf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ACC_INT2" input
+			(at 218.44 45.72 0)
+			(uuid "f2818ecf-b182-4261-912a-fe0ab04b4636")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED[0..2]" output
+			(at 218.44 71.12 0)
+			(uuid "9e38036b-5ad4-4687-8b3d-0ddfc2aeef13")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 30.48)
+		(size 25.4 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 229 191 1)
+		)
+		(uuid "e496b819-a935-4200-82af-d02e241f6503")
+		(property "Sheetname" "source"
+			(at 17.78 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "source.kicad_sch"
+			(at 17.78 43.7646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SRC_SEL" output
+			(at 43.18 35.56 0)
+			(uuid "6055b747-11a7-4cfc-8f81-2cef3bbef4c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "QWIIC_3V3" input
+			(at 43.18 40.64 0)
+			(uuid "81556979-ba70-4ea6-ac86-5bc4192628ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c"
+					(page "3")
+				)
+			)
+		)
+	)
+)

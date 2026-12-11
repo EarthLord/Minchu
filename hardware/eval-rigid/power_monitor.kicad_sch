@@ -1,0 +1,87 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "36668e62-54bb-4183-a634-5303b3f8b8a4")
+	(paper "A4")
+	(title_block
+		(title "Minchu eval board: power_monitor")
+		(comment 1 "CERN-OHL-W-2.0")
+	)
+	(lib_symbols)
+	(text_box "TO DRAW\nPOWER MONITOR (eval only)\nTwo INA228: source channel (shunt SRC_SEL -> SRC) and storage channel (shunt STO_BANK -> STO). Qwiic connector (JST-SH 4-pin: GND, 3.3 V, SDA, SCL) to the USB-I2C adapter.\nQWIIC_3V3 powers the INA228s and the I2C pull-ups, and goes to source as the wired alternative to the solar cell. Put the pull-ups behind a jumper: most adapters already have their own. Address straps.\nMove here: the INA228 map from eval-rigid/README.md, and the shunt notes in DESIGN-NOTES items 2 and 3."
+		(exclude_from_sim no)
+		(at 25.4 25.4 0)
+		(size 177.8 38.1)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "4fe73814-ce4c-4008-b114-9a9deca4fb2b")
+	)
+	(hierarchical_label "STO"
+		(shape bidirectional)
+		(at 50.8 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5b88ff5b-3c31-4d1b-a57a-86937d9f4ba2")
+	)
+	(hierarchical_label "STO_BANK"
+		(shape bidirectional)
+		(at 50.8 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7c9c3958-eb01-4a14-ad66-b39e8253cc65")
+	)
+	(hierarchical_label "SRC"
+		(shape output)
+		(at 50.8 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d2e5fc6e-4213-4ac7-831d-fe4123288237")
+	)
+	(hierarchical_label "QWIIC_3V3"
+		(shape output)
+		(at 50.8 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "de702267-0b22-4a55-baef-5b0d43add700")
+	)
+	(hierarchical_label "SRC_SEL"
+		(shape input)
+		(at 50.8 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f7f92253-f7b6-462d-9cfb-3e89528f3f1d")
+	)
+)

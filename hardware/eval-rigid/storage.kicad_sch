@@ -1,0 +1,43 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "03523f03-0b79-40ff-8749-9de93e93ccf2")
+	(paper "A4")
+	(title_block
+		(title "Minchu eval board: storage")
+		(comment 1 "CERN-OHL-W-2.0")
+	)
+	(lib_symbols)
+	(text_box "TO DRAW\nSTORAGE\nCPH3225A-2K bank: 1 cap wired directly, 10 switched in by DIP switch; 10 ohm drain resistor with an enable jumper.\nMove here: DESIGN-NOTES item 2.\nRead: ADR-0002, docs/power-budget.md."
+		(exclude_from_sim no)
+		(at 25.4 25.4 0)
+		(size 177.8 38.1)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "65607676-6427-4d08-a553-56f40d396a06")
+	)
+	(hierarchical_label "STO_BANK"
+		(shape bidirectional)
+		(at 50.8 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bb72e82d-2cfd-47ee-ae8b-7ebc47eb630d")
+	)
+)

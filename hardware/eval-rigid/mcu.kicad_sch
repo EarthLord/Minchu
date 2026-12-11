@@ -1,0 +1,153 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "189515a8-9918-4e06-9a02-1a1506c32daa")
+	(paper "A4")
+	(title_block
+		(title "Minchu eval board: mcu")
+		(comment 1 "CERN-OHL-W-2.0")
+	)
+	(lib_symbols)
+	(text_box "TO DRAW\nMCU\nEFR32BG27 on 1V79 with decoupling, 38.4 MHz HFXO, DC-DC option (0 ohm DVDD-VREGVDD fitted / 2.2 uH DNP), RF matching network and chip antenna, SWD header (VTARGET = 1V79), and the GPIO pin-map table.\nMove here: DESIGN-NOTES item 5.\nRead: ADR-0005, ADR-0004."
+		(exclude_from_sim no)
+		(at 25.4 25.4 0)
+		(size 177.8 38.1)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "ead1095c-1a85-41ea-b2cc-8dd6d67a6b0a")
+	)
+	(hierarchical_label "ACC_INT1"
+		(shape input)
+		(at 50.8 137.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "15948a8c-6502-497b-82c2-60a08c3f5bd8")
+	)
+	(hierarchical_label "ACC_SPI{SCLK MOSI MISO CS}"
+		(shape bidirectional)
+		(at 50.8 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "297e4e87-8486-483d-aeda-178fa08e2693")
+	)
+	(hierarchical_label "SNS_SRC"
+		(shape input)
+		(at 50.8 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3e3ea452-2661-4449-8c40-6159dea124a0")
+	)
+	(hierarchical_label "SNS_EN"
+		(shape output)
+		(at 50.8 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "574253f9-e0a0-4a0b-8651-09a4e0244d7c")
+	)
+	(hierarchical_label "SNS_STO"
+		(shape input)
+		(at 50.8 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5b52a47c-7094-45a2-82db-16fe91c5d8ac")
+	)
+	(hierarchical_label "EN_SLEEP"
+		(shape output)
+		(at 50.8 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9737d1a4-576b-4b9e-8d30-b40dcd314882")
+	)
+	(hierarchical_label "ST_LOAD"
+		(shape input)
+		(at 50.8 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d3dfbe36-d2fe-4ba5-acb5-d60d3f7f5d99")
+	)
+	(hierarchical_label "ST_STO_RDY"
+		(shape input)
+		(at 50.8 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d45c8e25-af84-49ed-a1bc-47e958525030")
+	)
+	(hierarchical_label "ACC_INT2"
+		(shape input)
+		(at 50.8 144.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e71b1cd3-7c70-4441-a45c-aaf693f169de")
+	)
+	(hierarchical_label "1V79"
+		(shape input)
+		(at 50.8 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f9cc7104-8226-478a-a782-7cc6cc8415d8")
+	)
+	(hierarchical_label "LED[0..2]"
+		(shape output)
+		(at 50.8 152.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fb8ba74a-2490-407b-a8df-29fcf5297b19")
+	)
+)

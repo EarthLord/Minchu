@@ -1,0 +1,87 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "5ed794de-440b-42d5-aec6-602705f987f7")
+	(paper "A4")
+	(title_block
+		(title "Minchu eval board: sensing")
+		(comment 1 "CERN-OHL-W-2.0")
+	)
+	(lib_symbols)
+	(text_box "TO DRAW\nSENSING\nVSTO and SRC dividers to the BG27 IADC, fitted as both high-value and GPIO-switched (SNS_EN) versions to compare. Tapped on the harvester side of the shunts.\nSRC reaches 3.3 V open-circuit on the Qwiic supply: size the SRC divider so 3.3 V reads below 1.7 V (the earring only needs the cell's 2.76 V).\nMove here: the sensing part of DESIGN-NOTES item 3."
+		(exclude_from_sim no)
+		(at 25.4 25.4 0)
+		(size 177.8 38.1)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "87eb1341-b667-4c03-8170-e66cfc0296e4")
+	)
+	(hierarchical_label "SNS_SRC"
+		(shape output)
+		(at 50.8 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "11190da0-70fe-4bad-939f-61ed01e7b567")
+	)
+	(hierarchical_label "STO"
+		(shape input)
+		(at 50.8 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "37206da7-e96e-4cc5-9a8e-1d5157a83969")
+	)
+	(hierarchical_label "SNS_STO"
+		(shape output)
+		(at 50.8 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5abcabed-b8ce-4bdb-b27c-23c30f112d74")
+	)
+	(hierarchical_label "SRC"
+		(shape input)
+		(at 50.8 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5d0493b0-1aeb-4d29-8ab7-85782c3df58b")
+	)
+	(hierarchical_label "SNS_EN"
+		(shape input)
+		(at 50.8 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8b2d0275-1b49-4f49-877a-4c67d7194f74")
+	)
+)

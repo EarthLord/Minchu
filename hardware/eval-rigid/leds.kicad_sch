@@ -1,0 +1,54 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "64b03ebd-5a23-4ac5-856e-dac39d7293ac")
+	(paper "A4")
+	(title_block
+		(title "Minchu eval board: leds")
+		(comment 1 "CERN-OHL-W-2.0")
+	)
+	(lib_symbols)
+	(text_box "TO DRAW\nLEDS\nThree QBLP655R-R03-S2897, anode on 1V79, cathode to a GPIO through a 330 ohm trimmer with a jumper across it, and a test point on the GPIO side.\nMove here: DESIGN-NOTES item 6.\nRead: ADR-0007."
+		(exclude_from_sim no)
+		(at 25.4 25.4 0)
+		(size 177.8 38.1)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "221f1af2-941a-42dd-a905-f85e1980d4bc")
+	)
+	(hierarchical_label "LED[0..2]"
+		(shape input)
+		(at 50.8 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "061038d7-0bae-4786-abef-e584ababc30c")
+	)
+	(hierarchical_label "1V79"
+		(shape input)
+		(at 50.8 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bd301d25-2615-4eb2-a4e0-4ae9724a6297")
+	)
+)
