@@ -39,9 +39,9 @@ Another reason for choosing the supercap is the shipping restriction of Lithium 
   glitter and sleep current only.
 - Radio bursts still pass through storage: the AEM10330 refills its 1.79 V output from STO in
   short pulses, even while harvesting. With 160 Ω ESR per cap, those pulses could pull the STO pin
-  below the 1.0 V cut-off when the caps are low. A low-leakage bulk MLCC (≥ 100 µF effective) at
-  the STO pin supplies the bursts instead, and also filters ripple, which Seiko warns degrades the
-  cap *(proposed)*.
+  below the 1.0 V cut-off when the caps are low. A low-leakage bulk MLCC at the STO pin supplies the
+  bursts instead, and also filters ripple, which Seiko warns degrades the cap. Because BLE never
+  runs from storage, the dark LEDs-only load sets its size: 47 µF (≥ 40 µF effective).
 - Charging to 2.95 V instead of the 3.3 V maximum slows ageing.
 - The eval board should make the cap count easy to change and measure.
 

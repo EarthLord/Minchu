@@ -63,9 +63,13 @@ Firmware-relevant rules from these notes are collected in
    - BLE only runs while the cell is harvesting strongly, never from storage alone (ADR-0002). Radio
      bursts still pass through STO, because the AEM10330 refills LOAD from STO in short pulses. With
      160 Ω ESR per cap, those pulses could pull the STO pin below the 1.0 V cut-off when the caps are
-     low. Add a low-leakage bulk MLCC of ≥ 100 µF effective at the STO pin, next to the AEM10330, to
-     carry the bursts. It also filters switching ripple: Seiko warns that ripple charging degrades
-     the cap. *(proposed)*
+     low. Add a low-leakage bulk MLCC at the STO pin, next to the AEM10330, to carry the bursts. It
+     also filters switching ripple: Seiko warns that ripple charging degrades the cap.
+     - Size: **47 µF (≥ 40 µF effective over 1–2.95 V)**. With BLE only under strong light, the
+       sizing case is the dark, LEDs-only load (5 mA at 1 % duty): each LOAD top-up the AEM draws
+       from STO is about 4 µC, and 40 µF keeps that droop under 100 mV, clear of VOVDIS.
+     - The datasheet's ≥ 100 µF on STO applies only if the storage can be disconnected; one
+       supercap is always wired directly.
    - **Eval board:** put the STO current-sense shunt (INA228) between the supercap bank and the STO
      pin, with the bulk MLCC on the pin side. The MLCC then serves the bursts and the shunt sees the
      bank's averaged current.
@@ -83,9 +87,12 @@ Firmware-relevant rules from these notes are collected in
      INA228 measures source current and voltage between this selection and the SRC pin.
    - **Eval board, straps:** LOAD_CFG[1:0] on a DPDT slide switch (both bits change between 1.79 V
      and 2.5 V) and STO_CFG[1] on an SPDT slide switch (the only bit that differs between the
-     2.95 V preset and custom mode). The other straps are fixed. Check in the datasheet whether the
-     AEM10330 reads them only at start-up; if so, reset or power-cycle it after each change. The
-     custom-mode resistors (below) stay off the switches.
+     2.95 V preset and custom mode). The other straps are fixed. The custom-mode resistors (below)
+     stay off the switches.
+   - **Strap levels:** the configuration pins read HIGH when floating (internal pull-ups), so HIGH
+     straps are left open, LOW straps go to GND, and each switch's HIGH throw is left open. The
+     AEM10330 re-reads them every 1.3 s (EN_SLEEP every 167 µs, EN_STO_CH continuously), so switch
+     changes apply while it runs.
    - **LOAD_CFG[1:0] = H L → VLOAD,TYP = 1.79 V** (MIN 1.64 / MID 1.75 / MAX 1.82 V). The output
      supplies 30 mA in low-power mode.
    - **STO_CFG[3:0] = L H L H → single-cell supercapacitor preset: VOVCH 2.95 V, VCHRDY 1.20 V,
@@ -106,19 +113,26 @@ Firmware-relevant rules from these notes are collected in
      - T_MPP = L H (70.8 ms wait / 4.5 s period).
      - EN_HP = L (low-power mode).
      - EN_STO_FT = GND: VOC is far below 5 V, so feed-through is never used.
-     - EN_STO_CH = LOAD.
-     - BAL = GND; ZMPP and CS_IN floating.
-     - STO_PRIO: H (storage first) by default, decided at the schematic stage.
-     - EN_SLEEP: driven by a BG27 GPIO, with a ≥ 1 MΩ pull-down so it is defined while the MCU is
-       off. It cannot float.
+     - EN_STO_CH floating (internal pull-up: storage charging on).
+     - BAL = GND; ZMPP floating (ratio MPPT).
+     - CS_IN tied to SRC: it is the cold-start input (275 mV, 6 µW while STO < VCHRDY), so the
+       harvester can start from the cell with storage empty. The datasheet's cold-start section and
+       typical circuits connect it to SRC; leaving it floating would likely prevent cold start.
+     - STO_PRIO: H, floating (storage first). A cold board stays dark until STO reaches VCHRDY.
+     - EN_SLEEP: pulled up to LOAD through 10 MΩ, so SLEEP is enabled by default; it cannot float.
+       In SLEEP the DC-DC stops and nothing is harvested, so the BG27 pulls EN_SLEEP low while
+       light is available and before LED or radio bursts (the DC-DC takes up to 1 ms to wake). The
+       pull-up's 0.18 µA flows only while EN_SLEEP is held low. **Eval board:** JP1 to GND
+       disables sleep for programming and bench tests.
    - External parts:
      - LDCDC 10 µH (≥ 1 A peak, ≥ 10 MHz SRF, low DCR).
      - CSRC 22 µF (≥ 13 µF after derating).
      - CINT 10 µF (≥ 5 µF).
      - CLOAD 47 µF (≥ 13 µF).
      - Layout: short LIN/LOUT with no ground pour under the inductor, and caps tight to the pins.
-   - **Status pins:** ST_LOAD, ST_STO, ST_STO_RDY and ST_STO_OVDIS swing to VLOAD and may go straight to
-     GPIOs. **Eval board:** test points on every AEM10330 output (status pins, SRC, STO, LOAD).
+   - **Status pins:** ST_LOAD, ST_STO_RDY and ST_STO_OVDIS swing to VLOAD and go straight to GPIOs.
+     ST_STO swings to VSTO (up to 2.95 V), above the BG27's I/O rail, so it stays on a test point;
+     ST_STO_RDY and ST_STO_OVDIS cover the same thresholds. **Eval board:** test points on every AEM10330 output (status pins, SRC, STO, LOAD).
    - **Sensing for the BLE / charge-level feature**:
      - Supercap level: VSTO → high-value divider (≥ 10 MΩ total, ratio so 2.95 V reads < 1.7 V) →
        IADC pin, with ~100 nF at the ADC node. Leakage ≈ 0.15 µA.
@@ -202,7 +216,9 @@ Firmware-relevant rules from these notes are collected in
      - LEDs on PA00, PA04, PA06, PB00, PB02 (+ PA03 if SWV is dropped). **Eval board:** 3 LEDs on
        three of these.
      - SPI on PC00–PC03.
-     - ST_LOAD and ST_STO_RDY on PC04/PC05 (or one of these freed for the SRC sense).
+     - ST_LOAD and ST_STO_RDY on PC04/PC05; ST_STO_OVDIS on a spare port A/B pin.
+     - **Eval board:** with 3 LEDs, the two spare LED pins and PA03 (SWV dropped) take SNS_SRC,
+       SNS_EN and ST_STO_OVDIS, so all 18 GPIOs are used.
      - EN_SLEEP on PD00; VSTO sense on PD01 (IADC is routable on all ports).
 
 6. **LEDs: QT Brightek QBLP655R-R03-S2897**, eval board 3, earring quantity TBD (`QBLP655R-R03-S2897.pdf`)

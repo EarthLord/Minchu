@@ -43,8 +43,11 @@ Settings:
 
 - Custom-mode resistors (R1–R4) are laid out but not fitted, so thresholds can be raised later
   (e.g. 3.2 V charge for ≈ 20 % more energy per cap) by moving resistors.
-- EN_SLEEP is driven by a BG27 GPIO, with a pull-down so it is defined while the MCU is off.
-- Status pins (ST_LOAD, ST_STO, ...) can go straight to GPIOs.
+- EN_SLEEP is pulled up, so SLEEP is on by default. Nothing is harvested in SLEEP, so firmware
+  must pull EN_SLEEP low whenever light is available; a board without running firmware charges
+  only to VCHRDY.
+- ST_LOAD, ST_STO_RDY and ST_STO_OVDIS go straight to GPIOs. ST_STO swings to VSTO, above the
+  BG27's I/O rail, so it does not.
 - The AEM10330's own standby current is not yet confirmed from the datasheet; the power budget
   assumes ≈ 0.9 µA. At a 5–10 µA load this matters, so confirm it and measure it on the eval board.
 - Programming may need the LOAD rail back-fed. Whether that's allowed is an open question for

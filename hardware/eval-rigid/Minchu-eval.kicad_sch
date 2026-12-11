@@ -131,6 +131,18 @@
 		)
 		(uuid "c16e2b39-26be-4f31-a6cc-9fbea7eede87")
 	)
+	(text "TBD"
+		(exclude_from_sim no)
+		(at 225.552 32.512 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+			)
+		)
+		(uuid "cd818810-7825-4782-9ef3-c703d7c72b29")
+	)
 	(text "QWIIC\ncable"
 		(exclude_from_sim no)
 		(at 73.914 68.326 0)
@@ -158,7 +170,7 @@
 	(text_box "BENCH SET-UP: WHY IT IS ARRANGED THIS WAY\n\nMeasurement is powered from the PC, not from the board.\nThe INA228s run on the Qwiic cable's 3.3 V. Board currents go down to µA; powering the monitors from 1V79 or the supercaps would add their own draw to what they measure, and the readings would depend on the BG27 firmware.\n\nQwiic 3.3 V also stands in for the solar cell.\nThe Simplicity Link only senses VTARGET as the I/O reference and doesn't power the board, and back-feeding the harvester's LOAD output is still an open question (ADR-0003). So the board is powered for programming through SRC, the same way the cell powers it: plug in Qwiic and set the source switch to Qwiic, or put the cell under strong light.\n- In the Qwiic position the measurement side is no longer isolated from the circuit: it feeds SRC through the source switch and a series resistor. In the cell position the two share only GND.\n\nLight level, not voltage, is the test variable.\nThere is no adjustable supply input. Source conditions are set by lamp or torch brightness and distance: record both in every validation report, or runs won't be repeatable.\n\nBLE is tested under strong light only.\nThe earring runs BLE only while the cell harvests strongly (phone torch), never from supercap storage alone. A BLE test in dim light or with the light off is not an earring condition.\n\nLong self-discharge runs: keep the Qwiic cable plugged in, or first measure the INA228 input leakage with the adapter unplugged. Their inputs stay on SRC and STO either way, and the storage currents of interest are nA to µA."
 		(exclude_from_sim no)
 		(at 193.04 38.354 0)
-		(size 83.82 88.9)
+		(size 83.82 65.786)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)

@@ -33,11 +33,12 @@ refer to it).
 | Option | What testing decides | Notes |
 |---|---|---|
 | AEM10330 custom-mode resistors R1–R4 (DNP), and STO_CFG[1] on an SPDT slide switch | Preset 2.95 V (STO_CFG = L H L H) vs. custom thresholds (L H H H, e.g. 3.2 V) | item 3. STO_CFG[1] is the only bit that differs. |
-| AEM10330 LOAD_CFG[1:0] on a DPDT slide switch | 1.79 V (H L) vs. 2.5 V (L H) rail | item 3, ADR-0004. Both bits change. Check whether straps are read only at start-up. |
+| AEM10330 LOAD_CFG[1:0] on a DPDT slide switch | 1.79 V (H L) vs. 2.5 V (L H) rail | item 3, ADR-0004. Both bits change. Straps are re-read every 1.3 s. |
 | BG27 0 Ω DVDD–VREGVDD link / 2.2 µH buck inductor (fit one, never both) | DC-DC off vs. on | item 5, ADR-0004. Not on a switch. |
 | 11 supercaps: 1 direct + 10 on DIP switches | Cap count for 2 h runtime and refill time | item 2 |
 | 10 Ω drain resistor across the bank, jumper-enabled | (test utility) | item 2. 1206 or larger, pulse-rated. |
-| Bulk MLCC on the STO pin | Whether it's needed, and its size | item 2 |
+| Bulk MLCC on the STO pin, 47 µF | Whether it's needed, and whether 47 µF keeps STO clear of VOVDIS in the dark | item 2 |
+| JP1: EN_SLEEP to GND | (test utility) Sleep off for programming and bench tests | item 3 |
 | Source switch: solar cell or Qwiic 3.3 V (SPDT, break-before-make; ferrite, bulk cap, series resistor) | (test utility) | item 3 |
 | High-value and GPIO-switched sensing dividers on VSTO and SRC | Whether high-value dividers are reliable enough | item 3 |
 | 3 LEDs with test points on the GPIO side | Glitter waveforms and timing | item 6 |

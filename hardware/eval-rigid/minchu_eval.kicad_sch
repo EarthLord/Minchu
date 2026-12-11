@@ -29,7 +29,7 @@
 		)
 		(uuid "2168ba27-94b9-4806-bca6-a8ff7f0cf2a5")
 	)
-	(text_box "DESIGN INTENT (what the block layout doesn't show)\n\nEach shunt sits between two sheets, and the shunted net has a different name on either side (SRC_SEL / SRC, STO_BANK / STO). A wire that bypasses a shunt then fails ERC instead of giving a silently wrong reading.\n\nsensing taps SRC and STO on the harvester side of the shunts, so the INA228s include the dividers' current, which the earring's storage also pays.\n\nQWIIC_3V3 is the only net that crosses from the measurement side into the circuit, and it reaches the circuit only with the source switch on Qwiic. SRC then sits at 3.3 V open-circuit, above the cell's 2.76 V VOC, so everything on SRC (the SRC divider in particular) is sized for 3.3 V.\n\n1V79 is named for the default LOAD voltage. With the LOAD_CFG switch at 2.5 V (the radio fallback, DESIGN-NOTES item 5) the same net is at 2.5 V: LED current rises sharply, so keep the LED trimmers in circuit for that test.\n\nST_STO and ST_STO_OVDIS go to test points only, because the QFN32's 18 GPIOs are used up. Firmware sees storage only through ST_STO_RDY and the VSTO divider: an overdischarge is visible on the bench, not to the code.\n\nGND is the only global net, so every connection between blocks is drawn on this sheet.\n\nEvery symbol comes from hardware/lib/minchu.kicad_sym, so the project opens on any machine without other symbol libraries."
+	(text_box "DESIGN INTENT (what the block layout doesn't show)\n\nEach shunt sits between two sheets, and the shunted net has a different name on either side (SRC_SEL / SRC, STO_BANK / STO). A wire that bypasses a shunt then fails ERC instead of giving a silently wrong reading.\n\nsensing taps SRC and STO on the harvester side of the shunts, so the INA228s include the dividers' current, which the earring's storage also pays.\n\nQWIIC_3V3 is the only net that crosses from the measurement side into the circuit, and it reaches the circuit only with the source switch on Qwiic. SRC then sits at 3.3 V open-circuit, above the cell's 2.76 V VOC, so everything on SRC (the SRC divider in particular) is sized for 3.3 V.\n\n1V79 is named for the default LOAD voltage. With the LOAD_CFG switch at 2.5 V (the radio fallback, DESIGN-NOTES item 5) the same net is at 2.5 V: LED current rises sharply, so keep the LED trimmers in circuit for that test.\n\nST_STO stops at a test point: it swings to VSTO (up to 2.95 V), above the BG27's I/O rail. ST_LOAD, ST_STO_RDY and ST_STO_OVDIS reach the mcu, which then uses all 18 QFN32 GPIOs (SWV dropped).\n\nGND is the only global net, so every connection between blocks is drawn on this sheet.\n\nEvery symbol comes from hardware/lib/minchu.kicad_sym, so the project opens on any machine without other symbol libraries."
 		(exclude_from_sim no)
 		(at 309.88 20.32 0)
 		(size 121.92 88.9)
@@ -220,6 +220,16 @@
 			(type default)
 		)
 		(uuid "7e5329b3-137a-44f7-837b-721ff3f19b40")
+	)
+	(wire
+		(pts
+			(xy 139.7 45.72) (xy 175.26 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "857dc96a-5d94-4822-9d59-9f91ab5539e6")
 	)
 	(wire
 		(pts
@@ -633,6 +643,16 @@
 				(justify right)
 			)
 		)
+		(pin "ST_STO_OVDIS" output
+			(at 139.7 45.72 0)
+			(uuid "46d4107b-c6bc-482a-89a1-8f4bc54dab4c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c"
@@ -1021,6 +1041,16 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "ST_STO_OVDIS" input
+			(at 175.26 45.72 180)
+			(uuid "7ce9a3d7-ac74-4d99-8640-b8bf1ec3f28b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances

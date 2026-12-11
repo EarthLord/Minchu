@@ -84,6 +84,17 @@
 		)
 		(uuid "5b52a47c-7094-45a2-82db-16fe91c5d8ac")
 	)
+	(hierarchical_label "ST_STO_OVDIS"
+		(shape input)
+		(at 50.8 160.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6e5a4159-137f-4b36-b1bf-0894c19eeb49")
+	)
 	(hierarchical_label "EN_SLEEP"
 		(shape output)
 		(at 50.8 91.44 180)

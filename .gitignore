@@ -25,3 +25,6 @@ __pycache__/
 .venv/
 venv/
 .ipynb_checkpoints/
+
+# Files the Claude desktop app saves when Claude sends one to the chat (previews, renders)
+Claude outputs/

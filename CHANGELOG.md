@@ -4,6 +4,11 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-11: Eval board harvester sheet drawn. HIGH straps float on the AEM10330's internal
+  pull-ups; EN_SLEEP pulled up (SLEEP on by default) with JP1 to disable it; CS_IN tied to SRC for
+  cold start; STO bulk MLCC reduced to 47 µF; ST_STO_OVDIS also goes to the BG27, ST_STO stays on
+  a test point.
+
 - 2026-12-11: Eval board: the Qwiic cable that powers and reads the INA228s replaces the
   bench-supply header as the wired alternative to the solar cell (break-before-make SPDT source
   switch, ferrite bead, bulk capacitor, series resistor). Test conditions are set by light level.

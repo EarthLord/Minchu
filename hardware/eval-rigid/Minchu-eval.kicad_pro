@@ -432,7 +432,7 @@
         "uuid": "0458bebc-0d15-4ded-b04f-380d9f79f2ce"
       }
     ],
-    "used_designators": "TP1-7",
+    "used_designators": "#PWR13-16,TP1-7",
     "variants": []
   },
   "sheets": [
@@ -441,44 +441,44 @@
       "Minchu-eval"
     ],
     [
-      "7723ac80-6cba-40a0-b417-778da53829bf",
-      "accel"
-    ],
-    [
-      "61e4d91e-2bf3-4c15-8f3a-bac90e9697e6",
-      "harvester"
-    ],
-    [
-      "2f1a1886-5d74-492c-8d1d-9786c2893707",
-      "leds"
-    ],
-    [
-      "89c4a836-4922-4819-9a76-34d9c6838879",
-      "mcu"
-    ],
-    [
-      "4aca9b7a-731a-46f3-8550-b65d176c08c5",
-      "misc"
-    ],
-    [
-      "325813e0-38d5-4a15-8676-a8f78cab7226",
-      "power_monitor"
-    ],
-    [
-      "85293012-d1e4-4bdc-a7e7-bcd18dcf9865",
-      "sensing"
+      "99f2d184-5201-4301-99e8-d6e2eb7dab5c",
+      "minchu_eval"
     ],
     [
       "e496b819-a935-4200-82af-d02e241f6503",
       "source"
     ],
     [
+      "325813e0-38d5-4a15-8676-a8f78cab7226",
+      "power_monitor"
+    ],
+    [
+      "61e4d91e-2bf3-4c15-8f3a-bac90e9697e6",
+      "harvester"
+    ],
+    [
       "77c74ec1-2380-42c0-a60b-a62d90d44ea1",
       "storage"
     ],
     [
-      "99f2d184-5201-4301-99e8-d6e2eb7dab5c",
-      "minchu_eval"
+      "85293012-d1e4-4bdc-a7e7-bcd18dcf9865",
+      "sensing"
+    ],
+    [
+      "89c4a836-4922-4819-9a76-34d9c6838879",
+      "mcu"
+    ],
+    [
+      "7723ac80-6cba-40a0-b417-778da53829bf",
+      "accel"
+    ],
+    [
+      "2f1a1886-5d74-492c-8d1d-9786c2893707",
+      "leds"
+    ],
+    [
+      "4aca9b7a-731a-46f3-8550-b65d176c08c5",
+      "misc"
     ]
   ],
   "text_variables": {},

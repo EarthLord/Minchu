@@ -8,9 +8,11 @@ Firmware rules that come from the hardware design. Source and full detail:
 
 - The BG27 runs straight from the AEM10330's 1.79 V rail; keep the DC-DC unused unless the
   2.5 V fallback is fitted ([ADR-0004](../../../docs/decisions/ADR-0004-single-1v79-rail.md); item 5).
-- Drive AEM10330 **EN_SLEEP** from a GPIO (proposed PD00). It has a pull-down, so it's defined while
-  the MCU is off (item 3).
-- AEM10330 status pins ST_LOAD / ST_STO_RDY go to GPIOs (proposed PC04/PC05) (item 3).
+- Drive AEM10330 **EN_SLEEP** from a GPIO (proposed PD00). It is pulled up, so SLEEP is on by
+  default, and nothing is harvested in SLEEP: pull it low whenever light is available and before
+  LED or radio bursts (item 3).
+- AEM10330 status pins ST_LOAD / ST_STO_RDY go to GPIOs (proposed PC04/PC05); ST_STO_OVDIS to a
+  spare port A/B pin. ST_STO is not connected: it swings to VSTO (item 3).
 - Supercap voltage is read on the IADC through a high-value divider (proposed PD01); a second
   divider from the solar cell detects strong light (item 3).
 - **Enable BLE only while the cell is harvesting strongly** (e.g. a phone torch), never from
