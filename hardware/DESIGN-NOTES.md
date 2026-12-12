@@ -72,7 +72,8 @@ Firmware-relevant rules from these notes are collected in
        supercap is always wired directly.
    - **Eval board:** put the STO current-sense shunt (INA228) between the supercap bank and the STO
      pin, with the bulk MLCC on the pin side. The MLCC then serves the bursts and the shunt sees the
-     bank's averaged current.
+     bank's averaged current. The INA228 reads the bus voltage through a unity buffer, so its
+     ~1 MΩ VBUS input adds no current to that reading.
 
 3. **Energy harvesting PMIC: e-peas AEM10330** (`DS-AEM10330.pdf`, QFN-40 5 × 5 mm, MSL 1)
    - SRC = solar cell. STO = supercap bank (item 2). LOAD = the single system rail for BG27, ADXL366

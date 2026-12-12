@@ -55,24 +55,73 @@ refer to it).
   test. On Qwiic, the same 3.3 V (net QWIIC_3V3) also feeds SRC through the source switch, and the
   source INA228 measures that current like any other source current.
 - The Qwiic connector (JST-SH 4-pin: GND, 3.3 V, SDA, SCL) carries the adapter's supply and the
-  I²C bus. The board's I²C pull-ups go to QWIIC_3V3 behind a jumper, since most adapters already
-  have their own.
-- For long self-discharge runs, keep the Qwiic cable plugged in, or first measure the INA228 input
-  leakage with the adapter unplugged: their inputs stay on SRC and STO either way.
+  I²C bus. The adapter is an Adafruit MCP2221A breakout, which has 5.1 kΩ pull-ups. The board adds
+  10 kΩ pull-ups to QWIIC_3V3, fitted without a jumper: about 3.4 kΩ in parallel, still fine for
+  I²C.
+- Each INA228 reads bus voltage through its own CMOS op-amp (OPA376AIDBVT, SOT-23-5, powered from
+  QWIIC_3V3) wired as a unity buffer, with 10 MΩ and 100 pF at its input. The INA228's own VBUS
+  input is about 1 MΩ while it converts: on SRC that takes µA, as much as a dim cell gives, and on
+  storage it would add ~3 µA through the shunt, as large as the sleep current being measured. The
+  buffer's error is under 0.13 mV (10 pA bias in 10 MΩ plus 25 µV offset), below one 195 µV VBUS
+  step.
+- Keep the Qwiic cable plugged in for long self-discharge runs. Unplugged, the op-amp is off and
+  each of its inputs can draw up to ~0.3 µA through its 10 MΩ, and the INA228 IN± pins stay on
+  SRC and STO with leakage the datasheet doesn't specify.
 - Load power is not measured directly: it is roughly source power minus power into storage, less
   the AEM10330's conversion losses.
 
 ## INA228 map
 
-To be filled in with the schematic.
+| Rail | Ref | I²C address | Shunt position | Shunt | Full scale (±163.84 mV) | Bus voltage |
+|---|---|---|---|---|---|---|
+| Source | U2 | 0x40 (A1 = A0 = GND) | Source switch (SRC_SEL) → SRC pin | R8, 1 Ω | ±164 mA | SRC, through U4 |
+| Storage | U3 | 0x41 (A1 = GND, A0 = VS) | Supercap bank → STO pin (bulk MLCC on the pin side) | R9, 10 Ω | ±16.4 mA | STO, through U5 |
 
-| Rail | Shunt position | INA228 address | Shunt | Range to cover |
-|---|---|---|---|---|
-| Source | Source select → SRC pin | | | µA (indoor) to ~50 mA (full sun, ISC 50.2 mA) |
-| Storage | Supercap bank → STO pin (bulk MLCC on the pin side) | | | nA–µA leakage and sleep, to tens of mA charging under a torch |
+Positive current is power into SRC on the source channel, and the bank discharging into STO on the
+storage channel.
 
-The current range is wide on both rails. Choose each shunt against the INA228's two input ranges
-(±163.84 mV / ±40.96 mV), and keep its drop small next to the cell's and the storage's voltages.
+Settings for both, written by the power logger:
+
+- ADC_CONFIG: continuous shunt and bus, temperature off (MODE = 0xB), VSHCT = 4120 µs,
+  VBUSCT = 540 µs, AVG = 256. CONFIG: ADCRANGE = 0 (±163.84 mV).
+- ENERGY and CHARGE add one product per 4.66 ms conversion cycle, without averaging, and only in
+  continuous mode. The long shunt conversion covers about 88 % of each cycle, so LED and radio
+  pulses are sampled at random rather than missed. The bus voltage moves slowly (supercaps, MPPT
+  ratio), so a short VBUS conversion loses little.
+- AVG = 256 makes CURRENT, VBUS and POWER means over 1.19 s (256 cycles) instead of 4 ms
+  snapshots, so the 1 s log agrees with the accumulators. It doesn't change ENERGY and CHARGE.
+- Short conversions with more averaging aren't quieter. For the same output period the
+  datasheet's noise-free ENOB is equal or lower (4120 µs × 1: 16.0 bits; 1052 µs × 4: 15.8;
+  280 µs × 16: 15.8; 50 µs × 64: 15.0), and the ±1 µV shunt offset is specified only for
+  conversions longer than 280 µs. They would only help to see pulse shapes, which a 1 s log over
+  I²C can't capture anyway.
+- ADCRANGE = 1 doesn't help at the low end: its finer LSB is lost in noise (5.7 µV noise-free at
+  4120 µs, against 5.0 µV on range 0), and it cuts the maximum to a quarter.
+
+### Measurement limits
+
+At 25 °C with the settings above.
+
+| Channel | Quantity | LSB | Offset, typ / max | Noise-free resolution, one conversion | Noise-free resolution, AVG = 256 (1.19 s) | Smallest reading, one conversion / 1.19 s mean | Largest reading |
+|---|---|---|---|---|---|---|---|
+| Source (U2, R8 1 Ω) | Current | 0.31 µA | 0.3 / 1 µA | 5.0 µA | 0.39 µA | 5 µA / 1 µA | 163.8 mA (164 mV drop) |
+| Storage (U3, R9 10 Ω) | Current | 31 nA | 30 / 100 nA | 0.50 µA | 39 nA | 0.5 µA / 0.1 µA | 16.4 mA (164 mV drop) |
+| Both (through U4, U5) | Bus voltage | 195 µV | 1 / 2.6 mV | ~11 mV | ~0.5 mV | ~11 mV / 2.6 mV | ~3.3 V (the op-amps' QWIIC_3V3 rail) |
+
+- Noise-free resolution is the datasheet's noise-free ENOB (Table 8-2, from peak-to-peak noise)
+  applied to the ±163.84 mV span: 327.68 mV / 2^ENOB, divided by the shunt for current. Shunt at
+  4120 µs: 16.0 bits for one conversion, 19.7 bits averaged over 256. These are typical measured
+  values, not limits.
+- The datasheet gives ENOB only for the shunt input. The bus figures assume the same ADC noise
+  scaled by the LSB ratio (195.3125 µV / 312.5 nV = 625) at 540 µs: 14.2 bits for one
+  conversion, 18.7 bits averaged. Check them on the bench with the bank at a steady voltage.
+- Bus offset includes the op-amp's ≤ 0.13 mV. Gain error adds up to ±0.05 % on both (±1.5 mV at 3 V), plus
+  the shunt's tolerance on current. The INA228 IN− bias (≤ 2.5 nA) also flows through R9, which
+  is negligible here.
+- Smallest reading is the larger of maximum offset and noise. Averaged, offset sets the floor;
+  reading it at near-zero current (source channel in the dark) and subtracting brings the source
+  floor to about 0.4 µA.
+- Full sun saturates the storage channel; torch charging fits.
 
 ## Configuration table
 

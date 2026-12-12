@@ -4,6 +4,13 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-12: Eval board power_monitor sheet drawn: Qwiic connector, INA228s on source (R8 1 Ω,
+  0x40) and storage (R9 10 Ω, 0x41). Each reads bus voltage through its own OPA376 (SOT-23-5)
+  unity buffer with a 10 MΩ input resistor, so the INA228's ~1 MΩ VBUS input loads neither SRC
+  nor the bank; the VBUS-to-GND jumpers are gone. INA228 settings (4120 µs shunt, 540 µs bus,
+  256 averages) and measurement limits recorded on the sheet and in the eval-board README. I²C
+  pull-ups are 10 kΩ, always fitted.
+
 - 2026-12-11: Eval board harvester sheet drawn. HIGH straps float on the AEM10330's internal
   pull-ups; EN_SLEEP pulled up (SLEEP on by default) with JP1 to disable it; CS_IN tied to SRC for
   cold start; STO bulk MLCC reduced to 47 µF; ST_STO_OVDIS also goes to the BG27, ST_STO stays on
