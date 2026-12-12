@@ -841,7 +841,6 @@
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1293,12 +1292,23 @@
 		(color 0 0 0 0)
 		(uuid "64f0bbdb-8d72-413b-b843-0193ed6f44d1")
 	)
-
+	(junction
+		(at 81.28 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "870f2ffd-ff7c-4f11-a721-146a04962c0a")
+	)
 	(junction
 		(at 132.08 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "97b81feb-50de-4a79-b3a9-fe3fc496f2e4")
+	)
+	(junction
+		(at 50.8 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a9e02e23-b993-4041-b459-2038e9eda1de")
 	)
 	(junction
 		(at 124.46 99.06)
@@ -1311,6 +1321,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ba88d9c9-ec5b-4c4a-a21b-0d95a50c55ab")
+	)
+	(junction
+		(at 71.12 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb8f19f1-da0c-409b-a868-bc507c05fc5c")
 	)
 	(junction
 		(at 139.7 73.66)
@@ -1362,6 +1378,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 88.9) (xy 71.12 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07a25b80-efa1-4b64-bfc3-673146ce0b4f")
+	)
+	(wire
+		(pts
 			(xy 109.22 40.64) (xy 111.76 40.64)
 		)
 		(stroke
@@ -1389,6 +1415,16 @@
 			(type default)
 		)
 		(uuid "1dadeb3a-10d7-49b7-aee8-e6dfae65beae")
+	)
+	(wire
+		(pts
+			(xy 81.28 88.9) (xy 88.9 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20ad2312-cee7-434f-9d78-a0cd0e1bfeb5")
 	)
 	(wire
 		(pts
@@ -1510,7 +1546,6 @@
 		)
 		(uuid "5aabf0bd-dc81-4730-ab59-5324f0d02a6f")
 	)
-
 	(wire
 		(pts
 			(xy 144.78 101.6) (xy 147.32 101.6)
@@ -1763,6 +1798,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 88.9) (xy 50.8 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93107965-6d0e-4015-8cb0-160cc619f20c")
+	)
+	(wire
+		(pts
 			(xy 172.72 53.34) (xy 177.8 53.34)
 		)
 		(stroke
@@ -1851,7 +1896,6 @@
 		)
 		(uuid "cd0aaef3-d9a2-4997-97ee-48d8e8706289")
 	)
-
 	(wire
 		(pts
 			(xy 162.56 27.94) (xy 170.18 27.94)
@@ -1891,6 +1935,16 @@
 			(type default)
 		)
 		(uuid "e228a754-4b4c-4fa9-aeaf-5e6298df0988")
+	)
+	(wire
+		(pts
+			(xy 71.12 88.9) (xy 81.28 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2bcbc48-6236-4d31-b93f-091939753433")
 	)
 	(wire
 		(pts
@@ -11526,7 +11580,6 @@
 		)
 		(uuid "4d3549fa-53fe-4aba-bdff-e6f612490cec")
 	)
-
 	(label "SCL"
 		(at 177.8 111.76 0)
 		(effects
@@ -11556,6 +11609,16 @@
 			(justify right bottom)
 		)
 		(uuid "ce2a90d5-9253-42bc-a3fb-9f85795caf04")
+	)
+	(label "QWIIC_3V3"
+		(at 88.9 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d5d49d1b-07a5-4733-8cfc-c198fba6878d")
 	)
 	(label "SCL"
 		(at 48.26 40.64 0)
@@ -12105,6 +12168,87 @@
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
 					(reference "#PWR71")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "minchu:C")
+		(at 81.28 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3be6b894-0cc3-4a31-8608-848c3ed183c7")
+		(property "Reference" "C23"
+			(at 83.82 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1µF"
+			(at 83.82 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 81.28 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "U5 decoupling, at its V+ pin"
+			(at 81.28 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bc3752eb-7666-4d3d-9f40-3de321decdeb")
+		)
+		(pin "2"
+			(uuid "5c6b180c-12b0-4066-a0fc-77e4a7149a67")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -12993,6 +13137,83 @@
 		)
 		(pin "1"
 			(uuid "38dcfbfc-cd30-4223-b26f-593f366327e6")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
+					(reference "#PWR65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "minchu:GND")
+		(at 71.12 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a3647a3b-e205-4547-8c92-daa83eac27ce")
+		(property "Reference" "#PWR65"
+			(at 71.12 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 71.12 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 71.12 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4389475d-f568-41a2-8808-38b70209aedf")
 		)
 		(instances
 			(project "Minchu-eval"
@@ -14005,6 +14226,173 @@
 		)
 	)
 	(symbol
+		(lib_id "minchu:GND")
+		(at 81.28 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e73fbfe8-60ca-4871-9f2b-4c7d1a543757")
+		(property "Reference" "#PWR66"
+			(at 81.28 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 81.28 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 81.28 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 81.28 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "43c520db-6393-4fc5-9398-88eefec6b84e")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
+					(reference "#PWR66")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "minchu:OPA376")
+		(at 73.66 96.52 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eb8d19fe-b97a-4c23-97f3-19116dbba7a1")
+		(property "Reference" "U5"
+			(at 68.58 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "OPA376"
+			(at 68.58 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "OPA376AIDBVT, SOT-23-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
+			(at 73.66 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8f9e8997-f907-476c-8868-86b5c6249b37")
+		)
+		(pin "5"
+			(uuid "7fcb451c-0067-46f6-9c78-2c424830693d")
+		)
+		(pin "1"
+			(uuid "8750b111-c68f-4fd3-a8b0-c771c1cc7a18")
+		)
+		(pin "3"
+			(uuid "5c87d3f1-d526-4f93-bd43-9b014532aa9d")
+		)
+		(pin "4"
+			(uuid "55611cc8-0af6-4cf1-bbe3-c40e1d5559d0")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
+					(reference "U5")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "minchu:C")
 		(at 50.8 92.71 0)
 		(unit 1)
@@ -14084,51 +14472,5 @@
 				)
 			)
 		)
-	)
-		(wire (pts (xy 40.64 88.9) (xy 50.8 88.9)) (stroke (width 0) (type default)) (uuid "93107965-6d0e-4015-8cb0-160cc619f20c"))
-		(wire (pts (xy 50.8 88.9) (xy 71.12 88.9)) (stroke (width 0) (type default)) (uuid "07a25b80-efa1-4b64-bfc3-673146ce0b4f"))
-		(wire (pts (xy 71.12 88.9) (xy 81.28 88.9)) (stroke (width 0) (type default)) (uuid "e2bcbc48-6236-4d31-b93f-091939753433"))
-		(wire (pts (xy 81.28 88.9) (xy 88.9 88.9)) (stroke (width 0) (type default)) (uuid "20ad2312-cee7-434f-9d78-a0cd0e1bfeb5"))
-		(junction (at 81.28 88.9) (diameter 0) (color 0 0 0 0) (uuid "870f2ffd-ff7c-4f11-a721-146a04962c0a"))
-		(junction (at 71.12 88.9) (diameter 0) (color 0 0 0 0) (uuid "bb8f19f1-da0c-409b-a868-bc507c05fc5c"))
-		(junction (at 50.8 88.9) (diameter 0) (color 0 0 0 0) (uuid "a9e02e23-b993-4041-b459-2038e9eda1de"))
-		(label "QWIIC_3V3" (at 88.9 88.9 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d5d49d1b-07a5-4733-8cfc-c198fba6878d"))
-		(symbol (lib_id "minchu:OPA376") (at 73.66 96.52 0) (unit 2) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "eb8d19fe-b97a-4c23-97f3-19116dbba7a1")
-		(property "Reference" "U5" (at 68.58 95.25 0) (effects (font (size 1.27 1.27)) (justify right)))
-		(property "Value" "OPA376" (at 68.58 97.79 0) (effects (font (size 1.27 1.27)) (justify right)))
-		(property "Footprint" "" (at 73.66 96.52 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 73.66 96.52 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "OPA376AIDBVT, SOT-23-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias" (at 73.66 96.52 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "2" (uuid "8f9e8997-f907-476c-8868-86b5c6249b37"))
-		(pin "5" (uuid "7fcb451c-0067-46f6-9c78-2c424830693d"))
-		(instances (project "Minchu-eval" (path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226" (reference "U5") (unit 2))))
-	)
-		(symbol (lib_id "minchu:GND") (at 71.12 104.14 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "a3647a3b-e205-4547-8c92-daa83eac27ce")
-		(property "Reference" "#PWR65" (at 71.12 110.49 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 71.12 107.95 0) (effects (font (size 1.27 1.27))))
-		(property "Footprint" "" (at 71.12 104.14 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 71.12 104.14 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "" (at 71.12 104.14 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "4389475d-f568-41a2-8808-38b70209aedf"))
-		(instances (project "Minchu-eval" (path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226" (reference "#PWR65") (unit 1))))
-	)
-		(symbol (lib_id "minchu:C") (at 81.28 92.71 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3be6b894-0cc3-4a31-8608-848c3ed183c7")
-		(property "Reference" "C23" (at 83.82 91.44 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Value" "0.1µF" (at 83.82 93.98 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "" (at 81.28 92.71 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 81.28 92.71 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "U5 decoupling, at its V+ pin" (at 81.28 92.71 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "bc3752eb-7666-4d3d-9f40-3de321decdeb"))
-		(pin "2" (uuid "5c6b180c-12b0-4066-a0fc-77e4a7149a67"))
-		(instances (project "Minchu-eval" (path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226" (reference "C23") (unit 1))))
-	)
-		(symbol (lib_id "minchu:GND") (at 81.28 96.52 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "e73fbfe8-60ca-4871-9f2b-4c7d1a543757")
-		(property "Reference" "#PWR66" (at 81.28 102.87 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Value" "GND" (at 81.28 100.33 0) (effects (font (size 1.27 1.27))))
-		(property "Footprint" "" (at 81.28 96.52 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 81.28 96.52 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "" (at 81.28 96.52 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "43c520db-6393-4fc5-9398-88eefec6b84e"))
-		(instances (project "Minchu-eval" (path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226" (reference "#PWR66") (unit 1))))
 	)
 )

@@ -159,10 +159,13 @@ Firmware-relevant rules from these notes are collected in
      - The other QFN32 EM4WU pins, PC00 (EM4WU6) and PC05 (EM4WU7), are on port C and are not
        EM2/PRS-capable.
      - INT pins are push-pull with bus keepers, so no pull resistors are needed.
+     - **Eval board:** test points on INT1, INT2 and the four SPI lines, and a 1 MΩ pull-up on CS
+       so the part stays deselected while the BG27 pins float (reset, programming). Bus keepers
+       cover only SCLK, INT1 and INT2. The pull-up draws 1.8 µA only while CS is low.
    - Interface: **SPI, 4-wire**, mode 0, 1–8 MHz, on port C pins.
      I²C is the fallback if pins run short.
-   - Power-on reset: VS must fall below VRESET for ≥ 300 ms before power returns, which a slowly
-     decaying LOAD rail may not guarantee. Firmware must issue a soft reset (0x52 → SOFT_RESET) on
+   - Power-on reset: VS must fall below VRESET (50 mV) for ≥ 300 ms before power returns, and rise
+     from 0 to 90 % within 4 ms. A slowly decaying LOAD rail may not guarantee this. Firmware must issue a soft reset (0x52 → SOFT_RESET) on
      every MCU boot.
    - Wake-up mode ≈ 191 nA; step counter +120 nA.
    - Mount on a stiffened, non-flexing section so board bending does not cause false triggers.
@@ -239,7 +242,7 @@ Firmware-relevant rules from these notes are collected in
      R ≈ (2.5 − 1.8) V / 3 mA ≈ 220 Ω is needed.
    - **Eval board:** each LED has a 330 Ω trimmer in series, with a jumper across it to short it,
      and a test point on the GPIO side for checking glitter waveforms. 330 Ω covers the 2.5 V
-     fallback.
+     fallback. The jumpers are fitted by default (0 Ω, as on the earring).
    - **Earring:** a series resistor position only if eval testing shows it's needed.
    - Driven straight from BG27 port A/B GPIOs, GPIO → (series resistor) → cathode, anode to the
      AEM10330 1.79 V rail.

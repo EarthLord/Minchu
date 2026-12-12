@@ -4,6 +4,11 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-12: Eval board accel and leds sheets drawn. ADXL366 on 1V79 over SPI, with a 1 MΩ CS
+  pull-up, test points on both interrupts and the SPI lines, and the power-on-reset limits behind
+  the firmware soft reset. Three QBLP655R LEDs, each with a 330 Ω trimmer, a bypass jumper (fitted
+  by default) and a GPIO-side test point; the current options per rail are tabled on the sheet.
+
 - 2026-12-12: Eval board power_monitor sheet drawn: Qwiic connector, INA228s on source (R8 1 Ω,
   0x40) and storage (R9 10 Ω, 0x41). Each reads bus voltage through its own OPA376 (SOT-23-5)
   unity buffer with a 10 MΩ input resistor, so the INA228's ~1 MΩ VBUS input loads neither SRC
