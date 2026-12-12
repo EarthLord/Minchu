@@ -4,6 +4,12 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-12: Eval board mcu sheet drawn: EFR32BG27 on 1V79 with AN0002.2 decoupling, 0 Ω DVDD
+  link (DC-DC off) or 2.2 µH buck option, 38.4 MHz HFXO, datasheet RF match plus a π-pad for the
+  chip antenna, Mini Simplicity debug header, and a GPIO map table. An optional 32.768 kHz crystal
+  shares PD00/PD01 with EN_SLEEP and SNS_STO through solder jumpers. SNS_SRC also feeds ACMP0 for
+  strong-light wake in EM2. ST_LOAD now stops at a test point; PC04 is a spare GPIO on a test point.
+
 - 2026-12-12: Eval board accel and leds sheets drawn. ADXL366 on 1V79 over SPI, with a 1 MΩ CS
   pull-up, test points on both interrupts and the SPI lines, and the power-on-reset limits behind
   the firmware soft reset. Three QBLP655R LEDs, each with a 330 Ω trimmer, a bypass jumper (fitted

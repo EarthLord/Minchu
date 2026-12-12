@@ -131,8 +131,9 @@ Firmware-relevant rules from these notes are collected in
      - CINT 10 µF (≥ 5 µF).
      - CLOAD 47 µF (≥ 13 µF).
      - Layout: short LIN/LOUT with no ground pour under the inductor, and caps tight to the pins.
-   - **Status pins:** ST_LOAD, ST_STO_RDY and ST_STO_OVDIS swing to VLOAD and go straight to GPIOs.
-     ST_STO swings to VSTO (up to 2.95 V), above the BG27's I/O rail, so it stays on a test point;
+   - **Status pins:** ST_LOAD, ST_STO_RDY and ST_STO_OVDIS swing to VLOAD. ST_STO_RDY and
+     ST_STO_OVDIS go straight to GPIOs. **Eval board:** ST_LOAD goes only to a test point, since
+     the BG27 runs only while LOAD is on; its GPIO (PC04) is a spare on a test point. ST_STO swings to VSTO (up to 2.95 V), above the BG27's I/O rail, so it stays on a test point;
      ST_STO_RDY and ST_STO_OVDIS cover the same thresholds. **Eval board:** test points on every AEM10330 output (status pins, SRC, STO, LOAD).
    - **Sensing for the BLE / charge-level feature**:
      - Supercap level: VSTO → high-value divider (≥ 10 MΩ total, ratio so 2.95 V reads < 1.7 V) →
@@ -191,9 +192,14 @@ Firmware-relevant rules from these notes are collected in
    - **Clocks:**
      - **38.4 MHz HFXO crystal fitted**: ±50 ppm over temperature and ageing, ESR ≤ 60 Ω, CL ≈ 10 pF.
        On-chip tuning caps, so no external load caps. HFXO pins are limited to 1.4 V.
-     - **No LFXO.** Low-frequency timing comes from the LFRCO. Its precision mode (±500 ppm,
-       recalibrated from the HFXO) is used when BLE is active; plain LFRCO or ULFRCO otherwise.
-     - PD00/PD01 are freed for GPIO.
+     - **No LFXO** on the earring. Low-frequency timing comes from the LFRCO. Its precision mode
+       (±500 ppm, recalibrated from the HFXO) is used when BLE is active; plain LFRCO or ULFRCO
+       otherwise. PD00/PD01 are freed for GPIO.
+     - **Eval board:** an optional 32.768 kHz crystal (CL 7 pF, ESR ≤ 100 kΩ; LFXO GAIN 1, no
+       external caps since the tuning caps are on-chip) shares PD00/PD01 with EN_SLEEP and SNS_STO
+       through two 3-pad solder jumpers (B–C, the GPIO functions, by default). With the crystal
+       selected, SLEEP stays on through its pull-up and STO is read only by the INA228. This
+       compares LFXO and LFRCO timing and current.
    - Expected current at 1.8 V, DC-DC off:
      - EM2: ≈ 2.2 µA (full RAM, RTC on LFRCO).
      - EM4: ≈ 0.14 µA.
@@ -211,19 +217,24 @@ Firmware-relevant rules from these notes are collected in
    - Debug: SWCLK PA01, SWDIO PA02, optional SWV PA03, RESETn, plus GND and VTARGET (= rail).
      Most debuggers only sense VTARGET as the I/O reference and don't power the board, so the rail
      must already be up for programming.
-     - **Eval board:** standard SWD header. Power SRC from the Qwiic 3.3 V (source switch on Qwiic,
+     - **Eval board:** Mini Simplicity header (1.27 mm 2 × 5) for the Simplicity Link Debugger:
+       1 VTARGET, 2 GND, 3 RST, 7 SWDIO, 8 SWCLK; SWO, VCOM and PTI unused. Never switch on the
+       debugger's 3.3 V target supply, which would back-feed 1V79. Power SRC from the Qwiic 3.3 V (source switch on Qwiic,
        item 3), so LOAD comes up through the AEM10330 as normal and nothing is back-fed.
      - **Earring:** charge from light, or use a rail test pad only if e-peas confirms that
        back-feeding LOAD is allowed.
-   - Pin plan *(proposed, final at schematic)*:
-     - PA05 ← ACC_INT1; PB01 ← ACC_INT2.
-     - LEDs on PA00, PA04, PA06, PB00, PB02 (+ PA03 if SWV is dropped). **Eval board:** 3 LEDs on
-       three of these.
-     - SPI on PC00–PC03.
-     - ST_LOAD and ST_STO_RDY on PC04/PC05; ST_STO_OVDIS on a spare port A/B pin.
-     - **Eval board:** with 3 LEDs, the two spare LED pins and PA03 (SWV dropped) take SNS_SRC,
-       SNS_EN and ST_STO_OVDIS, so all 18 GPIOs are used.
-     - EN_SLEEP on PD00; VSTO sense on PD01 (IADC is routable on all ports).
+   - Pin plan. **Eval board (final, GPIO map table on the mcu sheet):**
+     - PA00 SNS_SRC: IADC0 and ACMP0 (analog bus AEVEN0 → IADC0, AEVEN1 → ACMP0). ACMP0 compares it
+       with its 1.25 V reference divider in EM2 (≈ 81 nA + 66 nA) and wakes the BG27 on strong
+       light, so no periodic ADC sampling is needed.
+     - PA01/PA02 SWCLK/SWDIO; PA03 SNS_EN (SWV dropped).
+     - PA04, PA06, PB00 LED0–2: LETIMER0.OUT0/OUT1 and a PRS channel, all usable in EM2.
+     - PA05 ACC_INT1 (EXTI5, EM4WU0); PB01 ACC_INT2 (EXTI1, EM4WU3); PB02 ST_STO_OVDIS (EXTI2,
+       EM2 wake). EXTI0–3 map only to pins 0–3 and EXTI4–7 to pins 4–7, so these don't clash.
+     - PC00–PC03 SPI on USART0 (EM0/EM1 only; port C keeps the A/B pins free).
+     - PC04 spare on a test point; PC05 ST_STO_RDY (EM4WU7, optional EM4 wake).
+     - PD00 EN_SLEEP, PD01 SNS_STO (IADC0 via CDODD0), or the LFXO crystal (see Clocks).
+     - **Earring:** same scheme; LEDs on PA00, PA04, PA06, PB00, PB02 (+ PA03 if SWV is dropped).
 
 6. **LEDs: QT Brightek QBLP655R-R03-S2897**, eval board 3, earring quantity TBD (`QBLP655R-R03-S2897.pdf`)
    - Reverse-mount 1205 (3.2 × 1.2 × 1.1 mm), AlInGaP red, λD 618 nm typ, 140° viewing angle.

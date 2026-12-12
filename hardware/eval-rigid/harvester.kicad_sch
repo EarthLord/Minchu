@@ -2295,7 +2295,7 @@
 		)
 		(uuid "213e585f-d596-42cd-ae88-763aa22f6065")
 	)
-	(text "ST_STO swings to VSTO (up to 2.95 V), above\nthe BG27's I/O rail: test point only. ST_STO_RDY\nand ST_STO_OVDIS carry the same thresholds."
+	(text "ST_STO swings to VSTO (up to 2.95 V), above\nthe BG27's I/O rail: test point only. ST_STO_RDY\nand ST_STO_OVDIS carry the same thresholds.\nST_LOAD: test point only; the BG27 runs only\nwhile LOAD is on."
 		(exclude_from_sim no)
 		(at 233.68 142.24 0)
 		(effects
@@ -3241,16 +3241,7 @@
 		)
 		(uuid "9424ce0f-6213-4bd0-82ac-e944e9e93e9d")
 	)
-	(wire
-		(pts
-			(xy 215.9 124.46) (xy 231.14 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "966337a5-1ffb-4558-a469-f02c8c990846")
-	)
+
 	(wire
 		(pts
 			(xy 93.98 73.66) (xy 93.98 76.2)
@@ -19983,17 +19974,7 @@
 		)
 		(uuid "2903e8d5-ed96-400e-b753-df47bbf446cc")
 	)
-	(hierarchical_label "ST_LOAD"
-		(shape output)
-		(at 231.14 124.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "37b1e20d-49d5-4d01-9d6d-6cff5d19b48d")
-	)
+
 	(hierarchical_label "SRC"
 		(shape input)
 		(at 30.48 48.26 180)

@@ -46,8 +46,9 @@ Settings:
 - EN_SLEEP is pulled up, so SLEEP is on by default. Nothing is harvested in SLEEP, so firmware
   must pull EN_SLEEP low whenever light is available; a board without running firmware charges
   only to VCHRDY.
-- ST_LOAD, ST_STO_RDY and ST_STO_OVDIS go straight to GPIOs. ST_STO swings to VSTO, above the
-  BG27's I/O rail, so it does not.
+- ST_STO_RDY and ST_STO_OVDIS go straight to GPIOs. ST_STO swings to VSTO, above the BG27's I/O
+  rail, so it does not. On the eval board ST_LOAD stops at a test point: the BG27 only runs while
+  LOAD is on.
 - The AEM10330's own standby current is not yet confirmed from the datasheet; the power budget
   assumes ≈ 0.9 µA. At a 5–10 µA load this matters, so confirm it and measure it on the eval board.
 - Programming may need the LOAD rail back-fed. Whether that's allowed is an open question for
