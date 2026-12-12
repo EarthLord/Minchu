@@ -146,6 +146,14 @@ Firmware-relevant rules from these notes are collected in
        reason the AEM10330's pin straps were preferred over resistor strings. Alternatives: a
        low-value divider switched on by a GPIO only while measuring, or the AEM10330 status pins.
        **Eval board:** fit both the high-value and the GPIO-switched dividers and compare.
+     - **Eval board, as drawn:** per rail, a 10 MΩ + 10 MΩ divider (always on, 0.15–0.17 µA) and a
+       100 kΩ + 100 kΩ divider switched on the rail side by a P-MOSFET (DMG1013T) with an
+       N-MOSFET gate driver (DMG1012T) on SNS_EN. Both have a ratio of 0.5 (3.3 V reads 1.65 V).
+       A 3-pad solder jumper per rail picks which tap reaches the 100 nF ADC node (high-value by
+       default). The switch sits on the rail side because a low-side switch would leave the ADC pin
+       at the rail voltage, above IOVDD, while off. SNS_EN has a 1 MΩ pull-down so both switches
+       stay off while the BG27 pins float. Only the always-on SRC divider can feed ACMP0 while the
+       BG27 sleeps. IADC: internal 1.21 V reference with analog gain 0.5 (2.42 V full scale).
 
 4. **Accelerometer: ADI ADXL366** (`adxl366.pdf`, 12-terminal LGA 2.2 × 2.3 × 0.87 mm)
    - **VS and VDDIO both on the AEM10330 1.79 V rail** (part range 1.1–3.6 V). Resistance between VS and

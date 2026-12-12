@@ -43,7 +43,7 @@ refer to it).
 | Bulk MLCC on the STO pin, 47 µF | Whether it's needed, and whether 47 µF keeps STO clear of VOVDIS in the dark | item 2 |
 | JP1: EN_SLEEP to GND | (test utility) Sleep off for programming and bench tests | item 3 |
 | Source switch: solar cell or Qwiic 3.3 V (SPDT, break-before-make; ferrite, bulk cap, series resistor) | (test utility) | item 3 |
-| High-value and GPIO-switched sensing dividers on VSTO and SRC | Whether high-value dividers are reliable enough | item 3 |
+| High-value and GPIO-switched sensing dividers on VSTO and SRC, picked by solder jumpers JP8/JP9 (default high-value) | Whether high-value dividers are reliable enough | item 3 |
 | 3 LEDs with test points on the GPIO side | Glitter waveforms and timing | item 6 |
 | 330 Ω trimmer in series with each LED, jumper across it | Whether a current-limit resistor is needed | item 6 |
 | ADXL366 / ADXL367 on one footprint | Whether the step counter is useful | ADR-0006 |

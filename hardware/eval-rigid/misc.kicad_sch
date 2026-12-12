@@ -4,29 +4,265 @@
 	(generator_version "10.0")
 	(uuid "7c1623f1-4185-4769-bb64-db17e7133e6f")
 	(paper "A4")
-	(title_block
-		(title "Minchu eval board: misc")
-		(comment 1 "CERN-OHL-W-2.0")
-	)
-	(lib_symbols)
-	(text_box "TO DRAW\nMISC\nMounting holes, fiducials and logos. No connections to the circuit."
+	(title_block (title "Minchu eval board: misc") (comment 1 "CERN-OHL-W-2.0"))
+	(lib_symbols
+		(symbol "minchu:MountingHole"
+		(pin_names
+			(offset 1.016)
+		)
 		(exclude_from_sim no)
-		(at 25.4 25.4 0)
-		(size 177.8 38.1)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "H"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
-			(justify left top)
 		)
-		(uuid "68219616-59c6-4b1e-8c30-f3393566bad1")
+		(property "Value" "MountingHole"
+			(at 0 3.175 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "MountingHole_0_1"
+			(circle
+				(center 0 0)
+				(radius 1.27)
+				(stroke
+					(width 1.27)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
 	)
+		(symbol "minchu:Fiducial"
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FID"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at 0 3.175 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fiducial Marker"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "fiducial marker"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Fiducial*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Fiducial_0_1"
+			(circle
+				(center 0 0)
+				(radius 1.27)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	)
+	(text "MOUNTING HOLES" (exclude_from_sim no) (at 25.4 30.48 0) (effects (font (size 1.524 1.524) (bold yes)) (justify left bottom)) (uuid "b39d4fb8-df4d-4741-ba3d-63c18e129696"))
+	(symbol (lib_id "minchu:MountingHole") (at 38.1 45.72 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "b665e205-8638-4a83-ada9-093b9ec435ac")
+		(property "Reference" "H1" (at 38.1 40.64 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "MountingHole" (at 38.1 52.07 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 38.1 45.72 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 38.1 45.72 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Corner mounting hole, no connection" (at 38.1 45.72 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(instances (project "Minchu-eval" (path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/4aca9b7a-731a-46f3-8550-b65d176c08c5" (reference "H1") (unit 1))))
+	)
+	(symbol (lib_id "minchu:MountingHole") (at 58.42 45.72 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "36745b56-24f6-457b-b510-36861140b30b")
+		(property "Reference" "H2" (at 58.42 40.64 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "MountingHole" (at 58.42 52.07 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 58.42 45.72 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 58.42 45.72 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Corner mounting hole, no connection" (at 58.42 45.72 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(instances (project "Minchu-eval" (path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/4aca9b7a-731a-46f3-8550-b65d176c08c5" (reference "H2") (unit 1))))
+	)
+	(symbol (lib_id "minchu:MountingHole") (at 78.74 45.72 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "12583fba-493f-4956-93c4-83aa0718fb78")
+		(property "Reference" "H3" (at 78.74 40.64 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "MountingHole" (at 78.74 52.07 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 78.74 45.72 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 78.74 45.72 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Corner mounting hole, no connection" (at 78.74 45.72 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(instances (project "Minchu-eval" (path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/4aca9b7a-731a-46f3-8550-b65d176c08c5" (reference "H3") (unit 1))))
+	)
+	(symbol (lib_id "minchu:MountingHole") (at 99.06 45.72 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "de48b832-ea5e-4c7a-a082-81e11d41c968")
+		(property "Reference" "H4" (at 99.06 40.64 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "MountingHole" (at 99.06 52.07 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 99.06 45.72 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 99.06 45.72 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Corner mounting hole, no connection" (at 99.06 45.72 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(instances (project "Minchu-eval" (path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/4aca9b7a-731a-46f3-8550-b65d176c08c5" (reference "H4") (unit 1))))
+	)
+	(text "• One in each corner; size set at layout\n• Not connected to GND: metal stand-offs can't add a second\n   ground path to the bench besides the Qwiic cable" (exclude_from_sim no) (at 25.4 60.96 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "6ba2f933-1170-4309-b47c-08dc69c4c24c"))
+	(text "FIDUCIALS" (exclude_from_sim no) (at 25.4 80.01 0) (effects (font (size 1.524 1.524) (bold yes)) (justify left bottom)) (uuid "ab1fd540-00c5-47ab-8e0a-afc1084c9072"))
+	(symbol (lib_id "minchu:Fiducial") (at 38.1 93.98 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "367cfc1b-47c8-453c-9e3e-e4252942c23c")
+		(property "Reference" "FID1" (at 38.1 88.9 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Fiducial" (at 38.1 99.06 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 38.1 93.98 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 38.1 93.98 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Assembly fiducial, component side" (at 38.1 93.98 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(instances (project "Minchu-eval" (path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/4aca9b7a-731a-46f3-8550-b65d176c08c5" (reference "FID1") (unit 1))))
+	)
+	(symbol (lib_id "minchu:Fiducial") (at 58.42 93.98 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "1deadad7-be54-4279-af49-853032bea440")
+		(property "Reference" "FID2" (at 58.42 88.9 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Fiducial" (at 58.42 99.06 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 58.42 93.98 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 58.42 93.98 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Assembly fiducial, component side" (at 58.42 93.98 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(instances (project "Minchu-eval" (path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/4aca9b7a-731a-46f3-8550-b65d176c08c5" (reference "FID2") (unit 1))))
+	)
+	(symbol (lib_id "minchu:Fiducial") (at 78.74 93.98 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "15e78107-9a98-41e4-bb38-76efcf41ec46")
+		(property "Reference" "FID3" (at 78.74 88.9 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "Fiducial" (at 78.74 99.06 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 78.74 93.98 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 78.74 93.98 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Assembly fiducial, component side" (at 78.74 93.98 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(instances (project "Minchu-eval" (path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/4aca9b7a-731a-46f3-8550-b65d176c08c5" (reference "FID3") (unit 1))))
+	)
+	(text "• Three on the component side, in an L across the board, for\n   the pick-and-place camera\n• Single-sided assembly, so none on the back" (exclude_from_sim no) (at 25.4 106.68 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "24c2537d-c26e-4a20-9490-69d25481973a"))
+	(text "LOGOS" (exclude_from_sim no) (at 25.4 127.0 0) (effects (font (size 1.524 1.524) (bold yes)) (justify left bottom)) (uuid "854021ba-6ed4-43e2-a9a6-ab0abc1af54f"))
+	(text "• Added at layout as silkscreen graphics: no schematic symbol\n• Keep them clear of the antenna keep-out and the LED holes" (exclude_from_sim no) (at 25.4 132.08 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "aa30fde6-09a5-4d97-bd15-cb08186f3a61"))
+	(embedded_fonts no)
 )

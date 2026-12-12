@@ -4,6 +4,12 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-12: Eval board sensing and misc sheets drawn. Per rail (SRC, STO): an always-on
+  10 MΩ + 10 MΩ divider and a 100 kΩ + 100 kΩ divider switched on the rail side by a P-MOSFET
+  driven from SNS_EN, with a solder jumper choosing which feeds the ADC node. Misc: four mounting
+  holes (not connected) and three fiducials; logos are added at layout. Q_NMOS_GSD added to the
+  symbol library.
+
 - 2026-12-12: Eval board mcu sheet drawn: EFR32BG27 on 1V79 with AN0002.2 decoupling, 0 Ω DVDD
   link (DC-DC off) or 2.2 µH buck option, 38.4 MHz HFXO, datasheet RF match plus a π-pad for the
   chip antenna, Mini Simplicity debug header, and a GPIO map table. An optional 32.768 kHz crystal
