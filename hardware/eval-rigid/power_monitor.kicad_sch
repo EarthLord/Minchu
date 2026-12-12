@@ -1119,7 +1119,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "• Load on SRC / STO ≤ 10 pA with buffer; without it VBUS pin \n   (~1 MΩ) would draw ~3 µA, as much as a dim cell or sleep\n• Buffer error ≤ 0.13 mV (10 pA × 10 MΩ + 25 µV) < 1 LSB\n• INA228 VBUS offset dominates: 0.4 mV typ / max;\n   gain ±0.05 % (±1.5 mV at 3 V)\n• Noise ~11 mV pp per 540 µs reading, ~0.5 mV at\n   AVG 256 (shunt ENOB × 625, to check on the bench)\n• Range 0 to ~3.3 V: U4, U5 run on QWIIC_3V3\n• 10M + 100 pF: τ = 1 ms, keeps RF out of the op-amp\n• Cable out: ≤ 0.3 µA per input into the unpowered op-amp"
+	(text "• Load on SRC / STO ≤ 10 pA with buffer; without it VBUS pin \n   (~1 MΩ) would draw ~3 µA, as much as a dim cell or sleep\n• Buffer error ≤ 0.13 mV (10 pA × 10 MΩ + 25 µV) < 1 LSB\n• INA228 VBUS offset dominates: 1 / 2.5 mV typ / max;\n   gain ±0.05 % (±1.5 mV at 3 V)\n• Noise ~11 mV pp per 540 µs reading, ~0.5 mV at\n   AVG 256 (shunt ENOB × 625, to check on the bench)\n• Range 0 to ~3.3 V: U4, U5 run on QWIIC_3V3\n• 10M + 100 pF: τ = 1 ms, keeps RF out of the op-amp\n• Cable out: ≤ 0.3 µA per input into the unpowered op-amp"
 		(exclude_from_sim no)
 		(at 25.4 110.49 0)
 		(effects
