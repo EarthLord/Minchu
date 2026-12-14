@@ -129,6 +129,17 @@
 		)
 		(uuid "613f6013-7ee1-4134-8802-24821e206a87")
 	)
+	(text "• Rigid test bed for the earring circuit, using the\n   earring's small parts\n• Measures harvested and used power (INA228s on Qwiic)\n• Options on switches and jumpers: 1.79 / 2.5 V rail,\n   storage thresholds, supercap count, LED resistance\n• Results decide what goes on the earring"
+		(exclude_from_sim no)
+		(at 202.692 98.806 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left top)
+		)
+		(uuid "96e8fffe-99d2-44b4-963a-438e1ea1de24")
+	)
 	(text "Energy Harvester"
 		(exclude_from_sim no)
 		(at 114.046 117.348 0)
@@ -141,17 +152,16 @@
 		)
 		(uuid "c16e2b39-26be-4f31-a6cc-9fbea7eede87")
 	)
-	(text "TBD"
+	(text "• Red LEDs glitter as the head moves, sensed by an\n   accelerometer\n• Runs only on a tiny solar cell and supercaps:\n   no battery, no charging\n• Patterns set over BLE from a phone held next to it"
 		(exclude_from_sim no)
-		(at 225.552 32.512 0)
+		(at 202.692 78.486 0)
 		(effects
 			(font
-				(size 2.54 2.54)
-				(thickness 0.508)
-				(bold yes)
+				(size 1.524 1.524)
 			)
+			(justify left top)
 		)
-		(uuid "cd818810-7825-4782-9ef3-c703d7c72b29")
+		(uuid "d0aad748-5573-432b-b8cb-c11c57d955fd")
 	)
 	(text "QWIIC\ncable"
 		(exclude_from_sim no)
@@ -177,6 +187,19 @@
 		)
 		(uuid "d9d19aa9-1ac4-4546-a8ce-af94db03471b")
 	)
+	(text "THIS EVAL BOARD"
+		(exclude_from_sim no)
+		(at 202.692 93.726 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "dcc10093-1ef9-4232-b196-0ab0152e9704")
+	)
 	(text "Signal"
 		(exclude_from_sim no)
 		(at 170.688 144.272 0)
@@ -187,25 +210,18 @@
 		)
 		(uuid "f3150772-a49f-4c0b-afb3-f4b48a7d152c")
 	)
-	(text_box "BENCH SET-UP: WHY IT IS ARRANGED THIS WAY\n\nMeasurement is powered from the PC, not from the board.\nThe INA228s run on the Qwiic cable's 3.3 V. Board currents go down to µA; powering the monitors from 1V79 or the supercaps would add their own draw to what they measure, and the readings would depend on the BG27 firmware.\n\nQwiic 3.3 V also stands in for the solar cell.\nThe Simplicity Link only senses VTARGET as the I/O reference and doesn't power the board, and back-feeding the harvester's LOAD output is still an open question (ADR-0003). So the board is powered for programming through SRC, the same way the cell powers it: plug in Qwiic and set the source switch to Qwiic, or put the cell under strong light.\n- In the Qwiic position the measurement side is no longer isolated from the circuit: it feeds SRC through the source switch and a series resistor. In the cell position the two share only GND.\n\nLight level, not voltage, is the test variable.\nThere is no adjustable supply input. Source conditions are set by lamp or torch brightness and distance: record both in every validation report, or runs won't be repeatable.\n\nBLE is tested under strong light only.\nThe earring runs BLE only while the cell harvests strongly (phone torch), never from supercap storage alone. A BLE test in dim light or with the light off is not an earring condition.\n\nLong self-discharge runs: keep the Qwiic cable plugged in, or first measure the INA228 input leakage with the adapter unplugged. Their inputs stay on SRC and STO either way, and the storage currents of interest are nA to µA."
+	(text "THE EARRING"
 		(exclude_from_sim no)
-		(at 193.04 38.354 0)
-		(size 83.82 65.786)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
+		(at 202.692 73.406 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
 			)
 			(justify left top)
 		)
-		(uuid "7fc88d60-7bb7-4f1f-af7b-856da84aa572")
+		(uuid "f8141f26-bf01-4a16-88b9-640de4e8e7e1")
 	)
 	(polyline
 		(pts
