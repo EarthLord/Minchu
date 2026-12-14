@@ -49,12 +49,12 @@ flowchart TB
     rail ==>|"anodes"| led
 
     %% Signals (links 6-12)
-    mcu -->|"cathodes, GPIO sink"| led
-    mcu <-->|"SPI, INT1, INT2"| acc
+    mcu -->|"cathodes,<br/>GPIO sink"| led
+    mcu <-->|"SPI,<br/>INT1,<br/>INT2"| acc
     mcu -->|"EN_SLEEP"| aem
     aem -->|"storage status"| mcu
     sc -->|"solar cell<br/>voltage"| mcu
-    cap -->|"supercap voltage"| mcu
+    cap -->|"supercap<br/>voltage"| mcu
     mcu <-->|"RF"| ant
 
     %% Light and radio (links 13-14)
