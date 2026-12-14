@@ -4,6 +4,23 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-14: Eval board: the AEM10330 custom-mode divider R1–R4 is fitted, connected by open
+  solder jumpers JP12–JP15 (all closed plus SW2 for custom mode). Values moved to E96 parts JLC
+  stocks: 1.58 M / 5.9 M / 17.8 M / 11.5 M, giving VOVCH 3.20 V, VCHRDY 1.26 V, VOVDIS 1.05 V.
+
+- 2026-12-14: Eval board: both BG27 supply options are fitted and chosen with solder jumpers.
+  JP10 (bridged by default) replaces the R15 0 Ω link for DC-DC off at 1.79 V; JP11 (open) puts
+  L2 on DVDD for the 2.5 V DC-DC option. L2 and C30 are no longer DNP.
+
+- 2026-12-14: Eval PCB: passives and crystals of the harvester, mcu and accel sheets placed around
+  their ICs (not routed); ADXL366 and solar-cell footprints replace their silkscreen outlines.
+  Copper-pour keep-out under the AEM10330 inductor L1. Footprints for the passives and crystals
+  added to `minchu.pretty`; Y1 uses a renumbered 2016 4-pin crystal footprint.
+
+- 2026-12-14: Eval board: every cap of 1 µF or less on the mcu and accel sheets is now 0201, the
+  size planned for the earring, except DECOUPLE (0402 X7R). Every part has a new `Function` field
+  holding what it does in the circuit; `Description` now says what the part is.
+
 - 2026-12-13: Eval PCB started: 115 × 80 mm, 4 layers (In1.Cu and In2.Cu as GND planes), 2.5 mm
   corner radius with M3 holes on the corner centres. ICs, Qwiic and Mini Simplicity connectors
   placed and linked to the schematic; parts still without footprints (SC1, U6, C6–C16, D1–D3)

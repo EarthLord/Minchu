@@ -2051,7 +2051,18 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point"
+			(at 91.44 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "test point"
 			(at 91.44 127 0)
 			(hide yes)
 			(show_name no)
@@ -2150,7 +2161,18 @@
 				)
 			)
 		)
-		(property "Description" "A–C: high-value divider (default); B–C: switched divider"
+		(property "Description" "3-pad solder jumper"
+			(at 63.5 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "A–C: high-value divider (default); B–C: switched divider"
 			(at 63.5 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -2256,7 +2278,18 @@
 				)
 			)
 		)
-		(property "Description" "Switched divider top, 1 %"
+		(property "Description" "100kΩ ±1% 100mW 0603 thick film resistor"
+			(at 53.34 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Switched divider top, 1 %"
 			(at 53.34 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2436,7 +2469,18 @@
 				)
 			)
 		)
-		(property "Description" "High-value divider bottom, 1 %"
+		(property "Description" "10MΩ ±1% 100mW 0603 thick film resistor"
+			(at 76.2 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "High-value divider bottom, 1 %"
 			(at 76.2 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -2539,7 +2583,18 @@
 				)
 			)
 		)
-		(property "Description" "TPS22917DBVR load switch, SOT-23-6"
+		(property "Description" "Load switch, 1-5.5V, 2A, 80mΩ, 10nA off, SOT-23-6"
+			(at 43.18 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "TPS22917DBVR load switch, SOT-23-6"
 			(at 43.18 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -2653,7 +2708,18 @@
 				)
 			)
 		)
-		(property "Description" "A–C: high-value divider (default); B–C: switched divider"
+		(property "Description" "3-pad solder jumper"
+			(at 63.5 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "A–C: high-value divider (default); B–C: switched divider"
 			(at 63.5 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -2759,7 +2825,18 @@
 				)
 			)
 		)
-		(property "Description" "High-value divider top, 1 %"
+		(property "Description" "10MΩ ±1% 100mW 0603 thick film resistor"
+			(at 76.2 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "High-value divider top, 1 %"
 			(at 76.2 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -2939,7 +3016,18 @@
 				)
 			)
 		)
-		(property "Description" "High-value divider top, 1 %"
+		(property "Description" "10MΩ ±1% 100mW 0603 thick film resistor"
+			(at 76.2 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "High-value divider top, 1 %"
 			(at 76.2 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -3196,7 +3284,18 @@
 				)
 			)
 		)
-		(property "Description" "TPS22917DBVR load switch, SOT-23-6"
+		(property "Description" "Load switch, 1-5.5V, 2A, 80mΩ, 10nA off, SOT-23-6"
+			(at 43.18 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "TPS22917DBVR load switch, SOT-23-6"
 			(at 43.18 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -3311,7 +3410,18 @@
 				)
 			)
 		)
-		(property "Description" "Switched divider bottom, 1 %"
+		(property "Description" "100kΩ ±1% 100mW 0603 thick film resistor"
+			(at 53.34 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Switched divider bottom, 1 %"
 			(at 53.34 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -3414,7 +3524,18 @@
 				)
 			)
 		)
-		(property "Description" "Switched divider bottom, 1 %"
+		(property "Description" "100kΩ ±1% 100mW 0603 thick film resistor"
+			(at 53.34 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Switched divider bottom, 1 %"
 			(at 53.34 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -3517,7 +3638,18 @@
 				)
 			)
 		)
-		(property "Description" "Reservoir for the 5 MΩ divider: supplies the IADC sampling charge"
+		(property "Description" "100nF 16V X7R ±10% 0402 MLCC"
+			(at 88.9 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Reservoir for the 5 MΩ divider: supplies the IADC sampling charge"
 			(at 88.9 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3697,7 +3829,18 @@
 				)
 			)
 		)
-		(property "Description" "High-value divider bottom, 1 %"
+		(property "Description" "10MΩ ±1% 100mW 0603 thick film resistor"
+			(at 76.2 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "High-value divider bottom, 1 %"
 			(at 76.2 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3800,7 +3943,18 @@
 				)
 			)
 		)
-		(property "Description" "Switched divider top, 1 %"
+		(property "Description" "100kΩ ±1% 100mW 0603 thick film resistor"
+			(at 53.34 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Switched divider top, 1 %"
 			(at 53.34 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3980,7 +4134,18 @@
 				)
 			)
 		)
-		(property "Description" "Reservoir for the 5 MΩ divider: supplies the IADC sampling charge"
+		(property "Description" "100nF 16V X7R ±10% 0402 MLCC"
+			(at 88.9 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Reservoir for the 5 MΩ divider: supplies the IADC sampling charge"
 			(at 88.9 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -4083,7 +4248,18 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point"
+			(at 91.44 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "test point"
 			(at 91.44 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -4260,7 +4436,18 @@
 				)
 			)
 		)
-		(property "Description" "SNS_EN pull-down: switches off if the BG27 resets mid-reading"
+		(property "Description" "1MΩ ±1% 100mW 0603 thick film resistor"
+			(at 45.72 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "SNS_EN pull-down: switches off if the BG27 resets mid-reading"
 			(at 45.72 158.75 0)
 			(hide yes)
 			(show_name no)

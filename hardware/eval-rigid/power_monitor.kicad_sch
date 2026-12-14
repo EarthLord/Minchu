@@ -11750,7 +11750,18 @@
 				)
 			)
 		)
-		(property "Description" "C0G, RF filter at the buffer input"
+		(property "Description" "100pF 50V C0G ±5% 0402 MLCC"
+			(at 124.46 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "C0G, RF filter at the buffer input"
 			(at 124.46 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -11853,7 +11864,18 @@
 				)
 			)
 		)
-		(property "Description" "SDA pull-up"
+		(property "Description" "10kΩ ±1% 100mW 0603 thick film resistor"
+			(at 68.58 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "SDA pull-up"
 			(at 68.58 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -11954,7 +11976,18 @@
 				)
 			)
 		)
-		(property "Description" "Buffer input resistor, limits current into the op-amp when unpowered"
+		(property "Description" "10MΩ ±1% 100mW 0603 thick film resistor"
+			(at 115.57 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Buffer input resistor, limits current into the op-amp when unpowered"
 			(at 115.57 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -12055,7 +12088,18 @@
 				)
 			)
 		)
-		(property "Description" "Buffer input resistor, limits current into the op-amp when unpowered"
+		(property "Description" "10MΩ ±1% 100mW 0603 thick film resistor"
+			(at 115.57 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Buffer input resistor, limits current into the op-amp when unpowered"
 			(at 115.57 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -12125,7 +12169,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1µF"
+		(property "Value" "10µF"
 			(at 66.04 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12158,7 +12202,7 @@
 				)
 			)
 		)
-		(property "Description" "Bulk at the Qwiic connector"
+		(property "Description" "10µF 6.3V X5R ±20% 0402 MLCC"
 			(at 63.5 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -12169,7 +12213,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C52923"
+		(property "Function" "Bulk at the Qwiic connector"
 			(at 63.5 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -12180,7 +12224,18 @@
 				)
 			)
 		)
-		(property "PN" "CL05A105KA5NQNC"
+		(property "JLC_PN" "C15525"
+			(at 63.5 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL05A106MQ5NUNC"
 			(at 63.5 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -12338,7 +12393,18 @@
 				)
 			)
 		)
-		(property "Description" "U5 decoupling, at its V+ pin"
+		(property "Description" "100nF 16V X7R ±10% 0402 MLCC"
+			(at 81.28 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "U5 decoupling, at its V+ pin"
 			(at 81.28 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -12439,7 +12505,18 @@
 				)
 			)
 		)
-		(property "Description" "Qwiic: 1 GND, 2 3.3 V, 3 SDA, 4 SCL"
+		(property "Description" "JST SH 4-pin header, 1.0 mm, right angle, SMD"
+			(at 38.1 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Qwiic: 1 GND, 2 3.3 V, 3 SDA, 4 SCL"
 			(at 38.1 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -12625,7 +12702,18 @@
 				)
 			)
 		)
-		(property "Description" "SCL pull-up"
+		(property "Description" "10kΩ ±1% 100mW 0603 thick film resistor"
+			(at 58.42 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "SCL pull-up"
 			(at 58.42 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -12728,7 +12816,18 @@
 				)
 			)
 		)
-		(property "Description" "INA228 VS decoupling"
+		(property "Description" "100nF 16V X7R ±10% 0402 MLCC"
+			(at 170.18 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "INA228 VS decoupling"
 			(at 170.18 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -12985,7 +13084,18 @@
 				)
 			)
 		)
-		(property "Description" "OPA376AIDBVR, SOT-23-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
+		(property "Description" "Low-noise, low-offset CMOS rail-to-rail op-amp, SOT-23-5"
+			(at 43.18 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "OPA376AIDBVR, SOT-23-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
 			(at 43.18 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -13097,7 +13207,18 @@
 				)
 			)
 		)
-		(property "Description" "OPA376AIDBVR, SOT-23-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
+		(property "Description" "Low-noise, low-offset CMOS rail-to-rail op-amp, SOT-23-5"
+			(at 137.16 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "OPA376AIDBVR, SOT-23-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
 			(at 137.16 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -13286,7 +13407,18 @@
 				)
 			)
 		)
-		(property "Description" "INA228 VS decoupling"
+		(property "Description" "100nF 16V X7R ±10% 0402 MLCC"
+			(at 170.18 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "INA228 VS decoupling"
 			(at 170.18 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -13543,7 +13675,18 @@
 				)
 			)
 		)
-		(property "Description" "OPA376AIDBVR, SOT-23-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
+		(property "Description" "Low-noise, low-offset CMOS rail-to-rail op-amp, SOT-23-5"
+			(at 137.16 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "OPA376AIDBVR, SOT-23-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
 			(at 137.16 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -13809,7 +13952,18 @@
 				)
 			)
 		)
-		(property "Description" "TI INA228 20-bit power / energy / charge monitor"
+		(property "Description" "20-bit I²C power monitor, ±163.84mV shunt range, VSSOP-10"
+			(at 162.56 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "TI INA228 20-bit power / energy / charge monitor"
 			(at 162.56 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -13934,7 +14088,18 @@
 				)
 			)
 		)
-		(property "Description" "Current shunt, 0.1 %, low TCR, Kelvin pads"
+		(property "Description" "10Ω ±0.1% 25ppm/°C 100mW 0603 thin film resistor"
+			(at 135.89 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Current shunt, 0.1 %, low TCR, Kelvin pads"
 			(at 135.89 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -14266,7 +14431,18 @@
 				)
 			)
 		)
-		(property "Description" "Current shunt, 0.1 %, low TCR, Kelvin pads"
+		(property "Description" "1Ω ±0.1% 25ppm/°C 100mW 0603 thin film resistor"
+			(at 135.89 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Current shunt, 0.1 %, low TCR, Kelvin pads"
 			(at 135.89 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -14369,7 +14545,18 @@
 				)
 			)
 		)
-		(property "Description" "TI INA228 20-bit power / energy / charge monitor"
+		(property "Description" "20-bit I²C power monitor, ±163.84mV shunt range, VSSOP-10"
+			(at 162.56 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "TI INA228 20-bit power / energy / charge monitor"
 			(at 162.56 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -14573,7 +14760,18 @@
 				)
 			)
 		)
-		(property "Description" "C0G, RF filter at the buffer input"
+		(property "Description" "100pF 50V C0G ±5% 0402 MLCC"
+			(at 124.46 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "C0G, RF filter at the buffer input"
 			(at 124.46 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -14753,7 +14951,18 @@
 				)
 			)
 		)
-		(property "Description" "OPA376AIDBVR, SOT-23-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
+		(property "Description" "Low-noise, low-offset CMOS rail-to-rail op-amp, SOT-23-5"
+			(at 73.66 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "OPA376AIDBVR, SOT-23-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
 			(at 73.66 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -14865,7 +15074,18 @@
 				)
 			)
 		)
-		(property "Description" "U4 decoupling"
+		(property "Description" "100nF 16V X7R ±10% 0402 MLCC"
+			(at 50.8 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "U4 decoupling"
 			(at 50.8 92.71 0)
 			(hide yes)
 			(show_name no)

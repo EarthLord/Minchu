@@ -42,7 +42,7 @@ REPO = Path(__file__).resolve().parent.parent
 MAC_CLI = "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli"
 
 # Fields read from the schematic for the BOMs. ${DNP} is KiCad's virtual DNP field.
-BOM_FIELDS = ["Reference", "Value", "Footprint", "PN", "JLC_PN", "Description", "${DNP}"]
+BOM_FIELDS = ["Reference", "Value", "Footprint", "PN", "JLC_PN", "Description", "Function", "${DNP}"]
 
 # Rotation corrections for JLC's CPL, for footprints whose library zero differs from JLC's.
 # One line per footprint name pattern (regex on the name without library), degrees added.
@@ -135,7 +135,9 @@ def build_boms(raw_csv, bom_dir, prefix):
     for r in rows:
         dnp = is_dnp(r.get(dnp_col, "")) if dnp_col else False
         key = (r["Value"], strip_lib(r["Footprint"]), r.get("PN", ""), r.get("JLC_PN", ""), dnp)
-        g = groups.setdefault(key, {"refs": [], "desc": r.get("Description", "")})
+        g = groups.setdefault(key, {"refs": [], "desc": r.get("Description", ""), "fn": []})
+        if r.get("Function") and r["Function"] not in g["fn"]:
+            g["fn"].append(r["Function"])
         g["refs"].append(r["Reference"])
 
     def refs(g):
@@ -145,9 +147,11 @@ def build_boms(raw_csv, bom_dir, prefix):
 
     with open(bom_dir / (prefix + "-bom.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["Qty", "References", "Value", "Footprint", "PN", "JLC_PN", "DNP", "Description"])
+        w.writerow(["Qty", "References", "Value", "Footprint", "PN", "JLC_PN", "DNP", "Description",
+                    "Function"])
         for (val, fp, pn, jlc, dnp), g in ordered:
-            w.writerow([len(g["refs"]), refs(g), val, fp, pn, jlc, "DNP" if dnp else "", g["desc"]])
+            w.writerow([len(g["refs"]), refs(g), val, fp, pn, jlc, "DNP" if dnp else "", g["desc"],
+                        "; ".join(g["fn"])])
 
     jlc_refs, own_refs, not_jlc, skipped = set(), set(), [], []
     with open(bom_dir / (prefix + "-bom-jlc.csv"), "w", newline="", encoding="utf-8") as f:

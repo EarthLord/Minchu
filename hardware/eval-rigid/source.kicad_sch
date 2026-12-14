@@ -14492,7 +14492,18 @@
 				)
 			)
 		)
-		(property "Description" "Keeps harvester input pulses off the Qwiic 3.3 V"
+		(property "Description" "Ferrite bead 600Ω@100MHz 200mA 450mΩ 0603"
+			(at 53.34 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Keeps harvester input pulses off the Qwiic 3.3 V"
 			(at 53.34 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -14670,7 +14681,18 @@
 				)
 			)
 		)
-		(property "Description" "Source select, break-before-make"
+		(property "Description" "SPDT slide switch, right angle, SMD"
+			(at 180.34 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Source select, break-before-make"
 			(at 180.34 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -14776,7 +14798,18 @@
 				)
 			)
 		)
-		(property "Description" "Qwiic branch bulk, before the series resistor"
+		(property "Description" "22µF 6.3V X5R ±20% 0603 MLCC"
+			(at 71.12 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Qwiic branch bulk, before the series resistor"
 			(at 71.12 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -14857,7 +14890,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:KXOB121K04F"
 			(at 63.5 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -14879,7 +14912,18 @@
 				)
 			)
 		)
-		(property "Description" "ANYSOLAR KXOB121K04F, 4 cells in series"
+		(property "Description" "Monocrystalline solar cell, 2.76V Voc, 50.2mA Isc, 23 x 25 mm"
+			(at 63.5 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "ANYSOLAR KXOB121K04F, 4 cells in series"
 			(at 63.5 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -15057,7 +15101,18 @@
 				)
 			)
 		)
-		(property "Description" "Source emulation resistor, 0805 or larger"
+		(property "Description" "14Ω ±1% 125mW 0805 thick film resistor"
+			(at 92.71 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Source emulation resistor, 0805 or larger"
 			(at 92.71 124.46 0)
 			(hide yes)
 			(show_name no)

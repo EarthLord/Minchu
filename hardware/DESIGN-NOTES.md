@@ -89,7 +89,7 @@ Firmware-relevant rules from these notes are collected in
    - **Eval board, straps:** LOAD_CFG[1:0] on a DPDT slide switch (both bits change between 1.79 V
      and 2.5 V) and STO_CFG[1] on an SPDT slide switch (the only bit that differs between the
      2.95 V preset and custom mode). The other straps are fixed. The custom-mode resistors (below)
-     stay off the switches.
+     stay off the switches; they connect through solder jumpers.
    - **Strap levels:** the configuration pins read HIGH when floating (internal pull-ups), so HIGH
      straps are left open, LOW straps go to GND, and each switch's HIGH throw is left open. The
      AEM10330 re-reads them every 1.3 s (EN_SLEEP every 167 µs, EN_STO_CH continuously), so switch
@@ -99,16 +99,39 @@ Firmware-relevant rules from these notes are collected in
    - **STO_CFG[3:0] = L H L H → single-cell supercapacitor preset: VOVCH 2.95 V, VCHRDY 1.20 V,
      VOVDIS 1.00 V.** This keeps the cap well under its 3.3 V rating, and lower charge voltage also
      slows ageing.
-   - **Custom-mode resistors R1–R4** (VSTO → STO_OVDIS → STO_RDY → STO_OVCH → GND) are placed in the
-     layout, all **DNP**. Unused custom pins are left floating, as the datasheet requires.
-     - Values follow the datasheet equations: RT = R1 + R2 + R3 + R4, 1 MΩ ≤ RT ≤ 100 MΩ,
-       VOVDIS ≥ 1 V.
-     - Example for later use: VOVCH 3.2 V, VCHRDY 1.25 V, VOVDIS 1.05 V at RT ≈ 40 MΩ. This gives
-       ≈ 20 % more energy per cap.
-     - Switching to custom mode also needs STO_CFG = L H H H. **Eval board:** STO_CFG[1] is on the
-       SPDT switch above. **Earring:** strap it for whichever mode testing chooses.
-     - Keep these high-impedance nodes short and away from LIN/LOUT. **Eval board:** no DIP
-       switches on these nodes.
+   - **Custom-mode resistors R1–R4** (VSTO → R4 → STO_OVDIS → R3 → STO_RDY → R2 → STO_OVCH → R1 →
+     GND), datasheet section 6.2. Values follow its equations: RT = R1 + R2 + R3 + R4,
+     1 MΩ ≤ RT ≤ 100 MΩ, VOVDIS ≥ 1 V, VOVCH = RT / R1, VCHRDY = RT / (R1 + R2),
+     VOVDIS = RT / (R1 + R2 + R3).
+     - **Eval board:** fitted, with E96 1 % values stocked at JLC, and connected by open 2-pad
+       solder jumpers:
+
+       | Part | Value | Between |
+       |---|---|---|
+       | JP12 | open | STO → R4 (stops the divider current when open) |
+       | R4 | 1.58 MΩ | → STO_OVDIS tap |
+       | JP13 | open | STO_OVDIS pin ↔ tap |
+       | R3 | 5.9 MΩ | → STO_RDY tap |
+       | JP14 | open | STO_RDY pin ↔ tap |
+       | R2 | 17.8 MΩ | → STO_OVCH tap |
+       | JP15 | open | STO_OVCH pin ↔ tap |
+       | R1 | 11.5 MΩ | → GND |
+
+       | Threshold | Value | Target |
+       |---|---|---|
+       | VOVCH | 3.20 V | 3.2 V, under the cap's 3.3 V rating |
+       | VCHRDY | 1.26 V | 1.25 V |
+       | VOVDIS | 1.05 V | 1.05 V (≥ 1 V) |
+       | RT | 36.8 MΩ | 87 nA at 3.2 V |
+
+       ≈ 20 % more energy per cap than the 2.95 V preset.
+     - **Custom mode:** close JP12–JP15 and set SW2 to 1-2 (STO_CFG = L H H H). **Presets:** all
+       four open, so the three pins float as the datasheet requires and the divider draws nothing.
+     - The taps reach up to VSTO / VOVDIS ≈ 3.1 V at full charge, above the 2.75 V absolute
+       maximum listed for these pins. That is inherent to the datasheet's own circuit (the current
+       is under 100 nA through ≥ 1 MΩ); confirm with e-peas if it matters.
+     - **Earring:** strap it for whichever mode testing chooses.
+     - Keep these high-impedance nodes short and away from LIN/LOUT.
    - Other configuration :
      - R_MPP = H L L (80 %).
      - T_MPP = L H (70.8 ms wait / 4.5 s period).
@@ -169,7 +192,7 @@ Firmware-relevant rules from these notes are collected in
    - **VS and VDDIO both on the AEM10330 1.79 V rail** (part range 1.1–3.6 V). Resistance between VS and
      VDDIO must be ≤ 10 Ω.
    - Decoupling: 0.1 µF on VS, 0.1 µF on VDDIO, and **0.2 µF (use 0.22 µF) on VREG_OUT**. The last
-     one is required.
+     one is required. All 0201; VREG_OUT uses a 10 V X5R ±10 % part (≥ 0.198 µF before DC bias).
    - ADC_IN: unconnected or to GND.
    - **INT1 and INT2 both go to EM4WU-capable pins** on the BG27 QFN32. Use the two that are also on
      ports A/B, so the same signals can feed PRS/LETIMER in EM2:
@@ -198,15 +221,34 @@ Firmware-relevant rules from these notes are collected in
        AEM10330 normally holds 1.75–1.82 V, but its VLOAD,MIN is 1.64 V, so the margin is only
        ~40 mV. Verify on the bench under radio peaks. The fallback is LOAD_CFG = L H (2.50 V) with
        the BG27 buck DC-DC in regulation (VREGVDD ≥ 2.2 V); that needs the buck inductor footprint
-       on VREGSW. The eval board lays out both a 0 Ω DVDD–VREGVDD link (fitted) and a 2.2 µH
-       VREGSW → DVDD inductor (DNP). Fit one or the other, never both: the buck must not have DVDD
-       tied to its input. The earring board gets only the option eval testing selects.
+       on VREGSW. The earring board gets only the option eval testing selects.
+     - **Eval board:** both options are fitted and chosen with 2-pad solder jumpers, so switching
+       needs no part changes:
+
+       | Option | JP10 (DVDD–VREGVDD) | JP11 (L2 → DVDD) | SW1 LOAD_CFG | Firmware |
+       |---|---|---|---|---|
+       | 1.79 V, DC-DC off (default) | Closed (bridged by a trace) | Open | 1.79 V | DC-DC off |
+       | 2.5 V, DC-DC on | Cut open | Solder closed | 2.5 V | DC-DC on |
+
+       - L2 (2.2 µH) and C30 (4.7 µF on DVDD) are fitted. With JP10 closed, C30 is extra DVDD
+         decoupling; with JP11 closed it is the buck output cap.
+       - JP11 sits on the DVDD side of L2, so the VREGSW switch node stays short. With JP11 open,
+         VREGSW only sees L2's open end, which counts as floating.
+       - Never JP10 and JP11 closed with the DC-DC on: that ties the buck output to its input.
+       - At reset the DC-DC is in bypass (VREGSW tied to VREGVDD inside the chip), so with JP11
+         closed DVDD is powered through L2 until firmware starts the buck.
+       - 2.5 V with DC-DC off (JP10 closed, SW1 at 2.5 V) is also valid: the DC-DC-off mode
+         allows supplies up to 3.8 V.
    - Decoupling per AN0002.2:
      - VREGVDD/DVDD: 10 µF + 0.1 µF.
      - DECOUPLE: 1 µF (X7R/X8L, ≤ 2.75 µF incl. tolerance), + optional 0.1 µF.
      - AVDD: 1 µF + 10 nF.
      - IOVDD: 1 µF + 0.1 µF.
      - RFVDD and PAVDD: each ferrite + 1.0 µF + 100 nF + 120 pF.
+     - Size: 0201 for every cap of 1 µF or less, on the eval board too, so it tests the earring's
+       parts. The 1 µF parts are 10 V X5R, which lose less to DC bias at 1.79 V than 6.3 V ones.
+       Exception: DECOUPLE stays 0402 X7R. The datasheet asks for ≥ 0.6 µF after tolerance and
+       DC bias, and no 0201 part reaches that.
    - **Clocks:**
      - **38.4 MHz HFXO crystal fitted**: ±50 ppm over temperature and ageing, ESR ≤ 60 Ω, CL ≈ 10 pF.
        On-chip tuning caps, so no external load caps. HFXO pins are limited to 1.4 V.

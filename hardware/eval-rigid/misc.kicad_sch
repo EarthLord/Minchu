@@ -327,7 +327,18 @@
 				)
 			)
 		)
-		(property "Description" "Corner mounting hole, no connection"
+		(property "Description" "M3 mounting hole, 3.2 mm, unplated"
+			(at 78.74 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Corner mounting hole, no connection"
 			(at 78.74 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -422,7 +433,18 @@
 				)
 			)
 		)
-		(property "Description" "Assembly fiducial, component side"
+		(property "Description" "Fiducial"
+			(at 78.74 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Assembly fiducial, component side"
 			(at 78.74 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -517,7 +539,18 @@
 				)
 			)
 		)
-		(property "Description" "Assembly fiducial, component side"
+		(property "Description" "Fiducial"
+			(at 58.42 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Assembly fiducial, component side"
 			(at 58.42 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -612,7 +645,18 @@
 				)
 			)
 		)
-		(property "Description" "Corner mounting hole, no connection"
+		(property "Description" "M3 mounting hole, 3.2 mm, unplated"
+			(at 58.42 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Corner mounting hole, no connection"
 			(at 58.42 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -707,7 +751,18 @@
 				)
 			)
 		)
-		(property "Description" "Assembly fiducial, component side"
+		(property "Description" "Fiducial"
+			(at 38.1 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Assembly fiducial, component side"
 			(at 38.1 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -802,7 +857,18 @@
 				)
 			)
 		)
-		(property "Description" "Corner mounting hole, no connection"
+		(property "Description" "M3 mounting hole, 3.2 mm, unplated"
+			(at 38.1 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Corner mounting hole, no connection"
 			(at 38.1 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -897,7 +963,18 @@
 				)
 			)
 		)
-		(property "Description" "Corner mounting hole, no connection"
+		(property "Description" "M3 mounting hole, 3.2 mm, unplated"
+			(at 99.06 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Corner mounting hole, no connection"
 			(at 99.06 45.72 0)
 			(hide yes)
 			(show_name no)

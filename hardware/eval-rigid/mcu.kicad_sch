@@ -2550,6 +2550,367 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "minchu:SolderJumper_2_Bridged"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Bridged"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, closed/bridged"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Bridged*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Bridged_0_1"
+				(rectangle
+					(start -0.508 0.508)
+					(end 0.508 -0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start -0.254 1.016)
+					(mid -1.2656 0)
+					(end -0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.254 -1.016)
+					(mid 1.2656 0)
+					(end 0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Bridged_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "minchu:SolderJumper_2_Open"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0_1"
+				(arc
+					(start -0.254 1.016)
+					(mid -1.2656 0)
+					(end -0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.254 -1.016)
+					(mid 1.2656 0)
+					(end 0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "IOVDD"
 		(exclude_from_sim no)
@@ -2620,7 +2981,7 @@
 		)
 		(uuid "6b4b9384-8178-44c1-a74c-7a1319084c94")
 	)
-	(text "• Default: DC-DC off, every supply\n   on 1V79; R15 (0 Ω) ties DVDD\n   to VREGVDD\n• 2.5 V fallback: remove R15, fit\n   L2 + C30, LOAD_CFG to 2.5 V.\n   Never fit R15 with L2\n• All supplies need ≥ 1.71 V: check\n   1V79 under radio peaks\n• Each cap sits at its own pin"
+	(text "• Default: DC-DC off, every supply\n   on 1V79; JP10 (bridged) ties\n   DVDD to VREGVDD\n• 2.5 V option: cut JP10, solder\n   JP11, LOAD_CFG to 2.5 V (SW1),\n   enable the DC-DC in firmware.\n   Never JP10 + JP11 with DC-DC on\n• All supplies need ≥ 1.71 V: check\n   1V79 under radio peaks\n• Each cap sits at its own pin"
 		(exclude_from_sim no)
 		(at 241.3 30.48 0)
 		(effects
@@ -3119,7 +3480,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 53.34) (xy 139.7 53.34)
+			(xy 142.24 53.34) (xy 144.78 53.34)
 		)
 		(stroke
 			(width 0)
@@ -6938,7 +7299,7 @@
 		(uuid "4afd9165-8a87-405b-b1b4-d338ddbd92c6")
 	)
 	(label "VREGSW"
-		(at 139.7 53.34 0)
+		(at 144.78 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7569,7 +7930,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0201_0603Metric"
 			(at 186.69 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -7591,7 +7952,7 @@
 				)
 			)
 		)
-		(property "Description" "RFVDD"
+		(property "Description" "120pF 50V C0G ±5% 0201 MLCC"
 			(at 186.69 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -7602,7 +7963,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C106996"
+		(property "Function" "RFVDD"
 			(at 186.69 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -7613,7 +7974,18 @@
 				)
 			)
 		)
-		(property "PN" "CC0402JRNPO9BN121"
+		(property "JLC_PN" "C161406"
+			(at 186.69 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GRM0335C1H121JA01D"
 			(at 186.69 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -7718,17 +8090,17 @@
 	)
 	(symbol
 		(lib_id "minchu:L")
-		(at 130.81 53.34 90)
+		(at 138.43 53.34 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "22659321-5e90-4f49-b2f0-72ba307a711b")
 		(property "Reference" "L2"
-			(at 130.81 49.53 90)
+			(at 139.7 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7738,7 +8110,7 @@
 			)
 		)
 		(property "Value" "2.2µH"
-			(at 130.81 51.31 90)
+			(at 139.7 51.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7747,8 +8119,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 130.81 53.34 0)
+		(property "Footprint" "minchu:L_Murata_DFE201610P"
+			(at 138.43 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7759,7 +8131,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 53.34 0)
+			(at 138.43 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7769,8 +8141,19 @@
 				)
 			)
 		)
-		(property "Description" "DC-DC buck inductor, fit only for the 2.5 V fallback"
-			(at 130.81 53.34 0)
+		(property "Description" "2.2µH ±20% 1.2A 138mΩ 2.0 x 1.6 mm multilayer inductor"
+			(at 138.43 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "DC-DC buck inductor, VREGSW to DVDD through JP11 (2.5 V option)"
+			(at 138.43 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7781,7 +8164,7 @@
 			)
 		)
 		(property "JLC_PN" "C86093"
-			(at 130.81 53.34 90)
+			(at 138.43 53.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7792,7 +8175,7 @@
 			)
 		)
 		(property "PN" "LQM2MPN2R2MG0L"
-			(at 130.81 53.34 90)
+			(at 138.43 53.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7850,7 +8233,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0201_0603Metric"
 			(at 205.74 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -7872,7 +8255,7 @@
 				)
 			)
 		)
-		(property "Description" "PAVDD"
+		(property "Description" "1µF 10V X5R ±20% 0201 MLCC"
 			(at 205.74 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -7883,7 +8266,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C52923"
+		(property "Function" "PAVDD"
 			(at 205.74 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -7894,7 +8277,18 @@
 				)
 			)
 		)
-		(property "PN" "CL05A105KA5NQNC"
+		(property "JLC_PN" "C76935"
+			(at 205.74 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GRM033R61A105ME44D"
 			(at 205.74 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8030,7 +8424,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0201_0603Metric"
 			(at 215.9 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8052,7 +8446,7 @@
 				)
 			)
 		)
-		(property "Description" "PAVDD"
+		(property "Description" "100nF 16V X5R ±10% 0201 MLCC"
 			(at 215.9 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8063,7 +8457,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C1525"
+		(property "Function" "PAVDD"
 			(at 215.9 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8074,7 +8468,18 @@
 				)
 			)
 		)
-		(property "PN" "CL05B104KO5NNNC"
+		(property "JLC_PN" "C307380"
+			(at 215.9 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL03A104KO3NNNC"
 			(at 215.9 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8133,7 +8538,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:L_0402_1005Metric"
 			(at 195.58 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8155,7 +8560,18 @@
 				)
 			)
 		)
-		(property "Description" "BLM18AG102SN1 or similar (AN0002.2)"
+		(property "Description" "Ferrite bead 1kΩ@100MHz 300mA 650mΩ 0402"
+			(at 195.58 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "BLM18AG102SN1 or similar (AN0002.2)"
 			(at 195.58 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8234,7 +8650,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0201_0603Metric"
 			(at 95.25 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -8256,7 +8672,7 @@
 				)
 			)
 		)
-		(property "Description" "RF match C2, DC block (datasheet table 5.1)"
+		(property "Description" "18pF 50V C0G ±2% 0201 MLCC"
 			(at 95.25 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -8267,7 +8683,18 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C1549"
+		(property "Function" "RF match C2, DC block (datasheet table 5.1)"
+			(at 95.25 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C161409"
 			(at 95.25 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -8278,7 +8705,7 @@
 				)
 			)
 		)
-		(property "PN" "0402CG180J500NT"
+		(property "PN" "GRM0335C1H180GA01D"
 			(at 95.25 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -8414,7 +8841,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0201_0603Metric"
 			(at 227.33 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8436,7 +8863,7 @@
 				)
 			)
 		)
-		(property "Description" "PAVDD"
+		(property "Description" "120pF 50V C0G ±5% 0201 MLCC"
 			(at 227.33 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8447,7 +8874,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C106996"
+		(property "Function" "PAVDD"
 			(at 227.33 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8458,7 +8885,18 @@
 				)
 			)
 		)
-		(property "PN" "CC0402JRNPO9BN121"
+		(property "JLC_PN" "C161406"
+			(at 227.33 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GRM0335C1H121JA01D"
 			(at 227.33 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8485,39 +8923,39 @@
 		)
 	)
 	(symbol
-		(lib_id "minchu:R")
-		(at 101.6 45.72 0)
+		(lib_id "minchu:SolderJumper_2_Bridged")
+		(at 101.6 45.72 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "401e7483-170a-4dad-b11f-30b53b37cd67")
-		(property "Reference" "R15"
-			(at 104.14 44.45 0)
+		(property "Reference" "JP10"
+			(at 104.14 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "0Ω"
-			(at 104.14 46.99 0)
+		(property "Value" "DC-DC off"
+			(at 104.14 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
 			(at 101.6 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8539,7 +8977,7 @@
 				)
 			)
 		)
-		(property "Description" "DVDD-VREGVDD link: DC-DC off. Remove when L2 is fitted"
+		(property "Description" "2-pad solder jumper, bridged by a trace (cut to open)"
 			(at 101.6 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8550,7 +8988,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C21189"
+		(property "Function" "DVDD-VREGVDD link, DC-DC off (default). Cut to use the DC-DC; never closed with JP11 and the DC-DC on"
 			(at 101.6 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8561,7 +8999,18 @@
 				)
 			)
 		)
-		(property "PN" "0603WAF0000T5E"
+		(property "JLC_PN" ""
+			(at 101.6 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
 			(at 101.6 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8581,7 +9030,119 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
-					(reference "R15")
+					(reference "JP10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "minchu:SolderJumper_2_Open")
+		(at 130.81 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d48e3ef6-ab92-494c-ab4b-350c8cb6f821")
+		(property "Reference" "JP11"
+			(at 129.54 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DC-DC on"
+			(at 129.54 51.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "minchu:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 130.81 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "2-pad solder jumper, open"
+			(at 130.81 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Connects L2 to DVDD for the DC-DC (2.5 V option). Close only with JP10 cut"
+			(at 130.81 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" ""
+			(at 130.81 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 130.81 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3effd1e0-0366-4269-b938-9e5ee0defa23")
+		)
+		(pin "2"
+			(uuid "39c56a7b-b52e-48c1-9216-d244ea24906d")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
+					(reference "JP11")
 					(unit 1)
 				)
 			)
@@ -8620,7 +9181,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0402_1005Metric"
 			(at 33.02 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8642,7 +9203,18 @@
 				)
 			)
 		)
-		(property "Description" "VREGVDD bulk"
+		(property "Description" "10µF 6.3V X5R ±20% 0402 MLCC"
+			(at 33.02 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "VREGVDD bulk"
 			(at 33.02 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8877,7 +9449,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0201_0603Metric"
 			(at 78.74 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8899,7 +9471,7 @@
 				)
 			)
 		)
-		(property "Description" "IOVDD bulk"
+		(property "Description" "1µF 10V X5R ±20% 0201 MLCC"
 			(at 78.74 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8910,7 +9482,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C52923"
+		(property "Function" "IOVDD bulk"
 			(at 78.74 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8921,7 +9493,18 @@
 				)
 			)
 		)
-		(property "PN" "CL05A105KA5NQNC"
+		(property "JLC_PN" "C76935"
+			(at 78.74 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GRM033R61A105ME44D"
 			(at 78.74 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8980,7 +9563,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:L_0402_1005Metric"
 			(at 154.94 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -9002,7 +9585,18 @@
 				)
 			)
 		)
-		(property "Description" "BLM18AG102SN1 or similar (AN0002.2)"
+		(property "Description" "Ferrite bead 1kΩ@100MHz 300mA 650mΩ 0402"
+			(at 154.94 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "BLM18AG102SN1 or similar (AN0002.2)"
 			(at 154.94 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -9059,7 +9653,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "5a27218e-c7c4-4756-8c27-5eefd01684ba")
 		(property "Reference" "C30"
 			(at 124.46 55.88 0)
@@ -9083,7 +9677,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0402_1005Metric"
 			(at 121.92 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9105,7 +9699,18 @@
 				)
 			)
 		)
-		(property "Description" "DC-DC output cap, fit with L2"
+		(property "Description" "4.7µF 10V X5R ±20% 0402 MLCC"
+			(at 121.92 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "DVDD bulk: DC-DC output cap with JP11, extra DVDD decoupling with JP10"
 			(at 121.92 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9261,7 +9866,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:L_0402_1005Metric"
 			(at 115.57 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -9283,7 +9888,18 @@
 				)
 			)
 		)
-		(property "Description" "RF match L1 (datasheet table 5.1)"
+		(property "Description" "2.0nH ±0.3nH 900mA 0402 multilayer RF inductor"
+			(at 115.57 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "RF match L1 (datasheet table 5.1)"
 			(at 115.57 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -9384,7 +10000,18 @@
 				)
 			)
 		)
-		(property "Description" "Silicon Labs Mini Simplicity, 1.27 mm 2x5, keyed"
+		(property "Description" "2 x 5 header, 1.27 mm, keyed shroud, SMD"
+			(at 60.96 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Silicon Labs Mini Simplicity, 1.27 mm 2x5, keyed"
 			(at 60.96 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -9489,7 +10116,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0201_0603Metric"
 			(at 175.26 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9511,7 +10138,7 @@
 				)
 			)
 		)
-		(property "Description" "RFVDD"
+		(property "Description" "100nF 16V X5R ±10% 0201 MLCC"
 			(at 175.26 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9522,7 +10149,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C1525"
+		(property "Function" "RFVDD"
 			(at 175.26 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9533,7 +10160,18 @@
 				)
 			)
 		)
-		(property "PN" "CL05B104KO5NNNC"
+		(property "JLC_PN" "C307380"
+			(at 175.26 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL03A104KO3NNNC"
 			(at 175.26 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9612,7 +10250,18 @@
 				)
 			)
 		)
-		(property "Description" "A–C: LFXO crystal; B–C: GPIO function (default)"
+		(property "Description" "3-pad solder jumper"
+			(at 213.36 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "A–C: LFXO crystal; B–C: GPIO function (default)"
 			(at 213.36 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -9696,7 +10345,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0201_0603Metric"
 			(at 111.76 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9718,7 +10367,7 @@
 				)
 			)
 		)
-		(property "Description" "DVDD"
+		(property "Description" "100nF 16V X5R ±10% 0201 MLCC"
 			(at 111.76 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9729,7 +10378,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C1525"
+		(property "Function" "DVDD"
 			(at 111.76 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9740,7 +10389,18 @@
 				)
 			)
 		)
-		(property "PN" "CL05B104KO5NNNC"
+		(property "JLC_PN" "C307380"
+			(at 111.76 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL03A104KO3NNNC"
 			(at 111.76 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9953,7 +10613,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0201_0603Metric"
 			(at 88.9 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -9975,7 +10635,18 @@
 				)
 			)
 		)
-		(property "Description" "Antenna pi-pad shunt, tune on the bench"
+		(property "Description" "C0G 0201 MLCC, value TBD"
+			(at 88.9 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Antenna pi-pad shunt, tune on the bench"
 			(at 88.9 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -10056,7 +10727,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:Crystal_SMD_2012-2Pin_2.0x1.2mm"
 			(at 203.2 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -10078,7 +10749,18 @@
 				)
 			)
 		)
-		(property "Description" "32.768 kHz, CL 7 pF, ESR ≤ 100 kΩ"
+		(property "Description" "32.768kHz crystal, CL 7pF, ±20ppm, 90kΩ, 2.0 x 1.2 mm"
+			(at 203.2 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "32.768 kHz, CL 7 pF, ESR ≤ 100 kΩ"
 			(at 203.2 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -10159,7 +10841,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0201_0603Metric"
 			(at 88.9 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -10181,7 +10863,7 @@
 				)
 			)
 		)
-		(property "Description" "IOVDD"
+		(property "Description" "100nF 16V X5R ±10% 0201 MLCC"
 			(at 88.9 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -10192,7 +10874,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C1525"
+		(property "Function" "IOVDD"
 			(at 88.9 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -10203,7 +10885,18 @@
 				)
 			)
 		)
-		(property "PN" "CL05B104KO5NNNC"
+		(property "JLC_PN" "C307380"
+			(at 88.9 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL03A104KO3NNNC"
 			(at 88.9 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -10262,7 +10955,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0201_0603Metric"
 			(at 109.22 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -10284,7 +10977,7 @@
 				)
 			)
 		)
-		(property "Description" "RF match C1 (datasheet table 5.1)"
+		(property "Description" "1.6pF 50V C0G ±0.05pF 0201 MLCC"
 			(at 109.22 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -10295,7 +10988,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C161311"
+		(property "Function" "RF match C1 (datasheet table 5.1)"
 			(at 109.22 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -10306,7 +10999,18 @@
 				)
 			)
 		)
-		(property "PN" "GJM1555C1H1R6BB01D"
+		(property "JLC_PN" "C1864525"
+			(at 109.22 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GRM0335C1H1R6WA01D"
 			(at 109.22 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -10442,7 +11146,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:Crystal_SMD_2016-4Pin_2.0x1.6mm_Xtal13"
 			(at 111.76 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -10464,7 +11168,18 @@
 				)
 			)
 		)
-		(property "Description" "38.4 MHz, ±50 ppm, ESR ≤ 60 Ω, CL 10 pF"
+		(property "Description" "38.4MHz crystal, CL 10pF, ±10ppm, 40Ω, 2.0 x 1.6 mm"
+			(at 111.76 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "38.4 MHz, ±50 ppm, ESR ≤ 60 Ω, CL 10 pF"
 			(at 111.76 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -10545,7 +11260,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0201_0603Metric"
 			(at 55.88 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -10567,7 +11282,7 @@
 				)
 			)
 		)
-		(property "Description" "AVDD bulk"
+		(property "Description" "1µF 10V X5R ±20% 0201 MLCC"
 			(at 55.88 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -10578,7 +11293,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C52923"
+		(property "Function" "AVDD bulk"
 			(at 55.88 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -10589,7 +11304,18 @@
 				)
 			)
 		)
-		(property "PN" "CL05A105KA5NQNC"
+		(property "JLC_PN" "C76935"
+			(at 55.88 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GRM033R61A105ME44D"
 			(at 55.88 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -10648,7 +11374,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0201_0603Metric"
 			(at 165.1 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -10670,7 +11396,7 @@
 				)
 			)
 		)
-		(property "Description" "RFVDD"
+		(property "Description" "1µF 10V X5R ±20% 0201 MLCC"
 			(at 165.1 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -10681,7 +11407,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C52923"
+		(property "Function" "RFVDD"
 			(at 165.1 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -10692,7 +11418,18 @@
 				)
 			)
 		)
-		(property "PN" "CL05A105KA5NQNC"
+		(property "JLC_PN" "C76935"
+			(at 165.1 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GRM033R61A105ME44D"
 			(at 165.1 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -10751,7 +11488,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0201_0603Metric"
 			(at 66.04 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -10773,7 +11510,7 @@
 				)
 			)
 		)
-		(property "Description" "AVDD"
+		(property "Description" "10nF 10V X7R ±10% 0201 MLCC"
 			(at 66.04 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -10784,7 +11521,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C15195"
+		(property "Function" "AVDD"
 			(at 66.04 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -10795,7 +11532,18 @@
 				)
 			)
 		)
-		(property "PN" "CL05B103KB5NNNC"
+		(property "JLC_PN" "C76941"
+			(at 66.04 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GRM033R71A103KA01D"
 			(at 66.04 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -10876,7 +11624,18 @@
 				)
 			)
 		)
-		(property "Description" "2.4 GHz chip antenna, 2.0 x 1.2 mm; match with the pi-pad"
+		(property "Description" "2.4GHz chip antenna, 2.0 x 1.2 mm"
+			(at 72.39 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "2.4 GHz chip antenna, 2.0 x 1.2 mm; match with the pi-pad"
 			(at 72.39 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -11130,7 +11889,18 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point"
+			(at 226.06 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "test point"
 			(at 226.06 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -11285,7 +12055,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0201_0603Metric"
 			(at 77.47 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -11307,7 +12077,18 @@
 				)
 			)
 		)
-		(property "Description" "Antenna pi-pad shunt, tune on the bench"
+		(property "Description" "C0G 0201 MLCC, value TBD"
+			(at 77.47 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Antenna pi-pad shunt, tune on the bench"
 			(at 77.47 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -11408,7 +12189,18 @@
 				)
 			)
 		)
-		(property "Description" "A–C: LFXO crystal; B–C: GPIO function (default)"
+		(property "Description" "3-pad solder jumper"
+			(at 213.36 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "A–C: LFXO crystal; B–C: GPIO function (default)"
 			(at 213.36 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -11490,7 +12282,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:R_0402_1005Metric"
 			(at 83.82 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11512,7 +12304,18 @@
 				)
 			)
 		)
-		(property "Description" "Antenna pi-pad series element"
+		(property "Description" "0Ω 62.5mW 0402 jumper resistor"
+			(at 83.82 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Antenna pi-pad series element"
 			(at 83.82 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11591,7 +12394,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:L_0402_1005Metric"
 			(at 102.87 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11613,7 +12416,18 @@
 				)
 			)
 		)
-		(property "Description" "RF match L2 (datasheet table 5.1)"
+		(property "Description" "3.2nH ±0.1nH 500mA 0402 wire-wound RF inductor"
+			(at 102.87 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "RF match L2 (datasheet table 5.1)"
 			(at 102.87 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11925,7 +12739,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0201_0603Metric"
 			(at 43.18 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -11947,7 +12761,7 @@
 				)
 			)
 		)
-		(property "Description" "VREGVDD"
+		(property "Description" "100nF 16V X5R ±10% 0201 MLCC"
 			(at 43.18 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -11958,7 +12772,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C1525"
+		(property "Function" "VREGVDD"
 			(at 43.18 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -11969,7 +12783,18 @@
 				)
 			)
 		)
-		(property "PN" "CL05B104KO5NNNC"
+		(property "JLC_PN" "C307380"
+			(at 43.18 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL03A104KO3NNNC"
 			(at 43.18 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -12028,7 +12853,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0402_1005Metric"
 			(at 116.84 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -12050,7 +12875,18 @@
 				)
 			)
 		)
-		(property "Description" "DECOUPLE, X7R, ≤ 2.75 µF incl. tolerance"
+		(property "Description" "1µF 6.3V X7R ±10% 0402 MLCC"
+			(at 116.84 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "DECOUPLE, X7R, ≤ 2.75 µF incl. tolerance"
 			(at 116.84 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -12153,7 +12989,18 @@
 				)
 			)
 		)
-		(property "Description" "Bluetooth LE SoC, QFN32, buck variant"
+		(property "Description" "Bluetooth LE SoC, Cortex-M33, 768 kB flash, 64 kB RAM, QFN-32 4 x 4 mm"
+			(at 139.7 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Bluetooth LE SoC, QFN32, buck variant"
 			(at 139.7 106.68 0)
 			(hide yes)
 			(show_name no)

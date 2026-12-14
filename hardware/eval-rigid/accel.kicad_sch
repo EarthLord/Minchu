@@ -11372,7 +11372,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0201_0603Metric"
 			(at 137.16 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -11394,7 +11394,7 @@
 				)
 			)
 		)
-		(property "Description" "VDDIO decoupling, at the pin"
+		(property "Description" "100nF 16V X5R ±10% 0201 MLCC"
 			(at 137.16 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -11405,7 +11405,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C1525"
+		(property "Function" "VDDIO decoupling, at the pin"
 			(at 137.16 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -11416,7 +11416,18 @@
 				)
 			)
 		)
-		(property "PN" "CL05B104KO5NNNC"
+		(property "JLC_PN" "C307380"
+			(at 137.16 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL03A104KO3NNNC"
 			(at 137.16 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -11497,7 +11508,18 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point"
+			(at 91.44 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "test point"
 			(at 91.44 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -11597,7 +11619,18 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point"
+			(at 154.94 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "test point"
 			(at 154.94 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -11697,7 +11730,18 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point"
+			(at 149.86 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "test point"
 			(at 149.86 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -11797,7 +11841,18 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point"
+			(at 73.66 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "test point"
 			(at 73.66 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -11952,7 +12007,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0201_0603Metric"
 			(at 147.32 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -11974,7 +12029,7 @@
 				)
 			)
 		)
-		(property "Description" "VREG_OUT decoupling, required (datasheet 0.2 µF)"
+		(property "Description" "220nF 10V X5R ±10% 0201 MLCC"
 			(at 147.32 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -11985,7 +12040,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C16772"
+		(property "Function" "VREG_OUT decoupling, required (datasheet 0.2 µF)"
 			(at 147.32 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -11996,7 +12051,18 @@
 				)
 			)
 		)
-		(property "PN" "CL05B224KO5NNNC"
+		(property "JLC_PN" "C76936"
+			(at 147.32 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GRM033R61A224KE90D"
 			(at 147.32 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -12055,7 +12121,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:ADXL366BCCZRL7"
 			(at 127 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -12077,7 +12143,18 @@
 				)
 			)
 		)
-		(property "Description" "3-axis MEMS accelerometer, wake-up 191 nA, step counter; ADXL367 is pin-compatible"
+		(property "Description" "3-axis ultralow-power MEMS accelerometer, SPI, LGA-12 2.2 x 2.3 mm"
+			(at 127 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "3-axis MEMS accelerometer, wake-up 191 nA, step counter; ADXL367 is pin-compatible"
 			(at 127 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -12287,7 +12364,18 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point"
+			(at 55.88 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "test point"
 			(at 55.88 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -12365,7 +12453,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:R_0603_1608Metric"
 			(at 77.47 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -12387,7 +12475,18 @@
 				)
 			)
 		)
-		(property "Description" "CS pull-up: keeps U6 deselected while the BG27 pins float"
+		(property "Description" "1MΩ ±1% 100mW 0603 thick film resistor"
+			(at 77.47 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "CS pull-up: keeps U6 deselected while the BG27 pins float"
 			(at 77.47 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -12545,7 +12644,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0201_0603Metric"
 			(at 116.84 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -12567,7 +12666,7 @@
 				)
 			)
 		)
-		(property "Description" "VS decoupling, at the pin"
+		(property "Description" "100nF 16V X5R ±10% 0201 MLCC"
 			(at 116.84 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -12578,7 +12677,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C1525"
+		(property "Function" "VS decoupling, at the pin"
 			(at 116.84 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -12589,7 +12688,18 @@
 				)
 			)
 		)
-		(property "PN" "CL05B104KO5NNNC"
+		(property "JLC_PN" "C307380"
+			(at 116.84 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL03A104KO3NNNC"
 			(at 116.84 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -12670,7 +12780,18 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point"
+			(at 109.22 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "test point"
 			(at 109.22 106.68 0)
 			(hide yes)
 			(show_name no)

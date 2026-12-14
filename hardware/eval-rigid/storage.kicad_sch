@@ -4419,7 +4419,18 @@
 				)
 			)
 		)
-		(property "Description" "Seiko CPH3225A-2K supercap, switched by SW4"
+		(property "Description" "11mF 3.3V EDLC supercapacitor, 3.2 x 2.5 mm, 2 bottom terminals"
+			(at 116.84 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Seiko CPH3225A-2K supercap, switched by SW4"
 			(at 116.84 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -4522,7 +4533,18 @@
 				)
 			)
 		)
-		(property "Description" "Bank drain, 1206 or larger, pulse-rated"
+		(property "Description" "10Ω ±1% 250mW 1206 thick film resistor"
+			(at 254 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Bank drain, 1206 or larger, pulse-rated"
 			(at 254 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -4625,7 +4647,18 @@
 				)
 			)
 		)
-		(property "Description" "Seiko CPH3225A-2K supercap, switched by SW4"
+		(property "Description" "11mF 3.3V EDLC supercapacitor, 3.2 x 2.5 mm, 2 bottom terminals"
+			(at 101.6 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Seiko CPH3225A-2K supercap, switched by SW4"
 			(at 101.6 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -4728,7 +4761,18 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point"
+			(at 35.56 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "test point"
 			(at 35.56 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4828,7 +4872,18 @@
 				)
 			)
 		)
-		(property "Description" "Seiko CPH3225A-2K supercap, switched by SW4"
+		(property "Description" "11mF 3.3V EDLC supercapacitor, 3.2 x 2.5 mm, 2 bottom terminals"
+			(at 147.32 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Seiko CPH3225A-2K supercap, switched by SW4"
 			(at 147.32 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -4929,7 +4984,18 @@
 				)
 			)
 		)
-		(property "Description" "Close to drain the bank through R7"
+		(property "Description" "1 x 2 pin header, 2.54 mm, through hole"
+			(at 243.84 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Close to drain the bank through R7"
 			(at 243.84 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -5109,7 +5175,18 @@
 				)
 			)
 		)
-		(property "Description" "Seiko CPH3225A-2K supercap, switched by SW4"
+		(property "Description" "11mF 3.3V EDLC supercapacitor, 3.2 x 2.5 mm, 2 bottom terminals"
+			(at 193.04 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Seiko CPH3225A-2K supercap, switched by SW4"
 			(at 193.04 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -5212,7 +5289,18 @@
 				)
 			)
 		)
-		(property "Description" "Seiko CPH3225A-2K supercap, switched by SW4"
+		(property "Description" "11mF 3.3V EDLC supercapacitor, 3.2 x 2.5 mm, 2 bottom terminals"
+			(at 55.88 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Seiko CPH3225A-2K supercap, switched by SW4"
 			(at 55.88 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -5315,7 +5403,18 @@
 				)
 			)
 		)
-		(property "Description" "Seiko CPH3225A-2K supercap, switched by SW4"
+		(property "Description" "11mF 3.3V EDLC supercapacitor, 3.2 x 2.5 mm, 2 bottom terminals"
+			(at 86.36 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Seiko CPH3225A-2K supercap, switched by SW4"
 			(at 86.36 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -5418,7 +5517,18 @@
 				)
 			)
 		)
-		(property "Description" "Seiko CPH3225A-2K supercap, switched by SW4"
+		(property "Description" "11mF 3.3V EDLC supercapacitor, 3.2 x 2.5 mm, 2 bottom terminals"
+			(at 71.12 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Seiko CPH3225A-2K supercap, switched by SW4"
 			(at 71.12 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -5598,7 +5708,18 @@
 				)
 			)
 		)
-		(property "Description" "Seiko CPH3225A-2K supercap, switched by SW4"
+		(property "Description" "11mF 3.3V EDLC supercapacitor, 3.2 x 2.5 mm, 2 bottom terminals"
+			(at 162.56 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Seiko CPH3225A-2K supercap, switched by SW4"
 			(at 162.56 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -5699,7 +5820,18 @@
 				)
 			)
 		)
-		(property "Description" "Switch k connects C(6+k)"
+		(property "Description" "10-position SPST DIP switch, 2.54 mm, SMD"
+			(at 215.9 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Switch k connects C(6+k)"
 			(at 215.9 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -5856,7 +5988,18 @@
 				)
 			)
 		)
-		(property "Description" "Seiko CPH3225A-2K supercap, switched by SW4"
+		(property "Description" "11mF 3.3V EDLC supercapacitor, 3.2 x 2.5 mm, 2 bottom terminals"
+			(at 177.8 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Seiko CPH3225A-2K supercap, switched by SW4"
 			(at 177.8 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -5959,7 +6102,18 @@
 				)
 			)
 		)
-		(property "Description" "Seiko CPH3225A-2K supercap, switched by SW4"
+		(property "Description" "11mF 3.3V EDLC supercapacitor, 3.2 x 2.5 mm, 2 bottom terminals"
+			(at 132.08 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Seiko CPH3225A-2K supercap, switched by SW4"
 			(at 132.08 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -6062,7 +6216,18 @@
 				)
 			)
 		)
-		(property "Description" "Seiko CPH3225A-2K supercap, always connected"
+		(property "Description" "11mF 3.3V EDLC supercapacitor, 3.2 x 2.5 mm, 2 bottom terminals"
+			(at 40.64 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Seiko CPH3225A-2K supercap, always connected"
 			(at 40.64 125.73 0)
 			(hide yes)
 			(show_name no)

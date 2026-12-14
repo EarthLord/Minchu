@@ -2218,6 +2218,181 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "minchu:SolderJumper_2_Open"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0_1"
+				(arc
+					(start -0.254 1.016)
+					(mid -1.2656 0)
+					(end -0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.254 -1.016)
+					(mid 1.2656 0)
+					(end 0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "47 µF, ≥ 40 µF effective over 1-2.95 V. Sized for the\nAEM's LOAD top-ups drawn from STO in the dark (LEDs only,\n≤ 100 mV droop), so the supercaps' ESR never trips VOVDIS.\nBLE runs only in strong light. Pin side of the storage shunt."
 		(exclude_from_sim no)
@@ -2283,7 +2458,7 @@
 		)
 		(uuid "1d73ffea-47e1-4a4e-be7b-4d8eb541a2c1")
 	)
-	(text "CUSTOM MODE (DNP)"
+	(text "CUSTOM MODE (JP12-JP15)"
 		(exclude_from_sim no)
 		(at 246.38 22.86 0)
 		(effects
@@ -2306,7 +2481,7 @@
 		)
 		(uuid "21582717-898c-4097-bc39-bbfdcdfc6c82")
 	)
-	(text "Fit only for custom mode (SW2 at 1-2).\nIn the 2.95 V preset these pins must\nfloat, which DNP gives. Values are for\nVOVCH 3.2 V, VCHRDY 1.25 V, VOVDIS 1.05 V\n(RT ≈ 40 MΩ). Keep these nodes short\nand away from LIN/LOUT."
+	(text "• Custom: close JP12-JP15, SW2 at 1-2\n• Presets: all open, so the pins float\n   (datasheet) and nothing is drawn\n• VOVCH 3.20 V, VCHRDY 1.26 V,\n   VOVDIS 1.05 V; E96, 1 %\n• RT 36.8 MΩ: 87 nA at 3.2 V\n• Keep nodes short, away from LIN/LOUT"
 		(exclude_from_sim no)
 		(at 236.22 86.36 0)
 		(effects
@@ -2439,7 +2614,7 @@
 		)
 		(uuid "9ea5a3a8-1a5f-44ae-bb40-13ea52ccf7a7")
 	)
-	(text "SW2, storage thresholds (open throw reads H)\n2-3: STO_CFG = L H L H, 2.95 V preset (default)\n1-2: STO_CFG = L H H H, custom (fit R1-R4)"
+	(text "SW2, storage thresholds (open throw reads H)\n2-3: STO_CFG = L H L H, 2.95 V preset (default)\n1-2: STO_CFG = L H H H, custom (close JP12-JP15)"
 		(exclude_from_sim no)
 		(at 195.58 106.68 0)
 		(effects
@@ -2707,26 +2882,6 @@
 	)
 	(wire
 		(pts
-			(xy 274.32 40.64) (xy 266.7 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08f8d878-cb22-4b49-a760-95a0f6f2db4a")
-	)
-	(wire
-		(pts
-			(xy 274.32 27.94) (xy 266.7 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0af78e6f-9c3e-424f-b3ca-bcc620ae9cd5")
-	)
-	(wire
-		(pts
 			(xy 78.74 60.96) (xy 78.74 58.42)
 		)
 		(stroke
@@ -2814,16 +2969,6 @@
 			(type default)
 		)
 		(uuid "28638be7-bd3a-4896-b1ad-d58755a801c4")
-	)
-	(wire
-		(pts
-			(xy 274.32 53.34) (xy 266.7 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2a6902e3-2763-4b69-b8a4-65a79a1cb584")
 	)
 	(wire
 		(pts
@@ -3254,16 +3399,6 @@
 			(type default)
 		)
 		(uuid "98420533-21af-475e-a074-deb8eb74fa07")
-	)
-	(wire
-		(pts
-			(xy 274.32 66.04) (xy 266.7 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9fa01465-7a52-4a63-8aee-b79c6bc1b33c")
 	)
 	(wire
 		(pts
@@ -20077,7 +20212,18 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point"
+			(at 215.9 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "test point"
 			(at 215.9 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -20175,7 +20321,18 @@
 				)
 			)
 		)
-		(property "Description" "LOAD_CFG[1:0]: 1.79 V / 2.50 V"
+		(property "Description" "DPDT slide switch, SMD"
+			(at 215.9 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "LOAD_CFG[1:0]: 1.79 V / 2.50 V"
 			(at 215.9 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -20345,7 +20502,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:R_0603_1608Metric"
 			(at 157.48 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -20367,7 +20524,18 @@
 				)
 			)
 		)
-		(property "Description" "EN_SLEEP pull-up to LOAD: SLEEP enabled by default"
+		(property "Description" "10MΩ ±1% 100mW 0603 thick film resistor"
+			(at 157.48 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "EN_SLEEP pull-up to LOAD: SLEEP enabled by default"
 			(at 157.48 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -20547,7 +20715,18 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point"
+			(at 45.72 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "test point"
 			(at 45.72 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -20647,7 +20826,18 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point"
+			(at 40.64 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "test point"
 			(at 40.64 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -20747,7 +20937,18 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point"
+			(at 215.9 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "test point"
 			(at 215.9 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -20902,7 +21103,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0402_1005Metric"
 			(at 142.24 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -20924,7 +21125,18 @@
 				)
 			)
 		)
-		(property "Description" "CINT: internal supply buffer"
+		(property "Description" "10µF 6.3V X5R ±20% 0402 MLCC"
+			(at 142.24 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "CINT: internal supply buffer"
 			(at 142.24 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -20981,7 +21193,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "460b03e0-233c-4151-9d7c-a52926023ac2")
 		(property "Reference" "R2"
 			(at 276.86 58.42 0)
@@ -20994,7 +21206,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "19.6M"
+		(property "Value" "17.8M"
 			(at 276.86 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21005,7 +21217,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:R_0603_1608Metric"
 			(at 274.32 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -21027,7 +21239,7 @@
 				)
 			)
 		)
-		(property "Description" "AEM10330 custom-mode threshold resistor"
+		(property "Description" "17.8MΩ ±1% 100mW 0603 thick film resistor"
 			(at 274.32 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -21038,7 +21250,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" ""
+		(property "Function" "Custom-mode divider: STO_RDY to STO_OVCH"
 			(at 274.32 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -21049,7 +21261,18 @@
 				)
 			)
 		)
-		(property "PN" "RC0603FR-0719M6L"
+		(property "JLC_PN" "C422973"
+			(at 274.32 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "0603WAF1785T5E"
 			(at 274.32 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -21161,7 +21384,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "554de7f6-476e-4c4f-8dc0-5f19261c2336")
 		(property "Reference" "R4"
 			(at 276.86 33.02 0)
@@ -21174,7 +21397,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1.91M"
+		(property "Value" "1.58M"
 			(at 276.86 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21185,7 +21408,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:R_0603_1608Metric"
 			(at 274.32 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -21207,7 +21430,7 @@
 				)
 			)
 		)
-		(property "Description" "AEM10330 custom-mode threshold resistor"
+		(property "Description" "1.58MΩ ±1% 100mW 0603 thick film resistor"
 			(at 274.32 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -21218,7 +21441,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C227682"
+		(property "Function" "Custom-mode divider, top: VSTO (via JP12) to STO_OVDIS"
 			(at 274.32 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -21229,7 +21452,18 @@
 				)
 			)
 		)
-		(property "PN" "AC0603FR-071M91L"
+		(property "JLC_PN" "C2079730"
+			(at 274.32 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CRCW06031M58FKEA"
 			(at 274.32 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -21363,7 +21597,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:L_1008_2520Metric"
 			(at 73.66 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -21385,7 +21619,18 @@
 				)
 			)
 		)
-		(property "Description" "LDCDC: >=1 A peak, >=10 MHz SRF, low DCR"
+		(property "Description" "10µH ±20% 1.4A 400mΩ 2.5 x 2.0 x 1.2 mm power inductor"
+			(at 73.66 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "LDCDC: >=1 A peak, >=10 MHz SRF, low DCR"
 			(at 73.66 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -21466,7 +21711,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0603_1608Metric"
 			(at 63.5 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -21488,7 +21733,18 @@
 				)
 			)
 		)
-		(property "Description" "CSRC: DC-DC input buffer on BUFSRC"
+		(property "Description" "22µF 6.3V X5R ±20% 0603 MLCC"
+			(at 63.5 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "CSRC: DC-DC input buffer on BUFSRC"
 			(at 63.5 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -21668,7 +21924,18 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point"
+			(at 215.9 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "test point"
 			(at 215.9 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -21845,7 +22112,18 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point"
+			(at 152.4 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "test point"
 			(at 152.4 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -21943,7 +22221,18 @@
 				)
 			)
 		)
-		(property "Description" "Solar energy harvesting PMIC, buck-boost, regulated 1.2-3.3 V load output, 30 mA (LP) / 60 mA (HP), QFN-40 5x5 mm"
+		(property "Description" "Energy-harvesting PMIC with MPPT and buck-boost load output, QFN-40 5 x 5 mm"
+			(at 101.6 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Solar energy harvesting PMIC, buck-boost, regulated 1.2-3.3 V load output, 30 mA (LP) / 60 mA (HP), QFN-40 5x5 mm"
 			(at 101.6 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -22295,7 +22584,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0603_1608Metric"
 			(at 116.84 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -22317,7 +22606,18 @@
 				)
 			)
 		)
-		(property "Description" "CSTO: bulk MLCC on STO, >= 40 uF effective at 1-2.95 V, pin side of the storage shunt"
+		(property "Description" "47µF 6.3V X5R ±20% 0603 MLCC"
+			(at 116.84 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "CSTO: bulk MLCC on STO, >= 40 uF effective at 1-2.95 V, pin side of the storage shunt"
 			(at 116.84 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -22649,7 +22949,18 @@
 				)
 			)
 		)
-		(property "Description" "Close to hold EN_SLEEP low (SLEEP off) for programming and bench tests"
+		(property "Description" "1 x 2 pin header, 2.54 mm, through hole"
+			(at 165.1 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Close to hold EN_SLEEP low (SLEEP off) for programming and bench tests"
 			(at 165.1 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -22783,7 +23094,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "d7c56418-cdb3-49c2-b23d-2291b3998e88")
 		(property "Reference" "R1"
 			(at 276.86 71.12 0)
@@ -22796,7 +23107,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12.4M"
+		(property "Value" "11.5M"
 			(at 276.86 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22807,7 +23118,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:R_0603_1608Metric"
 			(at 274.32 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -22829,7 +23140,7 @@
 				)
 			)
 		)
-		(property "Description" "AEM10330 custom-mode threshold resistor"
+		(property "Description" "11.5MΩ ±1% 100mW 0603 thick film resistor"
 			(at 274.32 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -22840,7 +23151,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C422995"
+		(property "Function" "Custom-mode divider, bottom: STO_OVCH to GND"
 			(at 274.32 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -22851,7 +23162,18 @@
 				)
 			)
 		)
-		(property "PN" "0603WAF1245T5E"
+		(property "JLC_PN" "C423002"
+			(at 274.32 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "0603WAF1155T5E"
 			(at 274.32 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -22872,6 +23194,454 @@
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/61e4d91e-2bf3-4c15-8f3a-bac90e9697e6"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "minchu:SolderJumper_2_Open")
+		(at 270.51 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d5d953a0-7401-436a-947a-8993c3ba794d")
+		(property "Reference" "JP12"
+			(at 270.51 23.876 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Custom"
+			(at 270.51 25.654 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "minchu:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 270.51 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 270.51 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "2-pad solder jumper, open"
+			(at 270.51 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Connects VSTO to the divider. Close for custom mode; open stops the divider current"
+			(at 270.51 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" ""
+			(at 270.51 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 270.51 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e8215fb5-0bbc-482d-bd44-ec57e086d780")
+		)
+		(pin "2"
+			(uuid "58fd7eb9-3e22-4cdc-86d9-d4a9327862ef")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/61e4d91e-2bf3-4c15-8f3a-bac90e9697e6"
+					(reference "JP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "minchu:SolderJumper_2_Open")
+		(at 270.51 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "48f3ccc5-c72e-4363-aa98-1bc45cc4ae5a")
+		(property "Reference" "JP13"
+			(at 270.51 36.576 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Custom"
+			(at 270.51 38.354 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "minchu:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 270.51 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 270.51 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "2-pad solder jumper, open"
+			(at 270.51 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Connects STO_OVDIS to its tap. Close for custom mode; open floats the pin (presets)"
+			(at 270.51 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" ""
+			(at 270.51 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 270.51 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ac6d14d2-7743-4b24-82be-70b258d1fd80")
+		)
+		(pin "2"
+			(uuid "904bf0c9-2449-44aa-92f4-7add0e74f5b6")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/61e4d91e-2bf3-4c15-8f3a-bac90e9697e6"
+					(reference "JP13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "minchu:SolderJumper_2_Open")
+		(at 270.51 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "42a3e7cf-2353-4f71-be8e-9660a13cdc42")
+		(property "Reference" "JP14"
+			(at 270.51 49.276 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Custom"
+			(at 270.51 51.054 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "minchu:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 270.51 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 270.51 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "2-pad solder jumper, open"
+			(at 270.51 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Connects STO_RDY to its tap. Close for custom mode; open floats the pin (presets)"
+			(at 270.51 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" ""
+			(at 270.51 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 270.51 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "231da8f3-d2d0-4a12-8785-7739ba584df3")
+		)
+		(pin "2"
+			(uuid "82ddaa72-f005-4a89-84f8-deb3f8f0bc20")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/61e4d91e-2bf3-4c15-8f3a-bac90e9697e6"
+					(reference "JP14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "minchu:SolderJumper_2_Open")
+		(at 270.51 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fb1251e9-e780-4abb-a2c5-6ae0b40e4987")
+		(property "Reference" "JP15"
+			(at 270.51 61.976 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Custom"
+			(at 270.51 63.754 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "minchu:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 270.51 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 270.51 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "2-pad solder jumper, open"
+			(at 270.51 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Connects STO_OVCH to its tap. Close for custom mode; open floats the pin (presets)"
+			(at 270.51 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" ""
+			(at 270.51 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 270.51 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "77e1ae52-5844-48df-9cd8-0094ce6e10f7")
+		)
+		(pin "2"
+			(uuid "641aa007-7e55-4ff9-8a55-72425b4b2797")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/61e4d91e-2bf3-4c15-8f3a-bac90e9697e6"
+					(reference "JP15")
 					(unit 1)
 				)
 			)
@@ -22910,7 +23680,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0603_1608Metric"
 			(at 132.08 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -22932,7 +23702,18 @@
 				)
 			)
 		)
-		(property "Description" "CLOAD: LOAD output buffer"
+		(property "Description" "47µF 6.3V X5R ±20% 0603 MLCC"
+			(at 132.08 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "CLOAD: LOAD output buffer"
 			(at 132.08 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -23112,7 +23893,18 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point"
+			(at 215.9 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "test point"
 			(at 215.9 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -23166,7 +23958,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "e3b6bf70-3013-4e5a-a5af-1dee61c6a232")
 		(property "Reference" "R3"
 			(at 276.86 45.72 0)
@@ -23179,7 +23971,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "6.04M"
+		(property "Value" "5.9M"
 			(at 276.86 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23190,7 +23982,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:R_0603_1608Metric"
 			(at 274.32 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -23212,7 +24004,7 @@
 				)
 			)
 		)
-		(property "Description" "AEM10330 custom-mode threshold resistor"
+		(property "Description" "5.9MΩ ±1% 100mW 0603 thick film resistor"
 			(at 274.32 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -23223,7 +24015,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C422914"
+		(property "Function" "Custom-mode divider: STO_OVDIS to STO_RDY"
 			(at 274.32 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -23234,7 +24026,18 @@
 				)
 			)
 		)
-		(property "PN" "0603WAF6044T5E"
+		(property "JLC_PN" "C2076902"
+			(at 274.32 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CRCW06035M90FKEA"
 			(at 274.32 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -23467,7 +24270,18 @@
 				)
 			)
 		)
-		(property "Description" "STO_CFG[1]: 2.95 V preset / custom mode"
+		(property "Description" "SPDT slide switch, right angle, SMD"
+			(at 215.9 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "STO_CFG[1]: 2.95 V preset / custom mode"
 			(at 215.9 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -23571,7 +24385,18 @@
 				)
 			)
 		)
-		(property "Description" "Solar energy harvesting PMIC, buck-boost, regulated 1.2-3.3 V load output, 30 mA (LP) / 60 mA (HP), QFN-40 5x5 mm"
+		(property "Description" "Energy-harvesting PMIC with MPPT and buck-boost load output, QFN-40 5 x 5 mm"
+			(at 101.6 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Solar energy harvesting PMIC, buck-boost, regulated 1.2-3.3 V load output, 30 mA (LP) / 60 mA (HP), QFN-40 5x5 mm"
 			(at 101.6 144.78 0)
 			(hide yes)
 			(show_name no)

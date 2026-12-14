@@ -18,8 +18,10 @@ touching a `.kicad_sch` or `.kicad_sym` file.
   so the project is portable. If a part is missing, add it to the library first.
 - Draw pins grouped by function (supplies top/bottom, inputs left, outputs right), not in package
   order.
-- Pin numbers follow the chosen package's pin table in the datasheet. Name the orderable part and
-  package in the Description (e.g. `OPA376AIDBVT, SOT-23-5`).
+- Pin numbers follow the chosen package's pin table in the datasheet.
+- On placed parts, `Description` says what the part is (`22µF 6.3V X5R ±20% 0603 MLCC`,
+  `Low-noise CMOS rail-to-rail op-amp, SOT-23-5`) and `Function` says what it does in this
+  circuit (`VREG_OUT decoupling, required`). The orderable part number goes in `PN`.
 - Value = part family (`INA228`, `OPA376`). Footprint stays empty in the library; it is assigned
   at layout.
 - Op-amps: amplifier in unit A, supply pins in a separate power unit (`ki_locked`), so supplies

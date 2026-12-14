@@ -8158,7 +8158,18 @@
 				)
 			)
 		)
-		(property "Description" "Series trimmer, wiper tied to one end"
+		(property "Description" "500Ω ±25% single-turn SMD trimmer, 3.8 x 3.6 mm"
+			(at 87.63 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Series trimmer, wiper tied to one end"
 			(at 87.63 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -8263,7 +8274,18 @@
 				)
 			)
 		)
-		(property "Description" "Red AlInGaP reverse-mount LED, 618 nm, 80 mcd typ at 3 mA"
+		(property "Description" "Red LED, reverse mount, 3.2 x 1.2 mm"
+			(at 69.85 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Red AlInGaP reverse-mount LED, 618 nm, 80 mcd typ at 3 mA"
 			(at 69.85 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8366,7 +8388,18 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point"
+			(at 99.06 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "test point"
 			(at 99.06 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8466,7 +8499,18 @@
 				)
 			)
 		)
-		(property "Description" "Series trimmer, wiper tied to one end"
+		(property "Description" "500Ω ±25% single-turn SMD trimmer, 3.8 x 3.6 mm"
+			(at 87.63 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Series trimmer, wiper tied to one end"
 			(at 87.63 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8571,7 +8615,18 @@
 				)
 			)
 		)
-		(property "Description" "Red AlInGaP reverse-mount LED, 618 nm, 80 mcd typ at 3 mA"
+		(property "Description" "Red LED, reverse mount, 3.2 x 1.2 mm"
+			(at 69.85 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Red AlInGaP reverse-mount LED, 618 nm, 80 mcd typ at 3 mA"
 			(at 69.85 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8672,7 +8727,18 @@
 				)
 			)
 		)
-		(property "Description" "Shorts the trimmer: fitted = 0 Ω series, as on the earring"
+		(property "Description" "1 x 2 pin header, 2.54 mm, through hole"
+			(at 86.36 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Shorts the trimmer: fitted = 0 Ω series, as on the earring"
 			(at 86.36 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -8775,7 +8841,18 @@
 				)
 			)
 		)
-		(property "Description" "Series trimmer, wiper tied to one end"
+		(property "Description" "500Ω ±25% single-turn SMD trimmer, 3.8 x 3.6 mm"
+			(at 87.63 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Series trimmer, wiper tied to one end"
 			(at 87.63 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8879,7 +8956,18 @@
 				)
 			)
 		)
-		(property "Description" "Shorts the trimmer: fitted = 0 Ω series, as on the earring"
+		(property "Description" "1 x 2 pin header, 2.54 mm, through hole"
+			(at 86.36 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Shorts the trimmer: fitted = 0 Ω series, as on the earring"
 			(at 86.36 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -8981,7 +9069,18 @@
 				)
 			)
 		)
-		(property "Description" "Red AlInGaP reverse-mount LED, 618 nm, 80 mcd typ at 3 mA"
+		(property "Description" "Red LED, reverse mount, 3.2 x 1.2 mm"
+			(at 69.85 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Red AlInGaP reverse-mount LED, 618 nm, 80 mcd typ at 3 mA"
 			(at 69.85 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -9084,7 +9183,18 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point"
+			(at 99.06 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "test point"
 			(at 99.06 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -9182,7 +9292,18 @@
 				)
 			)
 		)
-		(property "Description" "Shorts the trimmer: fitted = 0 Ω series, as on the earring"
+		(property "Description" "1 x 2 pin header, 2.54 mm, through hole"
+			(at 86.36 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Shorts the trimmer: fitted = 0 Ω series, as on the earring"
 			(at 86.36 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -9285,7 +9406,18 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" "Test point"
+			(at 99.06 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "test point"
 			(at 99.06 81.28 0)
 			(hide yes)
 			(show_name no)

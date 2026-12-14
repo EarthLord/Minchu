@@ -1,0 +1,206 @@
+(footprint "KXOB121K04F"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "KXOB121K04F ANYSOLAR SOLAR CELL GEN3 Voc:2.76V 105.8mW Isc:50.2mA")
+	(property "Reference" "REF**"
+		(at -8.73 -13.04 0)
+		(layer "F.SilkS")
+		(uuid "d296201b-9074-4382-b4a0-9a774925d458")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "KXOB121K04F"
+		(at -3.015 13.04 0)
+		(layer "F.Fab")
+		(uuid "608c4736-4b04-4281-af3d-bf46b1c326e3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8349240a-df30-4b46-8f1d-0062a5a7cbb0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "df5bf038-cf23-4e19-b08d-3b6e9b6ada5d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -13 -6.5)
+		(end -13 6.5)
+		(stroke
+			(width 0.127)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "66a3c856-3179-43b2-ad28-9d9e06c442ad")
+	)
+	(fp_line
+		(start -12.5 -11.5)
+		(end 12.5 -11.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5209ca1c-3525-4221-b786-bdbecc0a3cd7")
+	)
+	(fp_line
+		(start -12.5 -6.5)
+		(end -13 -6.5)
+		(stroke
+			(width 0.127)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f3fc46e8-9dd5-4036-8cc6-942630c7200f")
+	)
+	(fp_line
+		(start -12.5 -6.5)
+		(end -12.5 -11.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c23a7b3d-3ca8-49c2-aa53-0ee59aa412c7")
+	)
+	(fp_line
+		(start -12.5 6.5)
+		(end -13 6.5)
+		(stroke
+			(width 0.127)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "af0b3a21-3de9-442b-a64a-5fb3d64373e4")
+	)
+	(fp_line
+		(start -12.5 11.5)
+		(end -12.5 6.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f3b1bb06-124e-4050-8308-8ba5f3ba192d")
+	)
+	(fp_line
+		(start 12.5 -11.5)
+		(end 12.5 -6.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a98f44a2-4f1a-4ef4-9aa7-7cb4ba32dd34")
+	)
+	(fp_line
+		(start 12.5 6.5)
+		(end 12.5 11.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "66bb3505-d457-41bd-a6d8-3147f57cc078")
+	)
+	(fp_line
+		(start 12.5 11.5)
+		(end -12.5 11.5)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3d1acbf9-54a3-4211-bd0f-26c95725aeab")
+	)
+	(fp_rect
+		(start -12.6 -11.6)
+		(end 12.6 11.6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e74ecaa9-38d1-4250-8bab-2da2de633294")
+	)
+	(fp_text user "+"
+		(at -10.7 1.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "6d42f755-87ad-4d82-9e0f-b761ca2d9022")
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.3)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "-"
+		(at 6.7 1.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "88489eda-546a-40ba-ae96-e4e14ec94ed7")
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.3)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "1" smd rect
+		(at -11.5 0)
+		(size 2 12)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "59c868c7-084b-490d-a9a8-2b51d520fa03")
+	)
+	(pad "2" smd rect
+		(at 11.5 0)
+		(size 2 12)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "d1fda3ce-d3ed-456a-aed2-72a646fa944b")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../lib/3D_models/KXOB061K08F-TR.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 90 -0 -90)
+		)
+	)
+)
