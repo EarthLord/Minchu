@@ -23,6 +23,50 @@ it to recharge the supercaps in about a minute.
 
 More detail: [docs/overview.md](docs/overview.md).
 
+## Block diagram
+
+**Thick orange:** power. **Thin blue:** signals. **Dotted grey:** light and radio to the phone.
+
+```mermaid
+flowchart TB
+    torch(["Phone torch"])
+    sc["Solar cell<br/>KXOB121K04F"]
+    aem["Harvester + regulator<br/>AEM10330"]
+    cap[("Supercaps<br/>CPH3225A, in parallel")]
+    rail{{"1.79 V rail"}}
+    mcu["BLE SoC<br/>EFR32BG27"]
+    acc["Accelerometer<br/>ADXL366"]
+    led["Red LEDs<br/>QBLP655R"]
+    ant["Chip antenna"]
+    app(["Phone app"])
+
+    %% Power (links 0-5)
+    sc ==>|"SRC"| aem
+    aem <==>|"STO"| cap
+    aem ==>|"LOAD"| rail
+    rail ==> mcu
+    rail ==> acc
+    rail ==>|"anodes"| led
+
+    %% Signals (links 6-12)
+    mcu -->|"cathodes, GPIO sink"| led
+    mcu <-->|"SPI, INT1, INT2"| acc
+    mcu -->|"EN_SLEEP"| aem
+    aem -->|"storage status"| mcu
+    sc -->|"solar cell<br/>voltage"| mcu
+    cap -->|"supercap voltage"| mcu
+    mcu <-->|"RF"| ant
+
+    %% Light and radio (links 13-14)
+    torch -.->|"light"| sc
+    ant <-.->|"BLE"| app
+
+    %% linkStyle numbers follow the order the links are written above
+    linkStyle 0,1,2,3,4,5 stroke:#e8590c,stroke-width:3px
+    linkStyle 6,7,8,9,10,11,12 stroke:#1c7ed6,stroke-width:1.5px
+    linkStyle 13,14 stroke:#868e96,stroke-width:1.5px
+```
+
 ## Repository map
 
 | Folder | What's in it |
