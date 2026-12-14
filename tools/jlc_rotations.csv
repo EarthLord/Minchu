@@ -1,0 +1,5 @@
+# Rotation corrections for JLC's CPL, used by tools/fab.py.
+# pattern: regex matched against the footprint name (KiCad "Package" column, no library prefix).
+# degrees: added to KiCad's rotation. The first matching line wins.
+# Add a line only after JLC's placement preview shows a part turned the wrong way.
+pattern,degrees

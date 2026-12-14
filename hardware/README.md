@@ -8,7 +8,7 @@ saved in KiCad 10 format).
 | [earring-flex/](earring-flex/) | The earring itself: 4-layer flex PCB that folds up. Carries only what eval testing shows is needed. | Design notes only |
 | [eval-rigid/](eval-rigid/) | Same circuit on a rigid bench board, with options and current measurement. Built and tested first. | Planned, next |
 | [DESIGN-NOTES.md](DESIGN-NOTES.md) | Circuit notes shared by both boards, until they move into the schematics | Temporary |
-| [lib/](lib/) | Symbols, footprints and 3D models shared by every board | Empty |
+| [lib/](lib/) | Symbols, footprints and 3D models shared by every board | Symbols; first footprints |
 
 ## Conventions
 
@@ -16,6 +16,7 @@ saved in KiCad 10 format).
   that way, and which ADR to read. Key parts get a `Decision` field (e.g. `ADR-0003`), which carries
   into the BOM.
 - **Board notes on the PCB.** Stackup, stiffeners and fold lines go on a user/fab layer.
-- **No generated outputs in git.** Gerbers, BOMs, placement files and PDFs are built by CI (KiBot)
-  and attached to tagged releases (`earring-flex-vX.Y`).
+- **No generated outputs in git.** Gerbers, BOMs, placement files and PDFs are built by
+  [`tools/fab.py`](../tools/fab.py) into each board's `fab/` folder (`fab/wip/`, or `fab/vX.Y/` for
+  a tagged release), which git ignores. Tagged releases (`earring-flex-vX.Y`) get them attached.
 - Each board README keeps a revision table: revision, date, what changed, git tag.
