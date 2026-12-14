@@ -4430,6 +4430,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" ""
+			(at 116.84 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CPH3225A-2K"
+			(at 116.84 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7f15dde8-058a-4d90-9d54-5f0249dd1798")
 		)
@@ -4501,6 +4523,28 @@
 			)
 		)
 		(property "Description" "Bank drain, 1206 or larger, pulse-rated"
+			(at 254 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C17903"
+			(at 254 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "1206W4F100JT5E"
 			(at 254 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -4592,6 +4636,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" ""
+			(at 101.6 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CPH3225A-2K"
+			(at 101.6 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4846a008-712f-48eb-9cc7-5de5b2309527")
 		)
@@ -4663,6 +4729,28 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 35.56 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" ""
+			(at 35.56 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
 			(at 35.56 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4751,6 +4839,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" ""
+			(at 147.32 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CPH3225A-2K"
+			(at 147.32 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f0b16f65-b17a-4db5-b86a-6766fd47195e")
 		)
@@ -4820,6 +4930,28 @@
 			)
 		)
 		(property "Description" "Close to drain the bank through R7"
+			(at 243.84 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C492401"
+			(at 243.84 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "PZ254V-11-02P"
 			(at 243.84 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4988,6 +5120,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" ""
+			(at 193.04 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CPH3225A-2K"
+			(at 193.04 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a0819ece-4887-4a40-9988-4aba132fff78")
 		)
@@ -5059,6 +5213,28 @@
 			)
 		)
 		(property "Description" "Seiko CPH3225A-2K supercap, switched by SW4"
+			(at 55.88 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" ""
+			(at 55.88 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CPH3225A-2K"
 			(at 55.88 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -5150,6 +5326,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" ""
+			(at 86.36 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CPH3225A-2K"
+			(at 86.36 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b1f037bb-d8e4-43ca-8ecb-85eefbf47e02")
 		)
@@ -5221,6 +5419,28 @@
 			)
 		)
 		(property "Description" "Seiko CPH3225A-2K supercap, switched by SW4"
+			(at 71.12 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" ""
+			(at 71.12 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CPH3225A-2K"
 			(at 71.12 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -5389,6 +5609,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" ""
+			(at 162.56 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CPH3225A-2K"
+			(at 162.56 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "69bbb886-6607-45ee-8835-0c848e1acc08")
 		)
@@ -5458,6 +5700,28 @@
 			)
 		)
 		(property "Description" "Switch k connects C(6+k)"
+			(at 215.9 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C7471371"
+			(at 215.9 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "DSIC-10-LS-GER"
 			(at 215.9 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -5603,6 +5867,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" ""
+			(at 177.8 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CPH3225A-2K"
+			(at 177.8 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6567e513-e040-4b5e-894f-c1dbf69cba26")
 		)
@@ -5684,6 +5970,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" ""
+			(at 132.08 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CPH3225A-2K"
+			(at 132.08 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "af6fb4ac-ff68-44c4-af25-5dbc9af6d2ab")
 		)
@@ -5755,6 +6063,28 @@
 			)
 		)
 		(property "Description" "Seiko CPH3225A-2K supercap, always connected"
+			(at 40.64 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" ""
+			(at 40.64 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CPH3225A-2K"
 			(at 40.64 125.73 0)
 			(hide yes)
 			(show_name no)

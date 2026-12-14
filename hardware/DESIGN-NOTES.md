@@ -132,9 +132,12 @@ Firmware-relevant rules from these notes are collected in
      - CLOAD 47 µF (≥ 13 µF).
      - Layout: short LIN/LOUT with no ground pour under the inductor, and caps tight to the pins.
    - **Status pins:** ST_LOAD, ST_STO_RDY and ST_STO_OVDIS swing to VLOAD. ST_STO_RDY and
-     ST_STO_OVDIS go straight to GPIOs. **Eval board:** ST_LOAD goes only to a test point, since
-     the BG27 runs only while LOAD is on; its GPIO (PC04) is a spare on a test point. ST_STO swings to VSTO (up to 2.95 V), above the BG27's I/O rail, so it stays on a test point;
-     ST_STO_RDY and ST_STO_OVDIS cover the same thresholds. **Eval board:** test points on every AEM10330 output (status pins, SRC, STO, LOAD).
+     ST_STO_OVDIS go straight to GPIOs. ST_STO swings to VSTO (up to 2.95 V), above the BG27's I/O
+     rail, so it stays on a test point; ST_STO_RDY and ST_STO_OVDIS cover the same thresholds.
+     **Eval board:** test points on every AEM10330 output (status pins, SRC, STO, LOAD). ST_LOAD
+     goes only to its test point, since the BG27 runs only while LOAD is on. ST_STO_OVDIS adds
+     little either: once the AEM10330 cuts LOAD the BG27 is off anyway, so it is polled only and
+     shares its pin with the LFXO option.
    - **Sensing for the BLE / charge-level feature**:
      - Supercap level: VSTO → high-value divider (≥ 10 MΩ total, ratio so 2.95 V reads < 1.7 V) →
        IADC pin, with ~100 nF at the ADC node. Leakage ≈ 0.15 µA.
@@ -147,13 +150,20 @@ Firmware-relevant rules from these notes are collected in
        low-value divider switched on by a GPIO only while measuring, or the AEM10330 status pins.
        **Eval board:** fit both the high-value and the GPIO-switched dividers and compare.
      - **Eval board, as drawn:** per rail, a 10 MΩ + 10 MΩ divider (always on, 0.15–0.17 µA) and a
-       100 kΩ + 100 kΩ divider switched on the rail side by a P-MOSFET (DMG1013T) with an
-       N-MOSFET gate driver (DMG1012T) on SNS_EN. Both have a ratio of 0.5 (3.3 V reads 1.65 V).
-       A 3-pad solder jumper per rail picks which tap reaches the 100 nF ADC node (high-value by
+       100 kΩ + 100 kΩ divider switched on the rail side by a TPS22917 load switch (off 10 nA typ,
+       on 0.5 µA, ON high from 1 V) driven by SNS_EN. Both have a ratio of 0.5 (3.3 V reads
+       1.65 V). A 3-pad solder jumper per rail picks which tap reaches the ADC (high-value by
        default). The switch sits on the rail side because a low-side switch would leave the ADC pin
-       at the rail voltage, above IOVDD, while off. SNS_EN has a 1 MΩ pull-down so both switches
-       stay off while the BG27 pins float. Only the always-on SRC divider can feed ACMP0 while the
-       BG27 sleeps. IADC: internal 1.21 V reference with analog gain 0.5 (2.42 V full scale).
+       at the rail voltage, above IOVDD, while off. No input cap on the switch, so SRC stays bare.
+       SNS_EN has a 1 MΩ pull-down in addition to the switch's smart pull-down, which lets go once
+       ON has been driven high. Only the always-on SRC divider can feed ACMP0 while the BG27
+       sleeps. IADC: internal 1.21 V reference with analog gain 0.5 (2.42 V full scale).
+     - **100 nF only on the high-value tap.** The IADC samples 0.9 pF (gain 0.5) at fADC/4, an
+       average load of ≈ 4.4 MΩ at 250 kHz, close to the divider's 5 MΩ, so it needs the
+       reservoir. Since that divider is always on, the cap is always charged and needs no wait;
+       its 0.5 s time constant only slows tracking. The switched tap has no cap: it is readable
+       ≈ 0.2 ms after SNS_EN goes high, and its 50 kΩ source reads ≈ 1 % low at that IADC load
+       (calibrate, or slow the ADC clock).
 
 4. **Accelerometer: ADI ADXL366** (`adxl366.pdf`, 12-terminal LGA 2.2 × 2.3 × 0.87 mm)
    - **VS and VDDIO both on the AEM10330 1.79 V rail** (part range 1.1–3.6 V). Resistance between VS and
@@ -204,10 +214,10 @@ Firmware-relevant rules from these notes are collected in
        (±500 ppm, recalibrated from the HFXO) is used when BLE is active; plain LFRCO or ULFRCO
        otherwise. PD00/PD01 are freed for GPIO.
      - **Eval board:** an optional 32.768 kHz crystal (CL 7 pF, ESR ≤ 100 kΩ; LFXO GAIN 1, no
-       external caps since the tuning caps are on-chip) shares PD00/PD01 with EN_SLEEP and SNS_STO
-       through two 3-pad solder jumpers (B–C, the GPIO functions, by default). With the crystal
-       selected, SLEEP stays on through its pull-up and STO is read only by the INA228. This
-       compares LFXO and LFRCO timing and current.
+       external caps since the tuning caps are on-chip) shares PD00/PD01 with ST_STO_OVDIS and a
+       spare test-point GPIO through two 3-pad solder jumpers (B–C, the GPIO functions, by
+       default). Both are expendable, so the crystal costs nothing else. This compares LFXO and
+       LFRCO timing and current.
    - Expected current at 1.8 V, DC-DC off:
      - EM2: ≈ 2.2 µA (full RAM, RTC on LFRCO).
      - EM4: ≈ 0.14 µA.
@@ -237,11 +247,12 @@ Firmware-relevant rules from these notes are collected in
        light, so no periodic ADC sampling is needed.
      - PA01/PA02 SWCLK/SWDIO; PA03 SNS_EN (SWV dropped).
      - PA04, PA06, PB00 LED0–2: LETIMER0.OUT0/OUT1 and a PRS channel, all usable in EM2.
-     - PA05 ACC_INT1 (EXTI5, EM4WU0); PB01 ACC_INT2 (EXTI1, EM4WU3); PB02 ST_STO_OVDIS (EXTI2,
-       EM2 wake). EXTI0–3 map only to pins 0–3 and EXTI4–7 to pins 4–7, so these don't clash.
+     - PA05 ACC_INT1 (EXTI5, EM4WU0); PB01 ACC_INT2 (EXTI1, EM4WU3). EXTI0–3 map only to
+       pins 0–3 and EXTI4–7 to pins 4–7, so these don't clash.
+     - PB02 SNS_STO: IADC0 (analog bus BEVEN0 → IADC0).
      - PC00–PC03 SPI on USART0 (EM0/EM1 only; port C keeps the A/B pins free).
-     - PC04 spare on a test point; PC05 ST_STO_RDY (EM4WU7, optional EM4 wake).
-     - PD00 EN_SLEEP, PD01 SNS_STO (IADC0 via CDODD0), or the LFXO crystal (see Clocks).
+     - PC04 EN_SLEEP (output state held in EM2); PC05 ST_STO_RDY (EM4WU7, optional EM4 wake).
+     - PD00 ST_STO_OVDIS (polled), PD01 spare on a test point, or the LFXO crystal (see Clocks).
      - **Earring:** same scheme; LEDs on PA00, PA04, PA06, PB00, PB02 (+ PA03 if SWV is dropped).
 
 6. **LEDs: QT Brightek QBLP655R-R03-S2897**, eval board 3, earring quantity TBD (`QBLP655R-R03-S2897.pdf`)
@@ -259,8 +270,8 @@ Firmware-relevant rules from these notes are collected in
    - Current is set by the LED's VF curve and the GPIO's output resistance at 1.79 V: ≈ 1 mA
      typical, a few mA for a low-VF bin. If the rail is raised to 2.5 V, a current-limit resistor of
      R ≈ (2.5 − 1.8) V / 3 mA ≈ 220 Ω is needed.
-   - **Eval board:** each LED has a 330 Ω trimmer in series, with a jumper across it to short it,
-     and a test point on the GPIO side for checking glitter waveforms. 330 Ω covers the 2.5 V
+   - **Eval board:** each LED has a 500 Ω trimmer in series, with a jumper across it to short it,
+     and a test point on the GPIO side for checking glitter waveforms. 500 Ω covers the 2.5 V
      fallback. The jumpers are fitted by default (0 Ω, as on the earring).
    - **Earring:** a series resistor position only if eval testing shows it's needed.
    - Driven straight from BG27 port A/B GPIOs, GPIO → (series resistor) → cathode, anode to the

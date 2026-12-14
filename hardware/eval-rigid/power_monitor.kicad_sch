@@ -11761,6 +11761,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" "C1546"
+			(at 124.46 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "0402CG101J500NT"
+			(at 124.46 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2ea9313b-14a0-47db-ae5b-71dbfe5ed379")
 		)
@@ -11832,6 +11854,28 @@
 			)
 		)
 		(property "Description" "SDA pull-up"
+			(at 68.58 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C25804"
+			(at 68.58 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "0603WAF1002T5E"
 			(at 68.58 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -11921,6 +11965,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" "C7250"
+			(at 115.57 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "0603WAF1005T5E"
+			(at 115.57 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ea0d529b-cddd-4fe5-990f-08e9048fefe1")
 		)
@@ -11991,6 +12057,28 @@
 		)
 		(property "Description" "Buffer input resistor, limits current into the op-amp when unpowered"
 			(at 115.57 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C7250"
+			(at 115.57 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "0603WAF1005T5E"
+			(at 115.57 99.06 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12071,6 +12159,28 @@
 			)
 		)
 		(property "Description" "Bulk at the Qwiic connector"
+			(at 63.5 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C52923"
+			(at 63.5 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL05A105KA5NQNC"
 			(at 63.5 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -12239,6 +12349,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" "C1525"
+			(at 81.28 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL05B104KO5NNNC"
+			(at 81.28 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bc3752eb-7666-4d3d-9f40-3de321decdeb")
 		)
@@ -12285,7 +12417,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal"
 			(at 38.1 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -12308,6 +12440,28 @@
 			)
 		)
 		(property "Description" "Qwiic: 1 GND, 2 3.3 V, 3 SDA, 4 SCL"
+			(at 38.1 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C160404"
+			(at 38.1 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "SM04B-SRSS-TB(LF)(SN)"
 			(at 38.1 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -12482,6 +12636,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" "C25804"
+			(at 58.42 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "0603WAF1002T5E"
+			(at 58.42 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "62bc8494-d0b2-42e1-8f84-acffb6356c1f")
 		)
@@ -12553,6 +12729,28 @@
 			)
 		)
 		(property "Description" "INA228 VS decoupling"
+			(at 170.18 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C1525"
+			(at 170.18 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL05B104KO5NNNC"
 			(at 170.18 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -12765,7 +12963,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:SOT-23-5"
 			(at 43.18 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -12787,7 +12985,29 @@
 				)
 			)
 		)
-		(property "Description" "OPA376AIDBVT, SOT-23-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
+		(property "Description" "OPA376AIDBVR, SOT-23-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
+			(at 43.18 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C42134"
+			(at 43.18 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "OPA376AIDBVR"
 			(at 43.18 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -12855,7 +13075,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:SOT-23-5"
 			(at 137.16 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -12877,7 +13097,29 @@
 				)
 			)
 		)
-		(property "Description" "OPA376AIDBVT, SOT-23-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
+		(property "Description" "OPA376AIDBVR, SOT-23-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
+			(at 137.16 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C42134"
+			(at 137.16 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "OPA376AIDBVR"
 			(at 137.16 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -13045,6 +13287,28 @@
 			)
 		)
 		(property "Description" "INA228 VS decoupling"
+			(at 170.18 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C1525"
+			(at 170.18 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL05B104KO5NNNC"
 			(at 170.18 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -13257,7 +13521,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:SOT-23-5"
 			(at 137.16 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -13279,7 +13543,29 @@
 				)
 			)
 		)
-		(property "Description" "OPA376AIDBVT, SOT-23-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
+		(property "Description" "OPA376AIDBVR, SOT-23-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
+			(at 137.16 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C42134"
+			(at 137.16 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "OPA376AIDBVR"
 			(at 137.16 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -13501,7 +13787,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:MSOP-10_3x3mm_P0.5mm"
 			(at 162.56 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -13524,6 +13810,28 @@
 			)
 		)
 		(property "Description" "TI INA228 20-bit power / energy / charge monitor"
+			(at 162.56 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C2887910"
+			(at 162.56 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "INA228AIDGSR"
 			(at 162.56 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -13628,6 +13936,28 @@
 		)
 		(property "Description" "Current shunt, 0.1 %, low TCR, Kelvin pads"
 			(at 135.89 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C861082"
+			(at 135.89 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "RT0603BRD0710RL"
+			(at 135.89 132.08 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13947,6 +14277,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" "C861215"
+			(at 135.89 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "RT0603BRD071RL"
+			(at 135.89 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3e6b3722-8363-4f94-adac-33d4c039ee0e")
 		)
@@ -13995,7 +14347,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:MSOP-10_3x3mm_P0.5mm"
 			(at 162.56 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -14018,6 +14370,28 @@
 			)
 		)
 		(property "Description" "TI INA228 20-bit power / energy / charge monitor"
+			(at 162.56 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C2887910"
+			(at 162.56 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "INA228AIDGSR"
 			(at 162.56 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -14210,6 +14584,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" "C1546"
+			(at 124.46 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "0402CG101J500NT"
+			(at 124.46 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "13284ee7-649b-43ca-91ea-6bd910f7da85")
 		)
@@ -14335,7 +14731,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:SOT-23-5"
 			(at 73.66 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -14357,7 +14753,29 @@
 				)
 			)
 		)
-		(property "Description" "OPA376AIDBVT, SOT-23-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
+		(property "Description" "OPA376AIDBVR, SOT-23-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
+			(at 73.66 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C42134"
+			(at 73.66 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "OPA376AIDBVR"
 			(at 73.66 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -14448,6 +14866,28 @@
 			)
 		)
 		(property "Description" "U4 decoupling"
+			(at 50.8 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C1525"
+			(at 50.8 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL05B104KO5NNNC"
 			(at 50.8 92.71 0)
 			(hide yes)
 			(show_name no)

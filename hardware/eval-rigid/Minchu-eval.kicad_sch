@@ -47,6 +47,16 @@
 		)
 		(uuid "3045d5f4-e5bb-48f4-8fe1-601b5d7fa81d")
 	)
+	(text "Power"
+		(exclude_from_sim no)
+		(at 170.942 150.114 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "34b893d1-801e-469a-a536-922d3742343e")
+	)
 	(text "Power \nmonitor\n"
 		(exclude_from_sim no)
 		(at 77.978 89.408 0)
@@ -167,6 +177,16 @@
 		)
 		(uuid "d9d19aa9-1ac4-4546-a8ce-af94db03471b")
 	)
+	(text "Signal"
+		(exclude_from_sim no)
+		(at 170.688 144.272 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f3150772-a49f-4c0b-afb3-f4b48a7d152c")
+	)
 	(text_box "BENCH SET-UP: WHY IT IS ARRANGED THIS WAY\n\nMeasurement is powered from the PC, not from the board.\nThe INA228s run on the Qwiic cable's 3.3 V. Board currents go down to µA; powering the monitors from 1V79 or the supercaps would add their own draw to what they measure, and the readings would depend on the BG27 firmware.\n\nQwiic 3.3 V also stands in for the solar cell.\nThe Simplicity Link only senses VTARGET as the I/O reference and doesn't power the board, and back-feeding the harvester's LOAD output is still an open question (ADR-0003). So the board is powered for programming through SRC, the same way the cell powers it: plug in Qwiic and set the source switch to Qwiic, or put the cell under strong light.\n- In the Qwiic position the measurement side is no longer isolated from the circuit: it feeds SRC through the source switch and a series resistor. In the cell position the two share only GND.\n\nLight level, not voltage, is the test variable.\nThere is no adjustable supply input. Source conditions are set by lamp or torch brightness and distance: record both in every validation report, or runs won't be repeatable.\n\nBLE is tested under strong light only.\nThe earring runs BLE only while the cell harvests strongly (phone torch), never from supercap storage alone. A BLE test in dim light or with the light off is not an earring condition.\n\nLong self-discharge runs: keep the Qwiic cable plugged in, or first measure the INA228 input leakage with the adapter unplugged. Their inputs stay on SRC and STO either way, and the storage currents of interest are nA to µA."
 		(exclude_from_sim no)
 		(at 193.04 38.354 0)
@@ -194,8 +214,31 @@
 		(stroke
 			(width 0.254)
 			(type default)
+			(color 194 0 0 1)
 		)
 		(uuid "0079706c-3ae8-4133-bc5f-320d904a3d63")
+	)
+	(polyline
+		(pts
+			(xy 162.052 148.082) (xy 180.34 148.082)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 194 0 0 1)
+		)
+		(uuid "03b9a4f1-4e8c-4177-bf47-a84eb89525f7")
+	)
+	(polyline
+		(pts
+			(xy 177.038 118.872) (xy 176.022 119.634)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 194 0 0 1)
+		)
+		(uuid "09b592a3-0f67-46d1-aa68-20fc479f2444")
 	)
 	(polyline
 		(pts
@@ -204,6 +247,7 @@
 		(stroke
 			(width 0.254)
 			(type default)
+			(color 194 0 0 1)
 		)
 		(uuid "1d275ac3-1554-4d4c-8c7c-dfc7dd3f25cd")
 	)
@@ -214,8 +258,20 @@
 		(stroke
 			(width 0.254)
 			(type default)
+			(color 194 0 0 1)
 		)
 		(uuid "33910f20-2163-4376-ac8a-96f3d5108154")
+	)
+	(polyline
+		(pts
+			(xy 147.828 114.046) (xy 148.59 115.062)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 194 1)
+		)
+		(uuid "3491ca42-0c9a-4f9f-8cc7-fd444d672eb1")
 	)
 	(polyline
 		(pts
@@ -224,6 +280,7 @@
 		(stroke
 			(width 0.254)
 			(type default)
+			(color 194 0 0 1)
 		)
 		(uuid "3a75424d-6427-418a-8e3f-f7a8c731e7fa")
 	)
@@ -234,6 +291,7 @@
 		(stroke
 			(width 0.254)
 			(type default)
+			(color 194 0 0 1)
 		)
 		(uuid "4bf559c8-7ba5-4143-adf8-cb2ade7a9c56")
 	)
@@ -244,8 +302,53 @@
 		(stroke
 			(width 0.254)
 			(type default)
+			(color 194 0 0 1)
 		)
 		(uuid "521c51e1-dc9d-4cef-8b18-c1a4d5cac2a5")
+	)
+	(polyline
+		(pts
+			(xy 180.34 148.082) (xy 179.324 148.844)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 194 0 0 1)
+		)
+		(uuid "58ea0f8f-c867-4a99-95ad-fbe874ac084d")
+	)
+	(polyline
+		(pts
+			(xy 175.768 117.348) (xy 176.784 116.586)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 194 1)
+		)
+		(uuid "592a168b-c0ee-4db0-bf55-9898024059ed")
+	)
+	(polyline
+		(pts
+			(xy 176.276 118.11) (xy 177.038 118.872)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 194 0 0 1)
+		)
+		(uuid "6215cd22-e2b3-432d-a934-44f410968aec")
+	)
+	(polyline
+		(pts
+			(xy 176.784 116.586) (xy 175.768 115.824)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 194 1)
+		)
+		(uuid "7f5ea49a-61d5-4fe4-92a5-899de9b014ca")
 	)
 	(polyline
 		(pts
@@ -254,8 +357,31 @@
 		(stroke
 			(width 0.254)
 			(type default)
+			(color 194 0 0 1)
 		)
 		(uuid "89739c9c-6e21-40c2-8247-5315531e5149")
+	)
+	(polyline
+		(pts
+			(xy 162.052 145.796) (xy 180.086 145.796)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 194 1)
+		)
+		(uuid "8ddec4f0-485a-49de-85a6-49413e7d8098")
+	)
+	(polyline
+		(pts
+			(xy 148.59 97.028) (xy 148.59 115.062)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 194 1)
+		)
+		(uuid "9245a940-ed83-4e6f-820c-eac21c1dbc6c")
 	)
 	(polyline
 		(pts
@@ -264,6 +390,7 @@
 		(stroke
 			(width 0.254)
 			(type default)
+			(color 194 0 0 1)
 		)
 		(uuid "963562a1-17de-4e67-8363-12d173e3e49b")
 	)
@@ -274,8 +401,20 @@
 		(stroke
 			(width 0.254)
 			(type default)
+			(color 194 0 0 1)
 		)
 		(uuid "9dfc1e62-7d35-45e5-a001-77c4069d5efb")
+	)
+	(polyline
+		(pts
+			(xy 148.59 115.062) (xy 149.352 114.046)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 194 1)
+		)
+		(uuid "a8d92c11-2cd1-4e0d-bfac-49143118d914")
 	)
 	(polyline
 		(pts
@@ -284,6 +423,7 @@
 		(stroke
 			(width 0.254)
 			(type default)
+			(color 194 0 0 1)
 		)
 		(uuid "b3c5ba6c-6709-407d-9b36-8c0efb97a2f3")
 	)
@@ -294,6 +434,7 @@
 		(stroke
 			(width 0.254)
 			(type default)
+			(color 194 0 0 1)
 		)
 		(uuid "b701dc0a-fb99-4f73-b032-87c6a7b278f7")
 	)
@@ -304,8 +445,20 @@
 		(stroke
 			(width 0.254)
 			(type default)
+			(color 194 0 0 1)
 		)
 		(uuid "ce4ac554-6bad-4aa6-a397-6ebd854b02ce")
+	)
+	(polyline
+		(pts
+			(xy 158.75 118.872) (xy 177.038 118.872)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 194 0 0 1)
+		)
+		(uuid "d28b7479-8c30-45fb-a084-1363464cc190")
 	)
 	(polyline
 		(pts
@@ -314,8 +467,42 @@
 		(stroke
 			(width 0.254)
 			(type default)
+			(color 194 0 0 1)
 		)
 		(uuid "d3e98e82-be23-4359-901d-4f445db58ce6")
+	)
+	(polyline
+		(pts
+			(xy 158.75 116.586) (xy 176.784 116.586)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 194 1)
+		)
+		(uuid "d9596be4-8f88-4a3c-ba79-db0dec4353fc")
+	)
+	(polyline
+		(pts
+			(xy 180.086 145.796) (xy 179.07 145.034)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 194 1)
+		)
+		(uuid "e01cb248-ea8b-4799-ac7a-dc1555dc4de6")
+	)
+	(polyline
+		(pts
+			(xy 179.578 147.32) (xy 180.34 148.082)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 194 0 0 1)
+		)
+		(uuid "e6c1d872-b923-4aba-98cd-03e6cdfeb8b7")
 	)
 	(polyline
 		(pts
@@ -324,8 +511,20 @@
 		(stroke
 			(width 0.254)
 			(type default)
+			(color 194 0 0 1)
 		)
 		(uuid "f3159554-6750-4cf5-9c0a-5a2a1ecf7e61")
+	)
+	(polyline
+		(pts
+			(xy 179.07 146.558) (xy 180.086 145.796)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+			(color 0 0 194 1)
+		)
+		(uuid "ffdfb684-be6c-4bb9-9cfb-dbb2f524a139")
 	)
 	(image
 		(at 180.848 113.792)

@@ -4,6 +4,26 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-13: Eval PCB started: 115 × 80 mm, 4 layers (In1.Cu and In2.Cu as GND planes), 2.5 mm
+  corner radius with M3 holes on the corner centres. ICs, Qwiic and Mini Simplicity connectors
+  placed and linked to the schematic; parts still without footprints (SC1, U6, C6–C16, D1–D3)
+  are silkscreen outlines. Provisional antenna copper keep-out at the right edge.
+
+- 2026-12-13: Footprint library `hardware/lib/minchu.pretty` started with the KiCad footprints that
+  match the datasheets: QFN-40 (AEM10330), QFN-32 (EFR32BG27), MSOP-10 (INA228), SOT-23-5
+  (OPA376), SOT-23-6 (TPS22917). Added to the eval project's footprint library table.
+
+- 2026-12-12: Eval board BOM: PN and JLC_PN filled for every fitted part. Caps and inductors are
+  the earring sizes (0402, with 0603 only for 22 µF and 47 µF); resistors 0603. LED trimmers are
+  now 500 Ω (JLC stocks no 330 Ω trimmer). Op-amps ordered as OPA376AIDBVR (same part as DBVT,
+  larger reel, in stock). No JLC stock: AEM10330, ADXL366, CPH3225A-2K, QBLP655R-R03-S2897,
+  KXOB121K04F (global sourcing or consigned).
+
+- 2026-12-12: Eval board: the switched sensing dividers use a TPS22917 load switch (10 nA off)
+  instead of two MOSFETs, and the 100 nF reservoir sits on the high-value tap only, so the
+  switched divider reads without waiting. BG27 pins: ST_STO_OVDIS and the spare test-point GPIO
+  move to PD00/PD01 (shared with the optional LFXO), EN_SLEEP to PC04, SNS_STO to PB02.
+
 - 2026-12-12: Eval board sensing and misc sheets drawn. Per rail (SRC, STO): an always-on
   10 MΩ + 10 MΩ divider and a 100 kΩ + 100 kΩ divider switched on the rail side by a P-MOSFET
   driven from SNS_EN, with a solder jumper choosing which feeds the ADC node. Misc: four mounting

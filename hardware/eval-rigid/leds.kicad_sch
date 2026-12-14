@@ -7947,7 +7947,7 @@
 				)
 				(uuid "67e0abaf-6df7-4fd4-9ebb-381beee9c4d1")
 			)
-			(table_cell "0–330 Ω"
+			(table_cell "0–500 Ω"
 				(exclude_from_sim no)
 				(at 193.04 91.44 0)
 				(size 20.32 3.81)
@@ -8125,7 +8125,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "330Ω"
+		(property "Value" "500Ω"
 			(at 93.98 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8160,6 +8160,28 @@
 		)
 		(property "Description" "Series trimmer, wiper tied to one end"
 			(at 87.63 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C720649"
+			(at 87.63 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "TC33X-2-501E"
+			(at 87.63 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8252,6 +8274,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" ""
+			(at 69.85 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "QBLP655R-R03-S2897"
+			(at 69.85 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ddf1bf02-63a7-405f-8838-55208e435175")
 		)
@@ -8333,6 +8377,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" ""
+			(at 99.06 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 99.06 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "35d4df59-db3e-41d0-b4b4-d7436989ab9e")
 		)
@@ -8367,7 +8433,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "330Ω"
+		(property "Value" "500Ω"
 			(at 93.98 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8402,6 +8468,28 @@
 		)
 		(property "Description" "Series trimmer, wiper tied to one end"
 			(at 87.63 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C720649"
+			(at 87.63 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "TC33X-2-501E"
+			(at 87.63 81.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8494,6 +8582,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" ""
+			(at 69.85 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "QBLP655R-R03-S2897"
+			(at 69.85 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c19d11d4-1c74-40e3-80bd-ceb009ad6f17")
 		)
@@ -8573,6 +8683,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" "C492401"
+			(at 86.36 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "PZ254V-11-02P"
+			(at 86.36 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bdb7b1c4-b523-414f-a27a-f3e468a4fc35")
 		)
@@ -8610,7 +8742,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "330Ω"
+		(property "Value" "500Ω"
 			(at 93.98 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8645,6 +8777,28 @@
 		)
 		(property "Description" "Series trimmer, wiper tied to one end"
 			(at 87.63 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C720649"
+			(at 87.63 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "TC33X-2-501E"
+			(at 87.63 101.6 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8736,6 +8890,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" "C492401"
+			(at 86.36 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "PZ254V-11-02P"
+			(at 86.36 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4d4f605f-e8ff-411f-a34a-4d25c28f4bfd")
 		)
@@ -8806,6 +8982,28 @@
 			)
 		)
 		(property "Description" "Red AlInGaP reverse-mount LED, 618 nm, 80 mcd typ at 3 mA"
+			(at 69.85 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" ""
+			(at 69.85 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "QBLP655R-R03-S2897"
 			(at 69.85 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -8897,6 +9095,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" ""
+			(at 99.06 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 99.06 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cb95b4f7-2142-4cd6-a66e-15488a8febcc")
 		)
@@ -8963,6 +9183,28 @@
 			)
 		)
 		(property "Description" "Shorts the trimmer: fitted = 0 Ω series, as on the earring"
+			(at 86.36 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C492401"
+			(at 86.36 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "PZ254V-11-02P"
 			(at 86.36 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -9044,6 +9286,28 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 99.06 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" ""
+			(at 99.06 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
 			(at 99.06 81.28 0)
 			(hide yes)
 			(show_name no)

@@ -14503,6 +14503,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" "C1002"
+			(at 53.34 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GZ1608D601TF"
+			(at 53.34 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "410b85fb-c254-4075-9567-3ba7b3f16c2e")
 		)
@@ -14659,6 +14681,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" "C431540"
+			(at 180.34 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "MSK12C02"
+			(at 180.34 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9cbe4fee-8522-4a87-8c28-b0b0cf4eac65")
 		)
@@ -14699,7 +14743,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10µF"
+		(property "Value" "22µF"
 			(at 73.66 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14733,6 +14777,28 @@
 			)
 		)
 		(property "Description" "Qwiic branch bulk, before the series resistor"
+			(at 71.12 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "CL10A226MQ8NRNC"
+			(at 71.12 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL10A226MQ8NRNC"
 			(at 71.12 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -14814,6 +14880,28 @@
 			)
 		)
 		(property "Description" "ANYSOLAR KXOB121K04F, 4 cells in series"
+			(at 63.5 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C5156220"
+			(at 63.5 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "KXOB121K04F-TR"
 			(at 63.5 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -14971,6 +15059,28 @@
 		)
 		(property "Description" "Source emulation resistor, 0805 or larger"
 			(at 92.71 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C2933321"
+			(at 92.71 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "FRC0805F14R0TS"
+			(at 92.71 124.46 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

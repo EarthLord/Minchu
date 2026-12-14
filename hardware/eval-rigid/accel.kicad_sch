@@ -1045,6 +1045,26 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 106.68) (xy 91.44 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21a37813-1527-4348-9106-29b65cb9b24b")
+	)
+	(wire
+		(pts
+			(xy 109.22 106.68) (xy 109.22 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2389d71e-e242-4302-9ebb-d43daac98d1a")
+	)
+	(wire
+		(pts
 			(xy 116.84 55.88) (xy 124.46 55.88)
 		)
 		(stroke
@@ -1115,6 +1135,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 106.68) (xy 73.66 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9107c3a0-002e-4d5b-8767-25cbdf95273e")
+	)
+	(wire
+		(pts
 			(xy 109.22 88.9) (xy 109.22 93.98)
 		)
 		(stroke
@@ -1152,6 +1182,16 @@
 			(type default)
 		)
 		(uuid "9eeb44e2-0ad3-4d3f-8360-6817a256aa86")
+	)
+	(wire
+		(pts
+			(xy 55.88 106.68) (xy 55.88 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9d1a1cb-b354-423c-a89a-4cf00d5a637f")
 	)
 	(wire
 		(pts
@@ -10954,6 +10994,26 @@
 		)
 		(uuid "19ccbcc8-de85-4ecb-bca1-f368e4f7a86f")
 	)
+	(label "ACC_SPI.CS"
+		(at 109.22 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "22a932f1-18f7-4eae-b5cb-16e7d4ef3e27")
+	)
+	(label "ACC_SPI.MISO"
+		(at 91.44 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "26ff61e3-aff1-4275-b7b0-4b2555bd2879")
+	)
 	(label "ACC_SPI.MISO"
 		(at 86.36 81.28 0)
 		(effects
@@ -10963,6 +11023,26 @@
 			(justify left bottom)
 		)
 		(uuid "46ae4c67-e760-4bc1-8da3-64333bf897bc")
+	)
+	(label "ACC_SPI.SCLK"
+		(at 55.88 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "58fcb651-c0dc-4100-afbe-7fcbd49da07a")
+	)
+	(label "ACC_SPI.MOSI"
+		(at 73.66 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "848cf7fb-7971-447c-9905-991354063b5b")
 	)
 	(label "ACC_SPI.CS"
 		(at 86.36 83.82 0)
@@ -11325,6 +11405,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" "C1525"
+			(at 137.16 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL05B104KO5NNNC"
+			(at 137.16 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9aef8aa8-0da7-4c02-bc1b-c8937e766126")
 		)
@@ -11335,6 +11437,106 @@
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/7723ac80-6cba-40a0-b417-778da53829bf"
 					(reference "C25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "minchu:TestPoint")
+		(at 91.44 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "470f8a2f-d67e-4ede-a024-51eac1ebdcac")
+		(property "Reference" "TP16"
+			(at 93.98 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MISO"
+			(at 93.98 103.378 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 91.44 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" ""
+			(at 91.44 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 91.44 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6a615c27-1836-4457-babb-bfb44fbfa32e")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/7723ac80-6cba-40a0-b417-778da53829bf"
+					(reference "TP16")
 					(unit 1)
 				)
 			)
@@ -11396,6 +11598,28 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 154.94 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" ""
+			(at 154.94 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
 			(at 154.94 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -11484,6 +11708,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" ""
+			(at 149.86 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 149.86 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7458e9b4-b428-4708-a712-0d027c1564de")
 		)
@@ -11491,6 +11737,106 @@
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/7723ac80-6cba-40a0-b417-778da53829bf"
 					(reference "TP9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "minchu:TestPoint")
+		(at 73.66 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6d89dc58-33b7-4892-9b8e-610e36f4dab5")
+		(property "Reference" "TP15"
+			(at 76.2 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MOSI"
+			(at 76.2 103.378 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 73.66 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" ""
+			(at 73.66 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 73.66 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9962aa93-cf4a-44ca-9625-097325c27f8c")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/7723ac80-6cba-40a0-b417-778da53829bf"
+					(reference "TP15")
 					(unit 1)
 				)
 			)
@@ -11639,6 +11985,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" "C16772"
+			(at 147.32 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL05B224KO5NNNC"
+			(at 147.32 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "92bf50a8-955d-424c-bee1-dff7f5b9a470")
 		)
@@ -11710,6 +12078,28 @@
 			)
 		)
 		(property "Description" "3-axis MEMS accelerometer, wake-up 191 nA, step counter; ADXL367 is pin-compatible"
+			(at 127 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" ""
+			(at 127 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "ADXL366BCCZ-RL7"
 			(at 127 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -11843,6 +12233,106 @@
 		)
 	)
 	(symbol
+		(lib_id "minchu:TestPoint")
+		(at 55.88 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a2b487bb-238f-4738-99ee-d1fb538a3e3a")
+		(property "Reference" "TP14"
+			(at 58.42 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SCLK"
+			(at 58.42 103.378 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.88 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 55.88 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" ""
+			(at 55.88 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 55.88 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b6fbc7bf-9a25-48c1-807d-295441d2270d")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/7723ac80-6cba-40a0-b417-778da53829bf"
+					(reference "TP14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "minchu:R")
 		(at 77.47 91.44 180)
 		(unit 1)
@@ -11898,6 +12388,28 @@
 			)
 		)
 		(property "Description" "CS pull-up: keeps U6 deselected while the BG27 pins float"
+			(at 77.47 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C22935"
+			(at 77.47 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "0603WAF1004T5E"
 			(at 77.47 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -12066,6 +12578,28 @@
 				)
 			)
 		)
+		(property "JLC_PN" "C1525"
+			(at 116.84 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL05B104KO5NNNC"
+			(at 116.84 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "acdf61e8-878f-4ff8-80a6-dbd7170860ce")
 		)
@@ -12081,48 +12615,104 @@
 			)
 		)
 	)
-	(wire (pts (xy 55.88 106.68) (xy 55.88 109.22)) (stroke (width 0) (type default)) (uuid "a9d1a1cb-b354-423c-a89a-4cf00d5a637f"))
-	(wire (pts (xy 73.66 106.68) (xy 73.66 109.22)) (stroke (width 0) (type default)) (uuid "9107c3a0-002e-4d5b-8767-25cbdf95273e"))
-	(wire (pts (xy 91.44 106.68) (xy 91.44 109.22)) (stroke (width 0) (type default)) (uuid "21a37813-1527-4348-9106-29b65cb9b24b"))
-	(wire (pts (xy 109.22 106.68) (xy 109.22 109.22)) (stroke (width 0) (type default)) (uuid "2389d71e-e242-4302-9ebb-d43daac98d1a"))
-	(symbol (lib_id "minchu:TestPoint") (at 55.88 106.68 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "a2b487bb-238f-4738-99ee-d1fb538a3e3a")
-		(property "Reference" "TP14" (at 58.42 101.6 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Value" "SCLK" (at 58.42 103.378 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "" (at 55.88 106.68 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 55.88 106.68 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "test point" (at 55.88 106.68 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "b6fbc7bf-9a25-48c1-807d-295441d2270d"))
-		(instances (project "Minchu-eval" (path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/7723ac80-6cba-40a0-b417-778da53829bf" (reference "TP14") (unit 1))))
+	(symbol
+		(lib_id "minchu:TestPoint")
+		(at 109.22 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e99a703e-d825-44ca-b443-c5662a40a4b5")
+		(property "Reference" "TP17"
+			(at 111.76 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "CS"
+			(at 111.76 103.378 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 109.22 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" ""
+			(at 109.22 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 109.22 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "abafb4a7-0e01-433e-bc06-470989ac8815")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/7723ac80-6cba-40a0-b417-778da53829bf"
+					(reference "TP17")
+					(unit 1)
+				)
+			)
+		)
 	)
-	(label "ACC_SPI.SCLK" (at 55.88 109.22 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "58fcb651-c0dc-4100-afbe-7fcbd49da07a"))
-	(symbol (lib_id "minchu:TestPoint") (at 73.66 106.68 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6d89dc58-33b7-4892-9b8e-610e36f4dab5")
-		(property "Reference" "TP15" (at 76.2 101.6 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Value" "MOSI" (at 76.2 103.378 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "" (at 73.66 106.68 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 73.66 106.68 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "test point" (at 73.66 106.68 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "9962aa93-cf4a-44ca-9625-097325c27f8c"))
-		(instances (project "Minchu-eval" (path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/7723ac80-6cba-40a0-b417-778da53829bf" (reference "TP15") (unit 1))))
-	)
-	(label "ACC_SPI.MOSI" (at 73.66 109.22 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "848cf7fb-7971-447c-9905-991354063b5b"))
-	(symbol (lib_id "minchu:TestPoint") (at 91.44 106.68 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "470f8a2f-d67e-4ede-a024-51eac1ebdcac")
-		(property "Reference" "TP16" (at 93.98 101.6 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Value" "MISO" (at 93.98 103.378 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "" (at 91.44 106.68 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 91.44 106.68 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "test point" (at 91.44 106.68 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "6a615c27-1836-4457-babb-bfb44fbfa32e"))
-		(instances (project "Minchu-eval" (path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/7723ac80-6cba-40a0-b417-778da53829bf" (reference "TP16") (unit 1))))
-	)
-	(label "ACC_SPI.MISO" (at 91.44 109.22 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "26ff61e3-aff1-4275-b7b0-4b2555bd2879"))
-	(symbol (lib_id "minchu:TestPoint") (at 109.22 106.68 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e99a703e-d825-44ca-b443-c5662a40a4b5")
-		(property "Reference" "TP17" (at 111.76 101.6 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Value" "CS" (at 111.76 103.378 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "" (at 109.22 106.68 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "" (at 109.22 106.68 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "test point" (at 109.22 106.68 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "abafb4a7-0e01-433e-bc06-470989ac8815"))
-		(instances (project "Minchu-eval" (path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/7723ac80-6cba-40a0-b417-778da53829bf" (reference "TP17") (unit 1))))
-	)
-	(label "ACC_SPI.CS" (at 109.22 109.22 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "22a932f1-18f7-4eae-b5cb-16e7d4ef3e27"))
 )

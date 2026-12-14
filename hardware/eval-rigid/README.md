@@ -35,9 +35,9 @@ refer to it).
 | AEM10330 custom-mode resistors R1–R4 (DNP), and STO_CFG[1] on an SPDT slide switch | Preset 2.95 V (STO_CFG = L H L H) vs. custom thresholds (L H H H, e.g. 3.2 V) | item 3. STO_CFG[1] is the only bit that differs. |
 | AEM10330 LOAD_CFG[1:0] on a DPDT slide switch | 1.79 V (H L) vs. 2.5 V (L H) rail | item 3, ADR-0004. Both bits change. Straps are re-read every 1.3 s. |
 | BG27 0 Ω DVDD–VREGVDD link / 2.2 µH buck inductor (fit one, never both) | DC-DC off vs. on | item 5, ADR-0004. Not on a switch. |
-| 32.768 kHz crystal on PD00/PD01 via solder jumpers JP6/JP7 (default: GPIO functions) | LFXO vs. LFRCO timing and EM2 current | item 5. With the crystal, EN_SLEEP and SNS_STO lose their pins. |
+| 32.768 kHz crystal on PD00/PD01 via solder jumpers JP6/JP7 (default: GPIO functions) | LFXO vs. LFRCO timing and EM2 current | item 5. With the crystal, ST_STO_OVDIS and the spare GPIO lose their pins. |
 | Chip antenna with a π-pad (0 Ω + 2 DNP) after the datasheet match | Antenna tuning | item 5. Doesn't carry over to the earring. |
-| PC04 on a test point | (test utility) Spare GPIO for bench signals | item 5 |
+| PD01 on a test point (TP18) | (test utility) Spare GPIO for bench signals | item 5 |
 | 11 supercaps: 1 direct + 10 on DIP switches | Cap count for 2 h runtime and refill time | item 2 |
 | 10 Ω drain resistor across the bank, jumper-enabled | (test utility) | item 2. 1206 or larger, pulse-rated. |
 | Bulk MLCC on the STO pin, 47 µF | Whether it's needed, and whether 47 µF keeps STO clear of VOVDIS in the dark | item 2 |
@@ -45,7 +45,7 @@ refer to it).
 | Source switch: solar cell or Qwiic 3.3 V (SPDT, break-before-make; ferrite, bulk cap, series resistor) | (test utility) | item 3 |
 | High-value and GPIO-switched sensing dividers on VSTO and SRC, picked by solder jumpers JP8/JP9 (default high-value) | Whether high-value dividers are reliable enough | item 3 |
 | 3 LEDs with test points on the GPIO side | Glitter waveforms and timing | item 6 |
-| 330 Ω trimmer in series with each LED, jumper across it | Whether a current-limit resistor is needed | item 6 |
+| 500 Ω trimmer in series with each LED, jumper across it | Whether a current-limit resistor is needed | item 6 |
 | ADXL366 / ADXL367 on one footprint | Whether the step counter is useful | ADR-0006 |
 | Test points on all AEM10330 outputs (status pins, SRC, STO, LOAD) | Rail and status behaviour during each test | item 3 |
 
@@ -61,7 +61,7 @@ refer to it).
   I²C bus. The adapter is an Adafruit MCP2221A breakout, which has 5.1 kΩ pull-ups. The board adds
   10 kΩ pull-ups to QWIIC_3V3, fitted without a jumper: about 3.4 kΩ in parallel, still fine for
   I²C.
-- Each INA228 reads bus voltage through its own CMOS op-amp (OPA376AIDBVT, SOT-23-5, powered from
+- Each INA228 reads bus voltage through its own CMOS op-amp (OPA376AIDBVR, SOT-23-5, powered from
   QWIIC_3V3) wired as a unity buffer, with 10 MΩ and 100 pF at its input. The INA228's own VBUS
   input is about 1 MΩ while it converts: on SRC that takes µA, as much as a dim cell gives, and on
   storage it would add ~3 µA through the shunt, as large as the sleep current being measured. The
