@@ -2394,7 +2394,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "47 µF, ≥ 40 µF effective over 1-2.95 V. Sized for the\nAEM's LOAD top-ups drawn from STO in the dark (LEDs only,\n≤ 100 mV droop), so the supercaps' ESR never trips VOVDIS.\nBLE runs only in strong light. Pin side of the storage shunt."
+	(text "47u, ≥ 40 µF effective over 1-2.95 V. Sized for the\nAEM's LOAD top-ups drawn from STO in the dark (LEDs only,\n≤ 100 mV droop), so the supercaps' ESR never trips VOVDIS.\nBLE runs only in strong light. Pin side of the storage shunt."
 		(exclude_from_sim no)
 		(at 52.578 90.17 0)
 		(effects
@@ -2458,7 +2458,7 @@
 		)
 		(uuid "1d73ffea-47e1-4a4e-be7b-4d8eb541a2c1")
 	)
-	(text "CUSTOM MODE (JP12-JP15)"
+	(text "CUSTOM MODE (JP2-JP5)"
 		(exclude_from_sim no)
 		(at 247.65 20.828 0)
 		(effects
@@ -2481,7 +2481,7 @@
 		)
 		(uuid "21582717-898c-4097-bc39-bbfdcdfc6c82")
 	)
-	(text "• Custom: close JP12-JP15, SW2 at 1-2\n• Presets: all open, so the pins float\n   (datasheet) and nothing is drawn\n• VOVCH 3.20 V, VCHRDY 1.26 V,\n   VOVDIS 1.05 V; E96, 1 %\n• RT 36.8 MΩ: 87 nA at 3.2 V\n• Keep nodes short, away from LIN/LOUT"
+	(text "• Custom: close JP2-JP5, SW3 at 1-2\n• Presets: all open, so the pins float\n   (datasheet) and nothing is drawn\n• VOVCH 3.20 V, VCHRDY 1.26 V,\n   VOVDIS 1.05 V; E96, 1 %\n• RT 36.8 MΩ: 87 nA at 3.2 V\n• Keep nodes short, away from LIN/LOUT"
 		(exclude_from_sim no)
 		(at 239.776 85.852 0)
 		(effects
@@ -2550,7 +2550,7 @@
 		)
 		(uuid "6dc0a490-75b9-4f52-b5dc-2fc1818853a2")
 	)
-	(text "EN_SLEEP pulled up: SLEEP is on by default.\nIn SLEEP the DC-DC stops and nothing is\nharvested, so firmware pulls EN_SLEEP low in\nlight and before LED or radio bursts. R5 then\ndraws 0.18 µA, paid only while harvesting.\nClose JP1 for programming and bench tests."
+	(text "EN_SLEEP pulled up: SLEEP is on by default.\nIn SLEEP the DC-DC stops and nothing is\nharvested, so firmware pulls EN_SLEEP low in\nlight and before LED or radio bursts. R8 then\ndraws 0.18 µA, paid only while harvesting.\nClose JP1 for programming and bench tests."
 		(exclude_from_sim no)
 		(at 137.16 135.89 0)
 		(effects
@@ -2581,7 +2581,7 @@
 		)
 		(uuid "8131df0e-7676-410b-8784-b2290ca61a9f")
 	)
-	(text "SW1, LOAD voltage (open throw reads H)\n1-2 + 4-5: LOAD_CFG = H L, 1.79 V (default)\n2-3 + 5-6: LOAD_CFG = L H, 2.50 V"
+	(text "SW2, LOAD voltage (open throw reads H)\n1-2 + 4-5: LOAD_CFG = H L, 1.79 V (default)\n2-3 + 5-6: LOAD_CFG = L H, 2.50 V"
 		(exclude_from_sim no)
 		(at 185.166 72.136 0)
 		(effects
@@ -2614,7 +2614,7 @@
 		)
 		(uuid "9ea5a3a8-1a5f-44ae-bb40-13ea52ccf7a7")
 	)
-	(text "SW2, storage thresholds (open throw reads H)\n2-3: STO_CFG = L H L H, 2.95 V preset (default)\n1-2: STO_CFG = L H H H, custom (close JP12-JP15)"
+	(text "SW3, storage thresholds (open throw reads H)\n2-3: STO_CFG = L H L H, 2.95 V preset (default)\n1-2: STO_CFG = L H H H, custom (close JP2-JP5)"
 		(exclude_from_sim no)
 		(at 185.166 106.426 0)
 		(effects
@@ -21092,7 +21092,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10µF"
+		(property "Value" "10u"
 			(at 144.78 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21318,7 +21318,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "17.8M"
+		(property "Value" "17M8"
 			(at 276.86 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21621,7 +21621,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1.58M"
+		(property "Value" "1M58"
 			(at 276.86 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21665,7 +21665,7 @@
 				)
 			)
 		)
-		(property "Function" "Custom-mode divider, top: VSTO (via JP12) to STO_OVDIS"
+		(property "Function" "Custom-mode divider, top: VSTO (via JP2) to STO_OVDIS"
 			(at 274.32 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -21811,7 +21811,7 @@
 				)
 			)
 		)
-		(property "Value" "10µH"
+		(property "Value" "10u"
 			(at 73.66 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21924,7 +21924,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22µF"
+		(property "Value" "22u"
 			(at 66.04 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22797,7 +22797,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47µF"
+		(property "Value" "47u"
 			(at 119.38 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23443,7 +23443,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "11.5M"
+		(property "Value" "11M5"
 			(at 276.86 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23557,7 +23557,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47µF"
+		(property "Value" "47u"
 			(at 134.62 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23859,7 +23859,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5.9M"
+		(property "Value" "5M9"
 			(at 276.86 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -1118,7 +1118,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "• Load on SRC / STO ≤ 10 pA with buffer; without it VBUS pin \n   (~1 MΩ) would draw ~3 µA, as much as a dim cell or sleep\n• Buffer error ≤ 0.13 mV (10 pA × 10 MΩ + 25 µV) < 1 LSB\n• INA228 VBUS offset dominates: 1 / 2.5 mV typ / max;\n   gain ±0.05 % (±1.5 mV at 3 V)\n• Noise ~11 mV pp per 540 µs reading, ~0.5 mV at\n   AVG 256 (shunt ENOB × 625, to check on the bench)\n• Range 0 to ~3.3 V: U4, U5 run on QWIIC_3V3\n• 10M + 100 pF: τ = 1 ms, keeps RF out of the op-amp\n• Cable out: ≤ 0.3 µA per input into the unpowered op-amp"
+	(text "• Load on SRC / STO ≤ 10 pA with buffer; without it VBUS pin \n   (~1 MΩ) would draw ~3 µA, as much as a dim cell or sleep\n• Buffer error ≤ 0.13 mV (10 pA × 10 MΩ + 25 µV) < 1 LSB\n• INA228 VBUS offset dominates: 1 / 2.5 mV typ / max;\n   gain ±0.05 % (±1.5 mV at 3 V)\n• Noise ~11 mV pp per 540 µs reading, ~0.5 mV at\n   AVG 256 (shunt ENOB × 625, to check on the bench)\n• Range 0 to ~3.3 V: U1, U2 run on QWIIC_3V3\n• 10M + 100p: τ = 1 ms, keeps RF out of the op-amp\n• Cable out: ≤ 0.3 µA per input into the unpowered op-amp"
 		(exclude_from_sim no)
 		(at 25.4 110.49 0)
 		(effects
@@ -1129,7 +1129,7 @@
 		)
 		(uuid "0022c1e8-f303-42fe-b2f7-b406aa790644")
 	)
-	(text "VBUS BUFFERS (U4, U5)"
+	(text "VBUS BUFFERS (U1, U2)"
 		(exclude_from_sim no)
 		(at 25.4 83.82 0)
 		(effects
@@ -1141,7 +1141,7 @@
 		)
 		(uuid "2483cccd-fc94-4bc7-b9dd-13d38e766dd0")
 	)
-	(text "• J1 Qwiic: 1 GND, 2 3.3 V, 3 SDA, 4 SCL\n• R10/R11 10k ∥ USB to I2C's (MCP2221A's 5.1k) is 3.4k pull-up\n• QWIIC_3V3 powers U2–U5 and the source sheet's wired supply\n• Cable out: U2–U5 off; keep it in for self-discharge runs"
+	(text "• J1 Qwiic: 1 GND, 2 3.3 V, 3 SDA, 4 SCL\n• R2/R3 10k ∥ USB to I2C's (MCP2221A's 5k1) is 3k4 pull-up\n• QWIIC_3V3 powers U1–U4 and the source sheet's wired supply\n• Cable out: U1–U4 off; keep it in for self-discharge runs"
 		(exclude_from_sim no)
 		(at 25.4 60.96 0)
 		(effects
@@ -1152,7 +1152,7 @@
 		)
 		(uuid "432f7d22-4bd2-46ac-9b9c-d9fe84f6a328")
 	)
-	(text "INA228 SET-UP (U2, U3)"
+	(text "INA228 SET-UP (U3, U4)"
 		(exclude_from_sim no)
 		(at 25.4 168.91 0)
 		(effects
@@ -1187,7 +1187,7 @@
 		)
 		(uuid "7d6b78b9-bf95-45e0-a580-274ed25457fa")
 	)
-	(text "• U3: I2C 0x41 (A1 = GND, A0 = VS)\n• +ve current = bank discharging into STO\n• R9 (10Ω 0.1%): drop ≤ 164 mV at full scale\n• Torch charging fits; full sun saturates\n• Kelvin traces from R9's pads"
+	(text "• U4: I2C 0x41 (A1 = GND, A0 = VS)\n• +ve current = bank discharging into STO\n• R7 (10R 0.1%): drop ≤ 164 mV at full scale\n• Torch charging fits; full sun saturates\n• Kelvin traces from R7's pads"
 		(exclude_from_sim no)
 		(at 200.66 88.9 0)
 		(effects
@@ -1245,7 +1245,7 @@
 		)
 		(uuid "e712e6b0-e79b-45df-b170-cbc0030a8861")
 	)
-	(text "• U2: I2C 0x40 (A1 = A0 = GND)\n• +ve cuurent = power into SRC\n• R8 (1Ω 0.1%): drop ≤ 50 mV at 50 mA\n• 0.24 A Qwiic start-up surge saturates < 1 ms\n• Kelvin traces from R8's pads"
+	(text "• U3: I2C 0x40 (A1 = A0 = GND)\n• +ve cuurent = power into SRC\n• R6 (1R 0.1%): drop ≤ 50 mV at 50 mA\n• 0.24 A Qwiic start-up surge saturates < 1 ms\n• Kelvin traces from R6's pads"
 		(exclude_from_sim no)
 		(at 200.66 30.48 0)
 		(effects
@@ -10916,7 +10916,7 @@
 				)
 				(uuid "5fcb586c-8536-4e07-9f4d-913d9e30266f")
 			)
-			(table_cell "Source U2"
+			(table_cell "Source U3"
 				(exclude_from_sim no)
 				(at 25.4 152.4 0)
 				(size 17.78 3.81)
@@ -10933,7 +10933,7 @@
 				)
 				(uuid "47a294ff-3411-4b28-bb3e-1107f02c29ad")
 			)
-			(table_cell "R8 1 Ω"
+			(table_cell "R6 1R"
 				(exclude_from_sim no)
 				(at 43.18 152.4 0)
 				(size 15.24 3.81)
@@ -11052,7 +11052,7 @@
 				)
 				(uuid "dd2ff423-3c86-45cb-ab75-af6107fac0ea")
 			)
-			(table_cell "Storage U3"
+			(table_cell "Storage U4"
 				(exclude_from_sim no)
 				(at 25.4 156.21 0)
 				(size 17.78 3.81)
@@ -11069,7 +11069,7 @@
 				)
 				(uuid "6c23154a-7010-48b3-b394-800b1f48bea3")
 			)
-			(table_cell "R9 10 Ω"
+			(table_cell "R7 10R"
 				(exclude_from_sim no)
 				(at 43.18 156.21 0)
 				(size 15.24 3.81)
@@ -11717,7 +11717,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100pF"
+		(property "Value" "100p"
 			(at 121.92 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12169,7 +12169,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10µF"
+		(property "Value" "10u"
 			(at 66.04 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12360,7 +12360,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1µF"
+		(property "Value" "100n"
 			(at 83.82 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12404,7 +12404,7 @@
 				)
 			)
 		)
-		(property "Function" "U5 decoupling, at its V+ pin"
+		(property "Function" "U2 decoupling, at its V+ pin"
 			(at 81.28 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -12783,7 +12783,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1µF"
+		(property "Value" "100n"
 			(at 172.72 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13374,7 +13374,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1µF"
+		(property "Value" "100n"
 			(at 172.72 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14056,7 +14056,7 @@
 				)
 			)
 		)
-		(property "Value" "10Ω"
+		(property "Value" "10R"
 			(at 135.89 135.255 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14399,7 +14399,7 @@
 				)
 			)
 		)
-		(property "Value" "1Ω"
+		(property "Value" "1R"
 			(at 135.89 76.835 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14727,7 +14727,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100pF"
+		(property "Value" "100p"
 			(at 121.92 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15041,7 +15041,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1µF"
+		(property "Value" "100n"
 			(at 53.34 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15085,7 +15085,7 @@
 				)
 			)
 		)
-		(property "Function" "U4 decoupling"
+		(property "Function" "U1 decoupling"
 			(at 50.8 92.71 0)
 			(hide yes)
 			(show_name no)

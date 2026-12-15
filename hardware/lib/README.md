@@ -28,15 +28,15 @@ model is in `3D_models/`.
 | `PinHeader_2x05_P1.27mm_Vertical_SMD` | Mini Simplicity (FTSH-105-01-L-DV-K-P) | Generic 2 × 5, 1.27 mm SMD | KiCad has no Samtec FTSH footprint. Check pads against Samtec's FTSH-105 land pattern before ordering. |
 | `MountingHole_3.2mm_M3` | H1–H4 | — | Unplated, no annular ring. |
 | `C_0201_0603Metric`, `C_0402_1005Metric`, `C_0603_1608Metric` | Caps | Generic chip | 0201 for caps ≤ 1 µF on the mcu and accel sheets (earring size). |
-| `R_0402_1005Metric`, `R_0603_1608Metric` | Resistors | Generic chip | 0603 on the eval board; 0402 for the RF π-pad R16. |
-| `L_0402_1005Metric` | L3, L4 (RF match), FB2, FB3 | Generic chip | |
+| `R_0402_1005Metric`, `R_0603_1608Metric` | Resistors | Generic chip | 0603 on the eval board; 0402 for the RF π-pad R23. |
+| `L_0402_1005Metric` | L3, L2 (RF match), FB2, FB3 | Generic chip | |
 | `L_1008_2520Metric` | L1 (AEM10330 inductor) | Generic 1008 | Not the exact Murata land. Copper-pour keep-out under it on the board. |
-| `L_Murata_DFE201610P` | L2 (BG27 DC-DC, DNP) | Murata DFE201610P | |
-| `Crystal_SMD_2016-4Pin_2.0x1.6mm_Xtal13` | Y1 (39 MHz HFXO) | KiCad 2016 4-pin | **Modified:** pads renumbered so the crystal is on pads 1–2 (package pins 1 and 3) to match the 2-pin symbol. Case pads 3–4 have no net. |
+| `L_Murata_DFE201610P` | L4 (BG27 DC-DC, connected by JP10) | Murata DFE201610P | |
+| `Crystal_SMD_2016-4Pin_2.0x1.6mm_Xtal13` | Y1 (38.4 MHz HFXO) | KiCad 2016 4-pin | **Modified:** pads renumbered so the crystal is on pads 1–2 (package pins 1 and 3) to match the 2-pin symbol. Case pads 3–4 have no net. |
 | `Crystal_SMD_2012-2Pin_2.0x1.2mm` | Y2 (32.768 kHz LFXO) | KiCad 2012 2-pin | |
 | `ADXL366BCCZRL7` | ADXL366 (LGA-12) | Added by hand | Model `3D_models/ADXL366BCCZ-RL7.stp`. |
 | `KXOB121K04F` | Solar cell | Added by hand | Model is `3D_models/KXOB061K08F-TR.stp`, a different KXOB cell (stand-in). |
-| `SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm`, `SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm` | JP10, JP11 (BG27 DC-DC select) | KiCad Jumper library | Excluded from BOM and position files. The bridged one has a trace between the pads; cut it to open. |
+| `SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm`, `SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm` | JP9, JP10 (BG27 DC-DC select) | KiCad Jumper library | Excluded from BOM and position files. The bridged one has a trace between the pads; cut it to open. |
 | `R_0805_2012Metric`, `R_1206_3216Metric` | 14 Ω Qwiic source resistor (0805), 10 Ω bank resistor (1206) | Generic chip | |
 | `L_0603_1608Metric` | FB1 ferrite bead (0603) | Generic chip | KiCad has no separate ferrite footprint. |
 | `Fiducial_1mm_Mask2mm` | FID1–FID3 | — | |
@@ -48,8 +48,11 @@ model is in `3D_models/`.
 | `TestPoint_Pad_D1.5mm` | Test points | — | 1.5 mm SMD pad, sized for a probe hook. |
 | `SW_DPDT_Hroparts_K3-2235S-L1` | SW2 (K3-2235S-L1, LCSC C188179) | LCSC PCB layout drawing | Drawn here, body and silk styled on KiCad's JS202011JCQN. Pads 1.2 × 1.95 at 2.5 mm pitch, rows 5.65 mm apart; pad 4 under pad 1. Locating holes 0.9 mm (measured, not dimensioned). 3D model `3D_models/SWS030-020V22SSA.stp` (compatible part). |
 | `CPH3225A`, `LED_QBLP655R-R03-S2897_D2mm_ReverseMount` | Supercaps, LEDs | Added by hand | Models in `3D_models/`. |
+| `ANT2012LL13R2400A` | AE1 (Pulse/Yageo 2.4 GHz chip antenna) | Datasheet land pattern (eval-board reference) | Added by hand. Pad 1 = S1 feed (top-left from the top side), pads 2 = S2 and S3 GND. Model `3D_models/ANT2012LL13R2400A.stp`. |
+| `SW_DIP_SPSTx10_Slide_KingTek_DSHP10TS_W7.62mm_P1.27mm` | SW4 (KingTek DSHP10TSGER, LCSC C3293148) | KiCad, KingTek DSHP10TS | Exact family. |
 
 Symbols `SolderJumper_2_Bridged` and `SolderJumper_2_Open` are KiCad's Jumper-library symbols, redrawn
 with the same line style as `SolderJumper_3_Open`.
 
-Still without a footprint: AE1 (ANT2012LL13R2400A chip antenna, 3 pads), SW4 (DSIC-10-LS-GER DIP switch).
+Symbol `Antenna_Shield` is KiCad's Device-library symbol (pin 1 antenna, pin 2 shield/GND), redrawn
+in this library's format; AE1 uses it mirrored so pin 2 sits away from the feed trace.

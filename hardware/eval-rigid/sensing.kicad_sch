@@ -1040,7 +1040,7 @@
 		)
 		(uuid "1e4c12c1-e2fc-4277-a012-2d6fa6eeac21")
 	)
-	(text "• Taps are on the harvester side of the INA228 shunts,\n   so the INA228s include the dividers' current\n• SRC reaches 3.3 V open-circuit on the Qwiic supply;\n   the earring only needs the cell's 2.76 V\n• JP8 on A–C also feeds ACMP0 (strong-light wake in EM2):\n   only the always-on divider works while the BG27 sleeps"
+	(text "• Taps are on the harvester side of the INA228 shunts,\n   so the INA228s include the dividers' current\n• SRC reaches 3.3 V open-circuit on the Qwiic supply;\n   the earring only needs the cell's 2.76 V\n• JP7 on A–C also feeds ACMP0 (strong-light wake in EM2):\n   only the always-on divider works while the BG27 sleeps"
 		(exclude_from_sim no)
 		(at 116.84 30.48 0)
 		(effects
@@ -1051,7 +1051,7 @@
 		)
 		(uuid "2b688d7f-17fd-4630-970b-2a53437e9a87")
 	)
-	(text "• U8/U9 TPS22917: ON high ≥ 1 V, so the 1.79 V GPIO drives it.\n   Off 10 nA typ (≤ 100 nA to 85 °C), on 0.5 µA\n• Rail-side switch: the ADC pin sits at 0 V while off. A low-side\n   switch would leave it at the rail, above IOVDD\n• VOUT is up 120–200 µs after ON (CT open). QOD open: the\n   200 kΩ divider discharges VOUT\n• No input cap: the load is µA, and SRC stays bare of capacitance\n• Smart pull-down holds ON low at power-up; R25 also keeps it\n   low if the BG27 resets with SNS_EN high\n• Below 1 V (dark SRC) the switch is unspecified: nothing to read"
+	(text "• U6/U7 TPS22917: ON high ≥ 1 V, so the 1.79 V GPIO drives it.\n   Off 10 nA typ (≤ 100 nA to 85 °C), on 0.5 µA\n• Rail-side switch: the ADC pin sits at 0 V while off. A low-side\n   switch would leave it at the rail, above IOVDD\n• VOUT is up 120–200 µs after ON (CT open). QOD open: the\n   200 kΩ divider discharges VOUT\n• No input cap: the load is µA, and SRC stays bare of capacitance\n• Smart pull-down holds ON low at power-up; R14 also keeps it\n   low if the BG27 resets with SNS_EN high\n• Below 1 V (dark SRC) the switch is unspecified: nothing to read"
 		(exclude_from_sim no)
 		(at 116.84 53.34 0)
 		(effects
@@ -1062,7 +1062,7 @@
 		)
 		(uuid "2fb31725-75ce-4f0d-87da-2e8cc5b199a1")
 	)
-	(text "• C46/C47 sit on the high-value tap only. The IADC samples\n   0.9 pF at fADC/4: ≈ 4.4 MΩ average load at 250 kHz, close to\n   the 5 MΩ source, so it needs the reservoir. The divider is\n   always on, so the cap is always charged: no wait. τ = 0.5 s\n   only slows tracking (and averages MPPT sampling)\n• Switched tap has no cap: readable ≈ 0.2 ms after SNS_EN;\n   the 50 kΩ source reads ≈ 1 % low at that IADC load\n   (calibrate, or slow the ADC clock)\n• IADC: internal 1.21 V reference, analog gain 0.5 → 2.42 V\n   full scale; inputs stay below AVDD (1.79 V)\n• Humidity check: compare A and B readings over days"
+	(text "• C24/C25 sit on the high-value tap only. The IADC samples\n   0.9 pF at fADC/4: ≈ 4.4 MΩ average load at 250 kHz, close to\n   the 5 MΩ source, so it needs the reservoir. The divider is\n   always on, so the cap is always charged: no wait. τ = 0.5 s\n   only slows tracking (and averages MPPT sampling)\n• Switched tap has no cap: readable ≈ 0.2 ms after SNS_EN;\n   the 50 kΩ source reads ≈ 1 % low at that IADC load\n   (calibrate, or slow the ADC clock)\n• IADC: internal 1.21 V reference, analog gain 0.5 → 2.42 V\n   full scale; inputs stay below AVDD (1.79 V)\n• Humidity check: compare A and B readings over days"
 		(exclude_from_sim no)
 		(at 116.84 86.36 0)
 		(effects
@@ -1085,7 +1085,7 @@
 		)
 		(uuid "c92247fb-2f88-4710-ab35-c0f2747d79ce")
 	)
-	(text "Switched: divider plus U8/U9's 0.5 µA; R25 adds 1.8 µA on SNS_EN. Off, U8/U9 add 10 nA typ.\nBoth dividers stay fitted; the jumper picks which one reaches the ADC."
+	(text "Switched: divider plus U6/U7's 0.5 µA; R14 adds 1.8 µA on SNS_EN. Off, U6/U7 add 10 nA typ.\nBoth dividers stay fitted; the jumper picks which one reaches the ADC."
 		(exclude_from_sim no)
 		(at 116.84 140.97 0)
 		(effects
@@ -1517,7 +1517,7 @@
 				)
 				(uuid "93447f4b-d464-4e3a-a563-63eaf9d6a919")
 			)
-			(table_cell "JP8 / JP9"
+			(table_cell "JP7 / JP8"
 				(exclude_from_sim no)
 				(at 144.78 128.27 0)
 				(size 25.4 3.81)
@@ -3605,7 +3605,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100n"
 			(at 91.44 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4101,7 +4101,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100n"
 			(at 91.44 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)

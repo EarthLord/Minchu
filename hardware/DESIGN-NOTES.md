@@ -99,23 +99,23 @@ Firmware-relevant rules from these notes are collected in
    - **STO_CFG[3:0] = L H L H → single-cell supercapacitor preset: VOVCH 2.95 V, VCHRDY 1.20 V,
      VOVDIS 1.00 V.** This keeps the cap well under its 3.3 V rating, and lower charge voltage also
      slows ageing.
-   - **Custom-mode resistors R1–R4** (VSTO → R4 → STO_OVDIS → R3 → STO_RDY → R2 → STO_OVCH → R1 →
-     GND), datasheet section 6.2. Values follow its equations: RT = R1 + R2 + R3 + R4,
-     1 MΩ ≤ RT ≤ 100 MΩ, VOVDIS ≥ 1 V, VOVCH = RT / R1, VCHRDY = RT / (R1 + R2),
-     VOVDIS = RT / (R1 + R2 + R3).
+   - **Custom-mode resistors R9–R12** (VSTO → R9 → STO_OVDIS → R10 → STO_RDY → R11 → STO_OVCH → R12 →
+     GND), datasheet section 6.2. Values follow its equations: RT = R12 + R11 + R10 + R9,
+     1 MΩ ≤ RT ≤ 100 MΩ, VOVDIS ≥ 1 V, VOVCH = RT / R12, VCHRDY = RT / (R12 + R11),
+     VOVDIS = RT / (R12 + R11 + R10).
      - **Eval board:** fitted, with E96 1 % values stocked at JLC, and connected by open 2-pad
        solder jumpers:
 
        | Part | Value | Between |
        |---|---|---|
-       | JP12 | open | STO → R4 (stops the divider current when open) |
-       | R4 | 1.58 MΩ | → STO_OVDIS tap |
-       | JP13 | open | STO_OVDIS pin ↔ tap |
-       | R3 | 5.9 MΩ | → STO_RDY tap |
-       | JP14 | open | STO_RDY pin ↔ tap |
-       | R2 | 17.8 MΩ | → STO_OVCH tap |
-       | JP15 | open | STO_OVCH pin ↔ tap |
-       | R1 | 11.5 MΩ | → GND |
+       | JP2 | open | STO → R9 (stops the divider current when open) |
+       | R9 | 1.58 MΩ | → STO_OVDIS tap |
+       | JP3 | open | STO_OVDIS pin ↔ tap |
+       | R10 | 5.9 MΩ | → STO_RDY tap |
+       | JP4 | open | STO_RDY pin ↔ tap |
+       | R11 | 17.8 MΩ | → STO_OVCH tap |
+       | JP5 | open | STO_OVCH pin ↔ tap |
+       | R12 | 11.5 MΩ | → GND |
 
        | Threshold | Value | Target |
        |---|---|---|
@@ -125,7 +125,7 @@ Firmware-relevant rules from these notes are collected in
        | RT | 36.8 MΩ | 87 nA at 3.2 V |
 
        ≈ 20 % more energy per cap than the 2.95 V preset.
-     - **Custom mode:** close JP12–JP15 and set SW2 to 1-2 (STO_CFG = L H H H). **Presets:** all
+     - **Custom mode:** close JP2–JP5 and set SW3 to 1-2 (STO_CFG = L H H H). **Presets:** all
        four open, so the three pins float as the datasheet requires and the divider draws nothing.
      - The taps reach up to VSTO / VOVDIS ≈ 3.1 V at full charge, above the 2.75 V absolute
        maximum listed for these pins. That is inherent to the datasheet's own circuit (the current
@@ -225,19 +225,19 @@ Firmware-relevant rules from these notes are collected in
      - **Eval board:** both options are fitted and chosen with 2-pad solder jumpers, so switching
        needs no part changes:
 
-       | Option | JP10 (DVDD–VREGVDD) | JP11 (L2 → DVDD) | SW1 LOAD_CFG | Firmware |
+       | Option | JP9 (DVDD–VREGVDD) | JP10 (L4 → DVDD) | SW2 LOAD_CFG | Firmware |
        |---|---|---|---|---|
        | 1.79 V, DC-DC off (default) | Closed (bridged by a trace) | Open | 1.79 V | DC-DC off |
        | 2.5 V, DC-DC on | Cut open | Solder closed | 2.5 V | DC-DC on |
 
-       - L2 (2.2 µH) and C30 (4.7 µF on DVDD) are fitted. With JP10 closed, C30 is extra DVDD
-         decoupling; with JP11 closed it is the buck output cap.
-       - JP11 sits on the DVDD side of L2, so the VREGSW switch node stays short. With JP11 open,
-         VREGSW only sees L2's open end, which counts as floating.
-       - Never JP10 and JP11 closed with the DC-DC on: that ties the buck output to its input.
-       - At reset the DC-DC is in bypass (VREGSW tied to VREGVDD inside the chip), so with JP11
-         closed DVDD is powered through L2 until firmware starts the buck.
-       - 2.5 V with DC-DC off (JP10 closed, SW1 at 2.5 V) is also valid: the DC-DC-off mode
+       - L4 (2.2 µH) and C38 (4.7 µF on DVDD) are fitted. With JP9 closed, C38 is extra DVDD
+         decoupling; with JP10 closed it is the buck output cap.
+       - JP10 sits on the DVDD side of L4, so the VREGSW switch node stays short. With JP10 open,
+         VREGSW only sees L4's open end, which counts as floating.
+       - Never JP9 and JP10 closed with the DC-DC on: that ties the buck output to its input.
+       - At reset the DC-DC is in bypass (VREGSW tied to VREGVDD inside the chip), so with JP10
+         closed DVDD is powered through L4 until firmware starts the buck.
+       - 2.5 V with DC-DC off (JP9 closed, SW2 at 2.5 V) is also valid: the DC-DC-off mode
          allows supplies up to 3.8 V.
    - Decoupling per AN0002.2:
      - VREGVDD/DVDD: 10 µF + 0.1 µF.

@@ -909,7 +909,7 @@
 		)
 		(uuid "58e1da1b-3160-4397-8a5d-29be83ee7608")
 	)
-	(text "• INT1 → PA05 (EM4WU0), INT2 → PB01 (EM4WU3): wake from\n   EM4, and feed PRS/LETIMER in EM2 (ports A/B only)\n• INT pins are push-pull with bus keepers: no pull resistors\n• TP9, TP10: scope the interrupts while tuning thresholds\n• TP14–TP17: SPI lines, for a logic analyser\n• SPI mode 0, 1–8 MHz, BG27 port C; I²C only if pins run short\n• R14 holds CS high while BG27 pins float (reset, programming);\n   bus keepers cover only SCLK and INT1/2. 1.8 µA while CS is low"
+	(text "• INT1 → PA05 (EM4WU0), INT2 → PB01 (EM4WU3): wake from\n   EM4, and feed PRS/LETIMER in EM2 (ports A/B only)\n• INT pins are push-pull with bus keepers: no pull resistors\n• TP16, TP17: scope the interrupts while tuning thresholds\n• TP12–TP15: SPI lines, for a logic analyser\n• SPI mode 0, 1–8 MHz, BG27 port C; I²C only if pins run short\n• R24 holds CS high while BG27 pins float (reset, programming);\n   bus keepers cover only SCLK and INT1/2. 1.8 µA while CS is low"
 		(exclude_from_sim no)
 		(at 182.88 68.58 0)
 		(effects
@@ -920,7 +920,7 @@
 		)
 		(uuid "63fd3b2b-e2a9-4b2c-aac2-b5d959366fc6")
 	)
-	(text "• VS and VDDIO both on 1V79: one supply, ≤ 10 Ω allowed between them\n• C24, C25: 0.1 µF at each pin; C26 on VREG_OUT is required\n• ADC_IN unused: open or GND per datasheet; GND keeps it defined"
+	(text "• VS and VDDIO both on 1V79: one supply, ≤ 10 Ω allowed between them\n• C45, C46: 100n at each pin; C47 on VREG_OUT is required\n• ADC_IN unused: open or GND per datasheet; GND keeps it defined"
 		(exclude_from_sim no)
 		(at 182.88 50.8 0)
 		(effects
@@ -11361,7 +11361,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1µF"
+		(property "Value" "100n"
 			(at 139.7 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11996,7 +11996,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.22µF"
+		(property "Value" "220n"
 			(at 149.86 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12486,7 +12486,7 @@
 				)
 			)
 		)
-		(property "Function" "CS pull-up: keeps U6 deselected while the BG27 pins float"
+		(property "Function" "CS pull-up: keeps U9 deselected while the BG27 pins float"
 			(at 77.47 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -12633,7 +12633,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1µF"
+		(property "Value" "100n"
 			(at 114.3 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)

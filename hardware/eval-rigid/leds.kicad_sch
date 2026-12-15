@@ -713,7 +713,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Earring: 0 Ω position only, unless these tests show a resistor is needed."
+	(text "Earring: 0R position only, unless these tests show a resistor is needed."
 		(exclude_from_sim no)
 		(at 147.32 100.33 0)
 		(effects
@@ -748,7 +748,7 @@
 		)
 		(uuid "c9e9890f-1edf-475b-a5f4-995fbbf7d66f")
 	)
-	(text "• Anode on 1V79, cathode sinks into a BG27 GPIO: GPIO low = LED on\n• LED[0..2] go to port A/B pins, so LETIMER/PRS can drive them in EM2\n• Red AlInGaP: VF 1.6–2.2 V at 3 mA (bin), so it lights from 1.79 V;\n   blue, green and white need ≈ 2.7–3 V\n• Absolute max: IF 30 mA, IFP 100 mA (1/10 duty, 1 kHz), VR 5 V\n• Reverse mount: shines through a hole in the board\n• TP11–TP13: glitter waveforms at the GPIO\n• Energy: ~1 mA at 1 % duty adds ~10 µA per LED"
+	(text "• Anode on 1V79, cathode sinks into a BG27 GPIO: GPIO low = LED on\n• LED[0..2] go to port A/B pins, so LETIMER/PRS can drive them in EM2\n• Red AlInGaP: VF 1.6–2.2 V at 3 mA (bin), so it lights from 1.79 V;\n   blue, green and white need ≈ 2.7–3 V\n• Absolute max: IF 30 mA, IFP 100 mA (1/10 duty, 1 kHz), VR 5 V\n• Reverse mount: shines through a hole in the board\n• TP18–TP20: glitter waveforms at the GPIO\n• Energy: ~1 mA at 1 % duty adds ~10 µA per LED"
 		(exclude_from_sim no)
 		(at 147.32 45.72 0)
 		(effects
@@ -7794,7 +7794,7 @@
 				)
 				(uuid "a1391b3d-30c7-4fab-a3c8-c8e6c93ca7ae")
 			)
-			(table_cell "JP3–JP5"
+			(table_cell "JP13–JP15"
 				(exclude_from_sim no)
 				(at 172.72 83.82 0)
 				(size 20.32 3.81)
@@ -8125,7 +8125,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "500Ω"
+		(property "Value" "500R"
 			(at 93.98 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8466,7 +8466,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "500Ω"
+		(property "Value" "500R"
 			(at 93.98 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8808,7 +8808,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "500Ω"
+		(property "Value" "500R"
 			(at 93.98 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)

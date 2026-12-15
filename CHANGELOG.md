@@ -4,6 +4,28 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-16: Eval PCB: all 145 parts placed (unrouted), flowing source → power monitors →
+  AEM10330 → BG27 → antenna, with the supercap bank and SW4 below and the LEDs bottom-right.
+  AE1 and SW4 added. Re-placed from scratch: the update after re-annotation had kept old
+  positions by reference. KiCad DRC: no courtyard or copper conflicts between parts; schematic
+  parity clean.
+
+- 2026-12-15: Docs: eval README configuration table filled in (every switch, jumper and trimmer
+  with its default); firmware board README now has the BG27 pin map, clocks and power defaults;
+  `docs/references.md` lists the INA228, TPS22917, OPA376, antenna and the eval board's switches,
+  trimmer and connector.
+
+- 2026-12-15: Eval board: every part now has a footprint. AE1 uses a 2-pin `Antenna_Shield` symbol
+  (copied from KiCad) with the shield pin on GND, and its footprint pads are numbered 1 = feed,
+  2 = GND per the datasheet. SW4 is a KingTek DSHP10TSGER (1.27 mm DIP, LCSC C3293148).
+
+- 2026-12-15: Eval board: part references in sheet notes, tables, Function fields, DESIGN-NOTES and
+  the READMEs updated to the new annotation (e.g. shunts R6/R7, custom-mode jumpers JP2–JP5,
+  supercaps C13–C23). Older changelog entries keep the references of their day.
+
+- 2026-12-15: Eval board: passive values written in RKM code (`100n`, `4u7`, `2k2`, `10R`,
+  `1M58`) with no units; notes that name a part's value follow. Rule added to `hardware/CLAUDE.md`.
+
 - 2026-12-15: Eval board: footprints assigned to every part except AE1 and SW4, copied from KiCad's
   library into `minchu.pretty`; SW2 (K3-2235S-L1) footprint drawn from the LCSC land pattern. Footprint fields tidied: CPH3225A name without the
   trailing space, ADXL366 Value on F.Fab, 3D model paths relative to the project.

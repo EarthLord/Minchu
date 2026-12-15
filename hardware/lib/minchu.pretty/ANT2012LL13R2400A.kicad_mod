@@ -1,0 +1,147 @@
+(footprint "ANT2012LL13R2400A"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Pulse/Yageo ANT2012LL13R2400A 2.4 GHz chip antenna, 2.0 x 1.25 mm. Land pattern per datasheet: pad 1 = S1 feed, pads 2 = S2, S3 GND")
+	(tags "antenna chip 2.4GHz ANT2012")
+	(property "Reference" "REF**"
+		(at 0 -1.6 0)
+		(layer "F.SilkS")
+		(uuid "867bb359-aed0-4789-9496-00ea26922554")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "ANT2012LL13R2400A"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "485016f0-1716-4e9b-8453-eb48d74d7256")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ba455842-bce8-4d9f-baaf-5b42200d3472")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "420f3a8a-152b-4b9e-be1c-4816ff2af2b2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.1 -0.8)
+		(end 1.1 0.8)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "ae70db34-afb4-4960-ae27-6cf81632ea9f")
+	)
+	(fp_line
+		(start -1 -0.625)
+		(end -1 0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3fec205d-c43c-49ff-8a80-ed55419605bd")
+	)
+	(fp_line
+		(start -1 0.625)
+		(end 1 0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7e6f95ca-44f2-4804-b3af-ce015dff3455")
+	)
+	(fp_line
+		(start 1 -0.625)
+		(end -1 -0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8ee7a7ee-f119-41ac-b151-90c9b8457cb9")
+	)
+	(fp_line
+		(start 1 0.625)
+		(end 1 -0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "22428e67-fc28-4f21-8fd4-c72a7804bd3e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "4bdde8dd-9900-4e56-9964-413636fce012")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.675 -0.425 90)
+		(size 0.55 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9d867339-fc1d-443b-bc2f-92fb879c22a2")
+	)
+	(pad "2" smd rect
+		(at -0.675 0.425 90)
+		(size 0.55 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "35e1d925-1847-4ba8-9ff0-72d101950b35")
+	)
+	(pad "2" smd rect
+		(at 0.675 0)
+		(size 0.7 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b578638f-194f-4725-bb0e-920e12ca53ad")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../lib/3D_models/ANT2012LL13R2400A.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -90 -180)
+		)
+	)
+)

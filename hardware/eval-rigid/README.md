@@ -32,18 +32,18 @@ refer to it).
 
 | Option | What testing decides | Notes |
 |---|---|---|
-| AEM10330 custom-mode resistors R1–R4 (DNP), and STO_CFG[1] on an SPDT slide switch | Preset 2.95 V (STO_CFG = L H L H) vs. custom thresholds (L H H H, e.g. 3.2 V) | item 3. STO_CFG[1] is the only bit that differs. |
+| AEM10330 custom-mode resistors R9–R12 (fitted, behind open jumpers JP2–JP5), and STO_CFG[1] on an SPDT slide switch | Preset 2.95 V (STO_CFG = L H L H) vs. custom thresholds (L H H H, e.g. 3.2 V) | item 3. STO_CFG[1] is the only bit that differs. |
 | AEM10330 LOAD_CFG[1:0] on a DPDT slide switch | 1.79 V (H L) vs. 2.5 V (L H) rail | item 3, ADR-0004. Both bits change. Straps are re-read every 1.3 s. |
-| BG27 0 Ω DVDD–VREGVDD link / 2.2 µH buck inductor (fit one, never both) | DC-DC off vs. on | item 5, ADR-0004. Not on a switch. |
-| 32.768 kHz crystal on PD00/PD01 via solder jumpers JP6/JP7 (default: GPIO functions) | LFXO vs. LFRCO timing and EM2 current | item 5. With the crystal, ST_STO_OVDIS and the spare GPIO lose their pins. |
-| Chip antenna with a π-pad (0 Ω + 2 DNP) after the datasheet match | Antenna tuning | item 5. Doesn't carry over to the earring. |
-| PD01 on a test point (TP18) | (test utility) Spare GPIO for bench signals | item 5 |
+| BG27 DC-DC: JP9 (bridged, DVDD–VREGVDD link) vs. JP10 (open, 2u2 buck inductor L4 to DVDD); both parts fitted | DC-DC off vs. on | item 5, ADR-0004. Never JP9 and JP10 closed with the DC-DC on. |
+| 32.768 kHz crystal on PD00/PD01 via solder jumpers JP11/JP12 (default: GPIO functions) | LFXO vs. LFRCO timing and EM2 current | item 5. With the crystal, ST_STO_OVDIS and the spare GPIO lose their pins. |
+| Chip antenna with a π-pad (0R + 2 DNP) after the datasheet match | Antenna tuning | item 5. Doesn't carry over to the earring. |
+| PD01 on a test point (TP11) | (test utility) Spare GPIO for bench signals | item 5 |
 | 11 supercaps: 1 direct + 10 on DIP switches | Cap count for 2 h runtime and refill time | item 2 |
 | 10 Ω drain resistor across the bank, jumper-enabled | (test utility) | item 2. 1206 or larger, pulse-rated. |
 | Bulk MLCC on the STO pin, 47 µF | Whether it's needed, and whether 47 µF keeps STO clear of VOVDIS in the dark | item 2 |
 | JP1: EN_SLEEP to GND | (test utility) Sleep off for programming and bench tests | item 3 |
 | Source switch: solar cell or Qwiic 3.3 V (SPDT, break-before-make; ferrite, bulk cap, series resistor) | (test utility) | item 3 |
-| High-value and GPIO-switched sensing dividers on VSTO and SRC, picked by solder jumpers JP8/JP9 (default high-value) | Whether high-value dividers are reliable enough | item 3 |
+| High-value and GPIO-switched sensing dividers on VSTO and SRC, picked by solder jumpers JP7/JP8 (default high-value) | Whether high-value dividers are reliable enough | item 3 |
 | 3 LEDs with test points on the GPIO side | Glitter waveforms and timing | item 6 |
 | 500 Ω trimmer in series with each LED, jumper across it | Whether a current-limit resistor is needed | item 6 |
 | ADXL366 / ADXL367 on one footprint | Whether the step counter is useful | ADR-0006 |
@@ -77,8 +77,8 @@ refer to it).
 
 | Rail | Ref | I²C address | Shunt position | Shunt | Full scale (±163.84 mV) | Bus voltage |
 |---|---|---|---|---|---|---|
-| Source | U2 | 0x40 (A1 = A0 = GND) | Source switch (SRC_SEL) → SRC pin | R8, 1 Ω | ±164 mA | SRC, through U4 |
-| Storage | U3 | 0x41 (A1 = GND, A0 = VS) | Supercap bank → STO pin (bulk MLCC on the pin side) | R9, 10 Ω | ±16.4 mA | STO, through U5 |
+| Source | U3 | 0x40 (A1 = A0 = GND) | Source switch (SRC_SEL) → SRC pin | R6, 1 Ω | ±164 mA | SRC, through U1 |
+| Storage | U4 | 0x41 (A1 = GND, A0 = VS) | Supercap bank → STO pin (bulk MLCC on the pin side) | R7, 10 Ω | ±16.4 mA | STO, through U2 |
 
 Positive current is power into SRC on the source channel, and the bank discharging into STO on the
 storage channel.
@@ -107,9 +107,9 @@ At 25 °C with the settings above.
 
 | Channel | Quantity | LSB | Offset, typ / max | Noise-free resolution, one conversion | Noise-free resolution, AVG = 256 (1.19 s) | Smallest reading, one conversion / 1.19 s mean | Largest reading |
 |---|---|---|---|---|---|---|---|
-| Source (U2, R8 1 Ω) | Current | 0.31 µA | 0.3 / 1 µA | 5.0 µA | 0.39 µA | 5 µA / 1 µA | 163.8 mA (164 mV drop) |
-| Storage (U3, R9 10 Ω) | Current | 31 nA | 30 / 100 nA | 0.50 µA | 39 nA | 0.5 µA / 0.1 µA | 16.4 mA (164 mV drop) |
-| Both (through U4, U5) | Bus voltage | 195 µV | 1 / 2.6 mV | ~11 mV | ~0.5 mV | ~11 mV / 2.6 mV | ~3.3 V (the op-amps' QWIIC_3V3 rail) |
+| Source (U3, R6 1 Ω) | Current | 0.31 µA | 0.3 / 1 µA | 5.0 µA | 0.39 µA | 5 µA / 1 µA | 163.8 mA (164 mV drop) |
+| Storage (U4, R7 10 Ω) | Current | 31 nA | 30 / 100 nA | 0.50 µA | 39 nA | 0.5 µA / 0.1 µA | 16.4 mA (164 mV drop) |
+| Both (through U1, U2) | Bus voltage | 195 µV | 1 / 2.6 mV | ~11 mV | ~0.5 mV | ~11 mV / 2.6 mV | ~3.3 V (the op-amps' QWIIC_3V3 rail) |
 
 - Noise-free resolution is the datasheet's noise-free ENOB (Table 8-2, from peak-to-peak noise)
   applied to the ±163.84 mV span: 327.68 mV / 2^ENOB, divided by the shunt for current. Shunt at
@@ -119,7 +119,7 @@ At 25 °C with the settings above.
   scaled by the LSB ratio (195.3125 µV / 312.5 nV = 625) at 540 µs: 14.2 bits for one
   conversion, 18.7 bits averaged. Check them on the bench with the bank at a steady voltage.
 - Bus offset includes the op-amp's ≤ 0.13 mV. Gain error adds up to ±0.05 % on both (±1.5 mV at 3 V), plus
-  the shunt's tolerance on current. The INA228 IN− bias (≤ 2.5 nA) also flows through R9, which
+  the shunt's tolerance on current. The INA228 IN− bias (≤ 2.5 nA) also flows through R7, which
   is negligible here.
 - Smallest reading is the larger of maximum offset and noise. Averaged, offset sets the floor;
   reading it at near-zero current (source channel in the dark) and subtracting brings the source
@@ -128,11 +128,26 @@ At 25 °C with the settings above.
 
 ## Configuration table
 
-To be filled in with the schematic: every DIP switch, jumper and bridge, its default and what it
-changes. Mirror it on the silkscreen.
+Every switch, jumper and trimmer, its default as built and what it changes. Mirror the defaults
+on the silkscreen. Slide-switch positions name the pins the slider connects.
 
-| Ref | Default | Function |
-|---|---|---|
+| Ref | Sheet | Kind | Default | Other setting | Notes |
+|---|---|---|---|---|---|
+| SW1 | source | SPDT slide, break-before-make | 2-3: solar cell | 1-2: Qwiic 3.3 V → SRC | Qwiic powers the board for programming; the debugger doesn't. |
+| SW2 | harvester | DPDT slide | 1-2 + 4-5: LOAD_CFG = H L, 1.79 V | 2-3 + 5-6: L H, 2.50 V | Re-read every 1.3 s. 2.5 V with the DC-DC on also needs JP9/JP10. |
+| SW3 | harvester | SPDT slide | 2-3: STO_CFG = L H L H, 2.95 V preset | 1-2: L H H H, custom | Custom also needs JP2–JP5 closed. |
+| SW4 | storage | 10-way DIP | Per test (C13 is always in) | Switch k adds C(13+k) | Change with the bank drained, or all caps at the same voltage. |
+| JP1 | harvester | 2-pin header | Open: EN_SLEEP pulled up, SLEEP on | Fitted: EN_SLEEP low, SLEEP off | Fit for programming and bench tests. |
+| JP2–JP5 | harvester | 2-pad solder, open | Open: custom pins float, divider draws nothing | All closed: custom thresholds (R9–R12) | Close all four together, with SW3 at 1-2. |
+| JP6 | storage | 2-pin header | Open | Fitted: R13 (10R) drains the bank | Close every SW4 switch first; ≈ 10 s. |
+| JP7 | sensing | 3-pad solder, A–C bridged | A–C: high-value divider on SNS_SRC (also ACMP0 wake) | B–C: switched divider (SNS_EN) | Cut the A–C trace before bridging B–C. |
+| JP8 | sensing | 3-pad solder, A–C bridged | A–C: high-value divider on SNS_STO | B–C: switched divider (SNS_EN) | As JP7. |
+| JP9 | mcu | 2-pad solder, bridged | Closed: DVDD on 1V79, DC-DC off | Cut: for the DC-DC option | Never closed together with JP10 when the DC-DC is on. |
+| JP10 | mcu | 2-pad solder, open | Open | Closed: L4 → DVDD, DC-DC on (2.5 V option) | Needs JP9 cut, SW2 at 2.5 V and firmware enabling the DC-DC. |
+| JP11 | mcu | 3-pad solder, open | B–C: PD00 = ST_STO_OVDIS | A–C: PD00 = LFXO (Y2) | **Solder B–C at assembly:** KiCad has no 3-pad footprint with pads 2–3 bridged. |
+| JP12 | mcu | 3-pad solder, open | B–C: PD01 = spare on TP11 | A–C: PD01 = LFXO (Y2) | As JP11. Move both together. |
+| JP13–JP15 | leds | 2-pin header | Fitted: 0R series, as on the earring | Open: RV1–RV3 in series | |
+| RV1–RV3 | leds | 500R trimmer | Bypassed by JP13–JP15 | 0–500 Ω in series with D1–D3 | For a current limit if the rail goes to 2.5 V (≈ 220 Ω). |
 
 ## Revisions
 

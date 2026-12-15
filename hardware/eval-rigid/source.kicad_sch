@@ -1084,7 +1084,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "SW3, source (break-before-make)\n2-3: solar cell (default)\n1-2: Qwiic 3.3 V, for programming: the\ndebugger doesn't power the board.\nBreak-before-make: 3.3 V is above the cell's\nVOC and would drive current back into it."
+	(text "SW1, source (break-before-make)\n2-3: solar cell (default)\n1-2: Qwiic 3.3 V, for programming: the\ndebugger doesn't power the board.\nBreak-before-make: 3.3 V is above the cell's\nVOC and would drive current back into it."
 		(exclude_from_sim no)
 		(at 195.58 101.6 0)
 		(effects
@@ -1117,7 +1117,7 @@
 		)
 		(uuid "3f5e5077-a557-4403-9ad5-88693ae7b3bf")
 	)
-	(text "R6 makes the stiff 3.3 V look like a cell to the MPPT:\n(3.3 V − 80 % × 3.3 V) / 14 Ω ≈ 47 mA, the cell's full-sun Impp.\n31 mW steady; at start-up up to 0.24 A for under 1 ms while\nCSRC charges. Check the adapter's 3.3 V budget (≥ 50 mA)."
+	(text "R1 makes the stiff 3.3 V look like a cell to the MPPT:\n(3.3 V − 80 % × 3.3 V) / 14 Ω ≈ 47 mA, the cell's full-sun Impp.\n31 mW steady; at start-up up to 0.24 A for under 1 ms while\nCSRC charges. Check the adapter's 3.3 V budget (≥ 50 mA)."
 		(exclude_from_sim no)
 		(at 101.6 129.54 0)
 		(effects
@@ -1152,7 +1152,7 @@
 		)
 		(uuid "94a36884-1113-4b86-88f9-55cfea772f1b")
 	)
-	(text "QWIIC_3V3 also powers the INA228s. FB1 and C5 keep the\nharvester's pulsed input current off that supply. C5 sits\nbefore R6, so SRC stays bare for the VOC sample."
+	(text "QWIIC_3V3 also powers the INA228s. FB1 and C1 keep the\nharvester's pulsed input current off that supply. C1 sits\nbefore R1, so SRC stays bare for the VOC sample."
 		(exclude_from_sim no)
 		(at 25.4 139.7 0)
 		(effects
@@ -14460,7 +14460,7 @@
 				)
 			)
 		)
-		(property "Value" "600Ω@100MHz"
+		(property "Value" "600R@100M"
 			(at 53.34 128.905 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14765,7 +14765,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22µF"
+		(property "Value" "22u"
 			(at 73.66 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15069,7 +15069,7 @@
 				)
 			)
 		)
-		(property "Value" "14Ω"
+		(property "Value" "14R"
 			(at 92.71 127.635 90)
 			(show_name no)
 			(do_not_autoplace no)

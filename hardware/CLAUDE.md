@@ -22,6 +22,16 @@ touching a `.kicad_sch` or `.kicad_sym` file.
 - On placed parts, `Description` says what the part is (`22µF 6.3V X5R ±20% 0603 MLCC`,
   `Low-noise CMOS rail-to-rail op-amp, SOT-23-5`) and `Function` says what it does in this
   circuit (`VREG_OUT decoupling, required`). The orderable part number goes in `PN`.
+- Passive `Value`s use the RKM code (IEC 60062): the multiplier letter replaces the decimal
+  point, and the prefix keeps the number between 1 and 999. No unit, and `u` rather than `µ`:
+  | Kind | Examples |
+  |---|---|
+  | Resistors | `0R`, `4R7`, `100R`, `2k2`, `10k`, `1M58` |
+  | Capacitors | `1p6`, `100p`, `10n`, `100n` (not `0.1µF`), `4u7`, `22u` |
+  | Inductors, ferrites, crystals | `2n0`, `2u2`, `600R@100M`, `32k768`, `38M4` |
+  `Description` keeps the full spec in ordinary SI (`100nF 16V X7R …`), as datasheets and
+  distributors write it. Notes use the RKM form when naming a part's value (`C3 4u7`) and
+  normal units for quantities and specs (`1.05 V`, `≤ 10 Ω`, `ESR 160 Ω`).
 - Value = part family (`INA228`, `OPA376`). Footprint stays empty in the library; it is assigned
   at layout.
 - Op-amps: amplifier in unit A, supply pins in a separate power unit (`ki_locked`), so supplies

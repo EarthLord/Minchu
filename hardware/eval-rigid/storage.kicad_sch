@@ -1535,7 +1535,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "JP2 + R7 drain the bank between tests.\nClose every SW4 switch first. Worst case\n0.53 J (11 caps at 2.95 V), ≈ 0.15 W at\nfirst, ≈ 10 s. Open in normal use."
+	(text "JP6 + R13 drain the bank between tests.\nClose every SW4 switch first. Worst case\n0.53 J (11 caps at 2.95 V), ≈ 0.15 W at\nfirst, ≈ 10 s. Open in normal use."
 		(exclude_from_sim no)
 		(at 233.68 67.31 0)
 		(effects
@@ -1558,7 +1558,7 @@
 		)
 		(uuid "294af782-e6c8-467b-a2bf-f2552b7edbc0")
 	)
-	(text "To the storage INA228 shunt (power_monitor), then the AEM10330 STO pin,\nwhere the 47 µF bulk MLCC sits."
+	(text "To the storage INA228 shunt (power_monitor), then the AEM10330 STO pin,\nwhere the 47u bulk MLCC sits."
 		(exclude_from_sim no)
 		(at 50.8 39.37 0)
 		(effects
@@ -1604,7 +1604,7 @@
 		)
 		(uuid "d6f81ee6-1b9d-4a74-b871-778f4b335c48")
 	)
-	(text "C6 is always connected, so STO never loses its storage. C7-C16 switch in through SW4 (switch k connects C(6+k)).\nCPH3225A-2K: 11 mF, 3.3 V max, ESR 160 Ω, −20 to +60 °C, at most 2 reflows. Parallel only.\nAbout 42 mJ per cap between 2.95 V and the 1.0 V cut-off."
+	(text "C13 is always connected, so STO never loses its storage. C14-C23 switch in through SW4 (switch k connects C(13+k)).\nCPH3225A-2K: 11 mF, 3.3 V max, ESR 160 Ω, −20 to +60 °C, at most 2 reflows. Parallel only.\nAbout 42 mJ per cap between 2.95 V and the 1.0 V cut-off."
 		(exclude_from_sim no)
 		(at 35.56 139.7 0)
 		(effects
@@ -4386,7 +4386,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "11mF"
+		(property "Value" "11m"
 			(at 119.38 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4500,7 +4500,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10Ω"
+		(property "Value" "10R"
 			(at 256.54 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4614,7 +4614,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "11mF"
+		(property "Value" "11m"
 			(at 104.14 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4839,7 +4839,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "11mF"
+		(property "Value" "11m"
 			(at 149.86 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4995,7 +4995,7 @@
 				)
 			)
 		)
-		(property "Function" "Close to drain the bank through R7"
+		(property "Function" "Close to drain the bank through R13"
 			(at 243.84 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -5142,7 +5142,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "11mF"
+		(property "Value" "11m"
 			(at 195.58 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5256,7 +5256,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "11mF"
+		(property "Value" "11m"
 			(at 58.42 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5370,7 +5370,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "11mF"
+		(property "Value" "11m"
 			(at 88.9 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5484,7 +5484,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "11mF"
+		(property "Value" "11m"
 			(at 73.66 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5675,7 +5675,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "11mF"
+		(property "Value" "11m"
 			(at 165.1 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5798,7 +5798,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:SW_DIP_SPSTx10_Slide_KingTek_DSHP10TS_W7.62mm_P1.27mm"
 			(at 215.9 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -5820,7 +5820,7 @@
 				)
 			)
 		)
-		(property "Description" "10-position SPST DIP switch, 2.54 mm, SMD"
+		(property "Description" "10-position SPST slide DIP switch, 1.27 mm, recessed, SMD (KingTek DSHP10TS)"
 			(at 215.9 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -5831,7 +5831,7 @@
 				)
 			)
 		)
-		(property "Function" "Switch k connects C(6+k)"
+		(property "Function" "Switch k connects C(13+k)"
 			(at 215.9 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -5842,7 +5842,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C7471371"
+		(property "JLC_PN" "C3293148"
 			(at 215.9 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -5853,7 +5853,7 @@
 				)
 			)
 		)
-		(property "PN" "DSIC-10-LS-GER"
+		(property "PN" "DSHP10TSGER"
 			(at 215.9 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -5955,7 +5955,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "11mF"
+		(property "Value" "11m"
 			(at 180.34 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6069,7 +6069,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "11mF"
+		(property "Value" "11m"
 			(at 134.62 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6183,7 +6183,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "11mF"
+		(property "Value" "11m"
 			(at 43.18 127 0)
 			(show_name no)
 			(do_not_autoplace no)
