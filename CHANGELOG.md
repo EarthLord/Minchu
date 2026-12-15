@@ -4,6 +4,10 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-15: Eval board: footprints assigned to every part except AE1 and SW4, copied from KiCad's
+  library into `minchu.pretty`; SW2 (K3-2235S-L1) footprint drawn from the LCSC land pattern. Footprint fields tidied: CPH3225A name without the
+  trailing space, ADXL366 Value on F.Fab, 3D model paths relative to the project.
+
 - 2026-12-14: Eval board: the AEM10330 custom-mode divider R1–R4 is fitted, connected by open
   solder jumpers JP12–JP15 (all closed plus SW2 for custom mode). Values moved to E96 parts JLC
   stocks: 1.58 M / 5.9 M / 17.8 M / 11.5 M, giving VOVCH 3.20 V, VCHRDY 1.26 V, VOVDIS 1.05 V.

@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr " Micropower, 3-Axis, ±2g/±4g/±8g Digital Output MEMS Accelerometer ")
+	(descr "Micropower, 3-Axis, ±2g/±4g/±8g Digital Output MEMS Accelerometer")
 	(property "Reference" "REF**"
 		(at 0 -2 0)
 		(layer "F.SilkS")
@@ -15,10 +15,9 @@
 			)
 		)
 	)
-	(property "Value" "ADXL366BCCZ"
-		(at 0 0 0)
-		(layer "F.SilkS")
-		(hide yes)
+	(property "Value" "ADXL366BCCZRL7"
+		(at 0 3.2 0)
+		(layer "F.Fab")
 		(uuid "ac6370c9-fa9d-476d-b872-7cc5bddeedaa")
 		(effects
 			(font
@@ -38,7 +37,7 @@
 			)
 		)
 	)
-	(property "Description" " Micropower, 3-Axis, ±2g/±4g/±8g Digital Output MEMS Accelerometer "
+	(property "Description" "Micropower, 3-Axis, ±2g/±4g/±8g Digital Output MEMS Accelerometer"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)

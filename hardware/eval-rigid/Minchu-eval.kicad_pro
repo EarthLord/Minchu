@@ -612,7 +612,7 @@
           "group_by": false,
           "label": "Footprint",
           "name": "Footprint",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -699,7 +699,7 @@
         "uuid": "0458bebc-0d15-4ded-b04f-380d9f79f2ce"
       }
     ],
-    "used_designators": "#PWR13-16,TP1-7",
+    "used_designators": "#PWR1-69,AE1,C1-47,D1-3,FB1-3,FID1-3,H1-4,J1-2,JP1-15,L1-4,R1-24,RV1-3,SC1,SW1-4,TP1-20,U1-9,Y1-2",
     "variants": []
   },
   "sheets": [

@@ -37,9 +37,19 @@ model is in `3D_models/`.
 | `ADXL366BCCZRL7` | ADXL366 (LGA-12) | Added by hand | Model `3D_models/ADXL366BCCZ-RL7.stp`. |
 | `KXOB121K04F` | Solar cell | Added by hand | Model is `3D_models/KXOB061K08F-TR.stp`, a different KXOB cell (stand-in). |
 | `SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm`, `SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm` | JP10, JP11 (BG27 DC-DC select) | KiCad Jumper library | Excluded from BOM and position files. The bridged one has a trace between the pads; cut it to open. |
+| `R_0805_2012Metric`, `R_1206_3216Metric` | 14 Ω Qwiic source resistor (0805), 10 Ω bank resistor (1206) | Generic chip | |
+| `L_0603_1608Metric` | FB1 ferrite bead (0603) | Generic chip | KiCad has no separate ferrite footprint. |
+| `Fiducial_1mm_Mask2mm` | FID1–FID3 | — | |
+| `PinHeader_1x02_P2.54mm_Vertical` | 2-pin header jumpers (PZ254V-11-02P) | Generic 1 × 2, 2.54 mm | |
+| `SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm` | 3-pad jumpers defaulting to A–C | KiCad Jumper library | Pads 1–2 (A–C) bridged by a trace. |
+| `SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm` | 3-pad jumpers defaulting to B–C | KiCad Jumper library | KiCad has no pads 2–3 bridged version: solder B–C at assembly. |
+| `Potentiometer_Bourns_TC33X_Vertical` | LED trimmers (TC33X-2-501E) | Bourns TC33 | Exact part. |
+| `SW_SPDT_Shouhan_MSK12C02` | SPDT slide switches (MSK12C02) | Shou Han MSK12C02 | Exact part. |
+| `TestPoint_Pad_D1.5mm` | Test points | — | 1.5 mm SMD pad, sized for a probe hook. |
+| `SW_DPDT_Hroparts_K3-2235S-L1` | SW2 (K3-2235S-L1, LCSC C188179) | LCSC PCB layout drawing | Drawn here, body and silk styled on KiCad's JS202011JCQN. Pads 1.2 × 1.95 at 2.5 mm pitch, rows 5.65 mm apart; pad 4 under pad 1. Locating holes 0.9 mm (measured, not dimensioned). 3D model `3D_models/SWS030-020V22SSA.stp` (compatible part). |
+| `CPH3225A`, `LED_QBLP655R-R03-S2897_D2mm_ReverseMount` | Supercaps, LEDs | Added by hand | Models in `3D_models/`. |
 
 Symbols `SolderJumper_2_Bridged` and `SolderJumper_2_Open` are KiCad's Jumper-library symbols, redrawn
 with the same line style as `SolderJumper_3_Open`.
 
-Still to draw (no KiCad match): CPH3225A (two 1 × 1 mm bottom terminals, not a 1210 chip),
-QBLP655R (reverse mount, Ø 2.40 cutout, 1.08 × 1.25 pads).
+Still without a footprint: AE1 (ANT2012LL13R2400A chip antenna, 3 pads), SW4 (DSIC-10-LS-GER DIP switch).

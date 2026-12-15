@@ -8136,7 +8136,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:Potentiometer_Bourns_TC33X_Vertical"
 			(at 87.63 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -8252,7 +8252,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:LED_QBLP655R-R03-S2897_D2mm_ReverseMount"
 			(at 69.85 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8344,7 +8344,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29b6911b-3ac5-4246-85c5-4242faf2895e")
-		(property "Reference" "TP13"
+		(property "Reference" "TP20"
 			(at 101.6 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8366,7 +8366,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:TestPoint_Pad_D1.5mm"
 			(at 99.06 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8438,7 +8438,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/2f1a1886-5d74-492c-8d1d-9786c2893707"
-					(reference "TP13")
+					(reference "TP20")
 					(unit 1)
 				)
 			)
@@ -8477,7 +8477,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:Potentiometer_Bourns_TC33X_Vertical"
 			(at 87.63 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8593,7 +8593,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:LED_QBLP655R-R03-S2897_D2mm_ReverseMount"
 			(at 69.85 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8685,7 +8685,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "44ffdcf0-dff6-4c1c-988b-839bad6ebf17")
-		(property "Reference" "JP5"
+		(property "Reference" "JP15"
 			(at 86.36 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8705,7 +8705,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:PinHeader_1x02_P2.54mm_Vertical"
 			(at 86.36 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -8780,7 +8780,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/2f1a1886-5d74-492c-8d1d-9786c2893707"
-					(reference "JP5")
+					(reference "JP15")
 					(unit 1)
 				)
 			)
@@ -8819,7 +8819,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:Potentiometer_Bourns_TC33X_Vertical"
 			(at 87.63 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8914,7 +8914,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53ecb3e2-e5f5-4bcc-8687-ed68863c0222")
-		(property "Reference" "JP4"
+		(property "Reference" "JP14"
 			(at 86.36 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8934,7 +8934,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:PinHeader_1x02_P2.54mm_Vertical"
 			(at 86.36 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -9009,7 +9009,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/2f1a1886-5d74-492c-8d1d-9786c2893707"
-					(reference "JP4")
+					(reference "JP14")
 					(unit 1)
 				)
 			)
@@ -9047,7 +9047,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:LED_QBLP655R-R03-S2897_D2mm_ReverseMount"
 			(at 69.85 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -9139,7 +9139,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8b92234d-b32f-45c8-8db3-83c3240ab599")
-		(property "Reference" "TP11"
+		(property "Reference" "TP18"
 			(at 101.6 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9161,7 +9161,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:TestPoint_Pad_D1.5mm"
 			(at 99.06 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -9233,7 +9233,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/2f1a1886-5d74-492c-8d1d-9786c2893707"
-					(reference "TP11")
+					(reference "TP18")
 					(unit 1)
 				)
 			)
@@ -9250,7 +9250,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "adffe78e-675f-4253-b140-187afed20a03")
-		(property "Reference" "JP3"
+		(property "Reference" "JP13"
 			(at 86.36 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9270,7 +9270,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:PinHeader_1x02_P2.54mm_Vertical"
 			(at 86.36 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -9345,7 +9345,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/2f1a1886-5d74-492c-8d1d-9786c2893707"
-					(reference "JP3")
+					(reference "JP13")
 					(unit 1)
 				)
 			)
@@ -9362,7 +9362,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e372bcda-4455-4e19-adfc-dc70f2e56d28")
-		(property "Reference" "TP12"
+		(property "Reference" "TP19"
 			(at 101.6 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9384,7 +9384,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:TestPoint_Pad_D1.5mm"
 			(at 99.06 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -9456,7 +9456,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/2f1a1886-5d74-492c-8d1d-9786c2893707"
-					(reference "TP12")
+					(reference "TP19")
 					(unit 1)
 				)
 			)

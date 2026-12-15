@@ -11706,7 +11706,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "007817fb-9daa-4676-94a2-eb67086589b3")
-		(property "Reference" "C20"
+		(property "Reference" "C5"
 			(at 121.92 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11728,7 +11728,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0402_1005Metric"
 			(at 124.46 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -11803,7 +11803,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "C20")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -11820,7 +11820,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1b10a161-b60b-467e-a695-a4ac7daa7e9c")
-		(property "Reference" "R11"
+		(property "Reference" "R3"
 			(at 71.12 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11842,7 +11842,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:R_0603_1608Metric"
 			(at 68.58 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -11917,7 +11917,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "R11")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -11934,7 +11934,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "23c6ba25-8c23-45f6-90f8-708ac7fedd58")
-		(property "Reference" "R12"
+		(property "Reference" "R4"
 			(at 115.57 36.195 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11954,7 +11954,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:R_0603_1608Metric"
 			(at 115.57 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -12029,7 +12029,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "R12")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -12046,7 +12046,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "28689144-4324-4664-8496-ce874a7b4a35")
-		(property "Reference" "R13"
+		(property "Reference" "R5"
 			(at 115.57 94.615 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12066,7 +12066,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:R_0603_1608Metric"
 			(at 115.57 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -12141,7 +12141,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "R13")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -12158,7 +12158,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2d95dd75-bb30-4c06-a88a-ab4815b8e995")
-		(property "Reference" "C19"
+		(property "Reference" "C3"
 			(at 66.04 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12180,7 +12180,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0402_1005Metric"
 			(at 63.5 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -12255,7 +12255,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "C19")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -12272,7 +12272,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2fa2edc3-3cca-4866-af9d-6b4c40075942")
-		(property "Reference" "#PWR71"
+		(property "Reference" "#PWR016"
 			(at 193.04 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -12332,7 +12332,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "#PWR71")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -12349,7 +12349,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3be6b894-0cc3-4a31-8608-848c3ed183c7")
-		(property "Reference" "C23"
+		(property "Reference" "C4"
 			(at 83.82 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12371,7 +12371,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0402_1005Metric"
 			(at 81.28 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -12446,7 +12446,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "C23")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -12581,7 +12581,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "523392c1-5215-42ac-b24a-c2f1de4e1df6")
-		(property "Reference" "#PWR68"
+		(property "Reference" "#PWR09"
 			(at 124.46 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -12641,7 +12641,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "#PWR68")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -12658,7 +12658,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "52ef8f5f-4f10-4cc2-be30-f8c9adcd0749")
-		(property "Reference" "R10"
+		(property "Reference" "R2"
 			(at 60.96 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12680,7 +12680,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:R_0603_1608Metric"
 			(at 58.42 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -12755,7 +12755,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "R10")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -12772,7 +12772,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ff28598-02c0-408d-8d63-be3c33f48d1d")
-		(property "Reference" "C18"
+		(property "Reference" "C8"
 			(at 172.72 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12794,7 +12794,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0402_1005Metric"
 			(at 170.18 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -12869,7 +12869,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "C18")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -12886,7 +12886,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "640852d5-36c9-4ad1-bc1e-fc02b355325d")
-		(property "Reference" "#PWR61"
+		(property "Reference" "#PWR04"
 			(at 48.26 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -12946,7 +12946,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "#PWR61")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -12963,7 +12963,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "64abec1c-be7d-4065-a423-d6b447a8f121")
-		(property "Reference" "#PWR66"
+		(property "Reference" "#PWR011"
 			(at 162.56 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -13023,7 +13023,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "#PWR66")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -13040,7 +13040,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7bf408cd-4cd2-4607-aa52-efeef5ecc360")
-		(property "Reference" "U4"
+		(property "Reference" "U1"
 			(at 38.1 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13146,7 +13146,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "U4")
+					(reference "U1")
 					(unit 2)
 				)
 			)
@@ -13163,7 +13163,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "84bcc711-1fc6-4ab6-a47c-fac12df2bf2b")
-		(property "Reference" "U5"
+		(property "Reference" "U2"
 			(at 132.08 94.615 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13269,7 +13269,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "U5")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -13286,7 +13286,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "85e44ab5-2984-4429-9013-242af7b290e6")
-		(property "Reference" "#PWR69"
+		(property "Reference" "#PWR014"
 			(at 170.18 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -13346,7 +13346,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "#PWR69")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -13363,7 +13363,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "96c1eb01-c021-4498-af5f-2b013aa7da86")
-		(property "Reference" "C17"
+		(property "Reference" "C7"
 			(at 172.72 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13385,7 +13385,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0402_1005Metric"
 			(at 170.18 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -13460,7 +13460,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "C17")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -13477,7 +13477,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9fd5eb88-1f8c-45a5-887c-036c28f33580")
-		(property "Reference" "#PWR65"
+		(property "Reference" "#PWR013"
 			(at 170.18 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -13537,7 +13537,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "#PWR65")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -13554,7 +13554,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3647a3b-e205-4547-8c92-daa83eac27ce")
-		(property "Reference" "#PWR65"
+		(property "Reference" "#PWR07"
 			(at 71.12 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -13614,7 +13614,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "#PWR65")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -13631,7 +13631,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a6b4d2ba-1a38-4765-94e2-b6c5ec70f018")
-		(property "Reference" "U4"
+		(property "Reference" "U1"
 			(at 132.08 36.195 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13737,7 +13737,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "U4")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -13754,7 +13754,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a9d5aa7b-6d54-4703-960d-3c4756283502")
-		(property "Reference" "#PWR70"
+		(property "Reference" "#PWR012"
 			(at 162.56 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -13814,7 +13814,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "#PWR70")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -13831,7 +13831,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ab818aba-35ed-4c61-bd59-2005aa15d4da")
-		(property "Reference" "#PWR72"
+		(property "Reference" "#PWR010"
 			(at 124.46 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -13891,7 +13891,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "#PWR72")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -13908,7 +13908,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af239ba5-516b-4bcd-9293-a2992852eb4e")
-		(property "Reference" "U3"
+		(property "Reference" "U4"
 			(at 166.37 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14029,7 +14029,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "U3")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -14046,7 +14046,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b14c72bf-0a18-43be-8738-47a9ff8e4f94")
-		(property "Reference" "R9"
+		(property "Reference" "R7"
 			(at 135.89 128.905 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14066,7 +14066,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:R_0603_1608Metric"
 			(at 135.89 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -14141,7 +14141,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "R9")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -14158,7 +14158,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b4fb03ff-3003-4f95-ab0a-ecc9986c543c")
-		(property "Reference" "#PWR62"
+		(property "Reference" "#PWR06"
 			(at 63.5 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -14218,7 +14218,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "#PWR62")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -14235,7 +14235,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b6032ae6-8bbb-41cf-bf3a-098bcfa67c7a")
-		(property "Reference" "#PWR64"
+		(property "Reference" "#PWR03"
 			(at 40.64 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -14295,7 +14295,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "#PWR64")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -14312,7 +14312,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bfa69c57-a5de-4fc5-b9b6-0a47bfc80d8c")
-		(property "Reference" "#PWR63"
+		(property "Reference" "#PWR05"
 			(at 50.8 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -14372,7 +14372,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "#PWR63")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -14389,7 +14389,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cfcfe9c8-d579-4702-84d4-7aa1e54e72e3")
-		(property "Reference" "R8"
+		(property "Reference" "R6"
 			(at 135.89 70.485 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14409,7 +14409,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:R_0603_1608Metric"
 			(at 135.89 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -14484,7 +14484,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "R8")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -14501,7 +14501,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d77695bf-498a-4d33-a4e8-c9df6ad537d5")
-		(property "Reference" "U2"
+		(property "Reference" "U3"
 			(at 166.37 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14622,7 +14622,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "U2")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -14639,7 +14639,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dbe309d7-aa6f-4018-8d7f-a73fc30143c1")
-		(property "Reference" "#PWR67"
+		(property "Reference" "#PWR015"
 			(at 193.04 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -14699,7 +14699,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "#PWR67")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -14716,7 +14716,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e3e08a63-bca5-4700-9b36-8e5c05bbea7e")
-		(property "Reference" "C21"
+		(property "Reference" "C6"
 			(at 121.92 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14738,7 +14738,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0402_1005Metric"
 			(at 124.46 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -14813,7 +14813,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "C21")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -14830,7 +14830,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e73fbfe8-60ca-4871-9f2b-4c7d1a543757")
-		(property "Reference" "#PWR66"
+		(property "Reference" "#PWR08"
 			(at 81.28 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -14890,7 +14890,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "#PWR66")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -14907,7 +14907,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb8d19fe-b97a-4c23-97f3-19116dbba7a1")
-		(property "Reference" "U5"
+		(property "Reference" "U2"
 			(at 68.58 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15013,7 +15013,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "U5")
+					(reference "U2")
 					(unit 2)
 				)
 			)
@@ -15030,7 +15030,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f28dcde1-d4fd-43ff-ba88-ad6f1a9cb627")
-		(property "Reference" "C22"
+		(property "Reference" "C2"
 			(at 53.34 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15052,7 +15052,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:C_0402_1005Metric"
 			(at 50.8 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -15127,7 +15127,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/325813e0-38d5-4a15-8676-a8f78cab7226"
-					(reference "C22")
+					(reference "C2")
 					(unit 1)
 				)
 			)

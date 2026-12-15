@@ -411,7 +411,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:Fiducial_1mm_Mask2mm"
 			(at 78.74 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -517,7 +517,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:Fiducial_1mm_Mask2mm"
 			(at 58.42 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -729,7 +729,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "minchu:Fiducial_1mm_Mask2mm"
 			(at 38.1 93.98 0)
 			(hide yes)
 			(show_name no)
