@@ -4,6 +4,10 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-16: AEM10330 MPPT timing changed to T_MPP = L L (5.19 ms wait every 280 ms, both pins
+  to GND) from L H, so it tracks a moving phone torch within 0.28 s. Room-light behaviour depends
+  on whether CSRC is isolated during the wait: checked on the eval bench, with L H as fallback.
+
 - 2026-12-16: Eval PCB: all 145 parts placed (unrouted), flowing source → power monitors →
   AEM10330 → BG27 → antenna, with the supercap bank and SW4 below and the LEDs bottom-right.
   AE1 and SW4 added. Re-placed from scratch: the update after re-annotation had kept old

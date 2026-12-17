@@ -134,7 +134,23 @@ Firmware-relevant rules from these notes are collected in
      - Keep these high-impedance nodes short and away from LIN/LOUT.
    - Other configuration :
      - R_MPP = H L L (80 %).
-     - T_MPP = L H (70.8 ms wait / 4.5 s period).
+     - **T_MPP = L L (5.19 ms wait / 280 ms period)**, both pins to GND:
+
+       | T_MPP | Wait + measure / period | Time not harvesting | Follows a light change in |
+       |---|---|---|---|
+       | **L L (chosen)** | 5.19 ms / 280 ms | 1.9 % | ≤ 0.28 s |
+       | L H (datasheet example) | 70.8 ms / 4.5 s | 1.6 % | ≤ 4.5 s |
+       | H L | 280 ms / 17.9 s | 1.6 % | ≤ 18 s |
+
+       - Charging is mostly from a hand-held phone torch for 10–20 s, so tracking speed matters
+         more than the 0.3 % extra measuring time.
+       - **Open question:** whether the AEM10330 isolates CSRC (BUFSRC) from SRC during the wait.
+         If it does, only the cell's own capacitance is charged and LL settles fully even in room
+         light. If not, the short wait under-reads VOC in dim light and the operating point
+         drifts down (room light at ~80 µA would then harvest almost nothing; LH is the fallback).
+       - **Eval bench check:** cell under ordinary room light, LL. SRC staying near 1.6–1.8 V
+         means CSRC is isolated; SRC drifting toward ~0.1 V over a few seconds means it isn't.
+         Also time a torch charge of the bank from 1.0 V to 2.95 V.
      - EN_HP = L (low-power mode).
      - EN_STO_FT = GND: VOC is far below 5 V, so feed-through is never used.
      - EN_STO_CH floating (internal pull-up: storage charging on).

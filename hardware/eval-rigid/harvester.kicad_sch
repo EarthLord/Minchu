@@ -2625,7 +2625,7 @@
 		)
 		(uuid "a2cad204-342d-4a1a-a486-6b0d84e71048")
 	)
-	(text "V_{OC} is measured for 70.8ms every 4.5s"
+	(text "V_{OC} is measured for 5.19ms every 280ms (T_MPP = L L)"
 		(exclude_from_sim no)
 		(at 56.642 143.764 0)
 		(effects
@@ -2797,10 +2797,6 @@
 		(uuid "4acf8c84-0d76-42a9-a20e-0b2050121bca")
 	)
 	(no_connect
-		(at 83.82 147.32)
-		(uuid "4ce20c36-dd7e-44b4-9eea-f44b24636f8c")
-	)
-	(no_connect
 		(at 83.82 167.64)
 		(uuid "5634d4fd-f738-497c-bfca-534061bc784d")
 	)
@@ -2819,6 +2815,42 @@
 	(no_connect
 		(at 220.98 45.72)
 		(uuid "fa7cbe57-1736-4bdd-9fae-f6a709310954")
+	)
+	(wire
+		(pts
+			(xy 78.74 144.78) (xy 83.82 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82bd2778-f2aa-48cd-b3bc-e6c64bb134bc")
+	)
+	(wire
+		(pts
+			(xy 83.82 147.32) (xy 78.74 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec29a475-ac06-47c2-a682-9b00813f512a")
+	)
+	(wire
+		(pts
+			(xy 78.74 147.32) (xy 78.74 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a168970-e223-4124-aedc-3c22bb17cc6d")
+	)
+	(junction
+		(at 78.74 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c6cbe476-7fd6-441d-9a95-681d50167024")
 	)
 	(wire
 		(pts
@@ -3472,7 +3504,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 144.78) (xy 83.82 144.78)
+			(xy 49.53 144.78) (xy 78.74 144.78)
 		)
 		(stroke
 			(width 0)
