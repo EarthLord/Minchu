@@ -3139,7 +3139,7 @@
 		)
 		(uuid "00e39b2c-50ed-422c-ad77-46afb3789101")
 	)
-	(text "• L3, C35, L2, C34: datasheet\n   match for QFN32\n• R23, C33, C30: π-pad to tune\n   the chip antenna (C33, C30 DNP)\n• No copper under the antenna,\n   on any layer\n• Y1: 38M4 ±50 ppm, ESR ≤ 60 Ω,\n   CL 10 pF; load caps are on-chip"
+	(text "• L3, C35, L2, C34: datasheet\n   match for QFN32\n• No extra antenna match: a\n   little mismatch is fine with\n   the phone held close\n• No copper under the antenna,\n   on any layer\n• Y1: 38M4 ±50 ppm, ESR ≤ 60 Ω,\n   CL 10 pF; load caps are on-chip"
 		(exclude_from_sim no)
 		(at 241.3 66.04 0)
 		(effects
@@ -3277,12 +3277,6 @@
 		(uuid "f3089613-7327-4693-b4b8-cd049360cbb7")
 	)
 	(junction
-		(at 88.9 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "00103f05-f705-4f76-b061-f18e1e01507c")
-	)
-	(junction
 		(at 66.04 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3343,12 +3337,6 @@
 		(uuid "8c3fa3ad-842c-4e76-8693-369dfe9c549a")
 	)
 	(junction
-		(at 77.47 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b14659b1-36ef-4c4e-87cc-9d3091f73c2b")
-	)
-	(junction
 		(at 215.9 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3403,6 +3391,16 @@
 	(no_connect
 		(at 68.58 124.46)
 		(uuid "de3917b5-4736-41a9-b10c-05d22456d3d4")
+	)
+	(wire
+		(pts
+			(xy 91.44 80.01) (xy 72.39 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c22a75aa-8ccb-4716-9424-3e37f7de87b1")
 	)
 	(wire
 		(pts
@@ -3926,16 +3924,6 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 80.01) (xy 88.9 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e420466-2f63-4d70-bef1-e5f38498b158")
-	)
-	(wire
-		(pts
 			(xy 195.58 38.1) (xy 195.58 41.91)
 		)
 		(stroke
@@ -4126,16 +4114,6 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 80.01) (xy 77.47 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d5a94256-f2ca-459f-a446-a835827a1127")
-	)
-	(wire
-		(pts
 			(xy 121.92 53.34) (xy 127 53.34)
 		)
 		(stroke
@@ -4163,16 +4141,6 @@
 			(type default)
 		)
 		(uuid "e091f75b-cbc0-4e8e-bc57-11f5d9de3cfc")
-	)
-	(wire
-		(pts
-			(xy 77.47 80.01) (xy 72.39 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eaddef03-3494-4e75-9de8-a8e899ee985a")
 	)
 	(wire
 		(pts
@@ -4223,16 +4191,6 @@
 			(type default)
 		)
 		(uuid "fe8a43f2-a90f-41a6-ae14-ec144185c49a")
-	)
-	(wire
-		(pts
-			(xy 88.9 80.01) (xy 87.63 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fffc2d51-6c74-43e4-8f79-9c7c2718d78e")
 	)
 	(image
 		(at 190.5 81.28)
@@ -9445,83 +9403,6 @@
 	)
 	(symbol
 		(lib_id "minchu:GND")
-		(at 88.9 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4333d98a-82d7-4178-bdde-65bff960afbc")
-		(property "Reference" "#PWR052"
-			(at 88.9 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 88.9 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 88.9 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 88.9 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4b37b662-9388-4f13-8098-7ef281aa7834")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
-					(reference "#PWR052")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "minchu:GND")
 		(at 175.26 60.96 0)
 		(unit 1)
 		(body_style 1)
@@ -10047,7 +9928,7 @@
 				)
 			)
 		)
-		(property "Footprint" "minchu:L_0402_1005Metric"
+		(property "Footprint" "minchu:L_0201_0603Metric"
 			(at 115.57 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -10069,7 +9950,7 @@
 				)
 			)
 		)
-		(property "Description" "2.0nH ±0.3nH 900mA 0402 multilayer RF inductor"
+		(property "Description" "2.0nH ±0.1nH 600mA 0201 high-Q thin-film RF inductor"
 			(at 115.57 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -10091,7 +9972,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C18216"
+		(property "JLC_PN" "C237446"
 			(at 115.57 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -10102,7 +9983,7 @@
 				)
 			)
 		)
-		(property "PN" "LQG15HS2N0S02D"
+		(property "PN" "LQP03HQ2N0B02D"
 			(at 115.57 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -10756,120 +10637,6 @@
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
 					(reference "#PWR053")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "minchu:C")
-		(at 88.9 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "6f30d764-6dcf-4d68-8563-b5daf7849006")
-		(property "Reference" "C33"
-			(at 91.44 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TBD"
-			(at 91.44 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "minchu:C_0201_0603Metric"
-			(at 88.9 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "C0G 0201 MLCC, value TBD"
-			(at 88.9 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" "Antenna pi-pad shunt, tune on the bench"
-			(at 88.9 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC_PN" ""
-			(at 88.9 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" ""
-			(at 88.9 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a1f84250-964e-4bb3-8f23-89b6e444cb65")
-		)
-		(pin "2"
-			(uuid "5b9983e7-4cde-498f-ab7c-aad487da8d0a")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
-					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -11817,7 +11584,7 @@
 				)
 			)
 		)
-		(property "Function" "2.4 GHz chip antenna, 2.0 x 1.2 mm; match with the pi-pad"
+		(property "Function" "2.4 GHz chip antenna, fed straight from the datasheet match"
 			(at 72.39 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -12208,120 +11975,6 @@
 		)
 	)
 	(symbol
-		(lib_id "minchu:C")
-		(at 77.47 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "b57afcb7-916a-43ee-8fa9-ab28371d1594")
-		(property "Reference" "C30"
-			(at 80.01 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TBD"
-			(at 80.01 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "minchu:C_0201_0603Metric"
-			(at 77.47 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "C0G 0201 MLCC, value TBD"
-			(at 77.47 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" "Antenna pi-pad shunt, tune on the bench"
-			(at 77.47 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC_PN" ""
-			(at 77.47 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" ""
-			(at 77.47 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c6e26089-e373-4150-b4a3-f2d645db0fe0")
-		)
-		(pin "2"
-			(uuid "8df941ec-e766-43f5-8953-743d45037073")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
-					(reference "C30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "minchu:SolderJumper_3_Open")
 		(at 213.36 134.62 0)
 		(unit 1)
@@ -12437,118 +12090,6 @@
 		)
 	)
 	(symbol
-		(lib_id "minchu:R")
-		(at 83.82 80.01 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bec6b62a-c213-43bd-9836-56450fda25fc")
-		(property "Reference" "R23"
-			(at 83.82 74.93 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0R"
-			(at 83.82 76.71 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "minchu:R_0402_1005Metric"
-			(at 83.82 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 83.82 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "0Ω 62.5mW 0402 jumper resistor"
-			(at 83.82 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" "Antenna pi-pad series element"
-			(at 83.82 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC_PN" "C17168"
-			(at 83.82 80.01 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" "0402WGF0000TCE"
-			(at 83.82 80.01 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a97ee6ef-753c-460a-8de1-7ddf926d71a3")
-		)
-		(pin "2"
-			(uuid "981bd71e-b2a1-487f-bf0a-3c57f23e107f")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
-					(reference "R23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "minchu:L")
 		(at 102.87 80.01 90)
 		(unit 1)
@@ -12579,7 +12120,7 @@
 				)
 			)
 		)
-		(property "Footprint" "minchu:L_0402_1005Metric"
+		(property "Footprint" "minchu:L_0201_0603Metric"
 			(at 102.87 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -12601,7 +12142,7 @@
 				)
 			)
 		)
-		(property "Description" "3.2nH ±0.1nH 500mA 0402 wire-wound RF inductor"
+		(property "Description" "3.2nH ±0.1nH 500mA 0201 high-Q thin-film RF inductor"
 			(at 102.87 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -12623,7 +12164,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C2048382"
+		(property "JLC_PN" "C237442"
 			(at 102.87 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -12634,7 +12175,7 @@
 				)
 			)
 		)
-		(property "PN" "LQW15AN3N2B00D"
+		(property "PN" "LQP03HQ3N2B02D"
 			(at 102.87 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -12655,83 +12196,6 @@
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
 					(reference "L2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "minchu:GND")
-		(at 77.47 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c1d46150-d87a-4860-b475-3f258709afff")
-		(property "Reference" "#PWR049"
-			(at 77.47 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 77.47 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 77.47 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 77.47 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "33d8a8df-dbb8-4cf0-a360-e8d5ef022b0c")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
-					(reference "#PWR049")
 					(unit 1)
 				)
 			)

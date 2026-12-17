@@ -29,8 +29,9 @@ model is in `3D_models/`.
 | `PinHeader_2x05_P1.27mm_Vertical_SMD` | Mini Simplicity (FTSH-105-01-L-DV-K-P) | Generic 2 × 5, 1.27 mm SMD | KiCad has no Samtec FTSH footprint. Check pads against Samtec's FTSH-105 land pattern before ordering. |
 | `MountingHole_3.2mm_M3` | H1–H4 | — | Unplated, no annular ring. |
 | `C_0201_0603Metric`, `C_0402_1005Metric`, `C_0603_1608Metric` | Caps | Generic chip | 0201 for caps ≤ 1 µF on the mcu and accel sheets (earring size). |
-| `R_0402_1005Metric`, `R_0603_1608Metric` | Resistors | Generic chip | 0603 on the eval board; 0402 for the RF π-pad R23. |
-| `L_0402_1005Metric` | L3, L2 (RF match), FB2, FB3 | Generic chip | |
+| `R_0402_1005Metric`, `R_0603_1608Metric` | Resistors | Generic chip | 0603 on the eval board. `R_0402` is currently unused (was the RF π-pad). |
+| `L_0201_0603Metric` | L3, L2 (RF match) | Generic chip | Murata LQP03HQ, 0201 (earring size). |
+| `L_0402_1005Metric` | FB2, FB3 | Generic chip | |
 | `L_1008_2520Metric` | L1 (AEM10330 inductor) | Generic 1008 | Not the exact Murata land. Copper-pour keep-out under it on the board. |
 | `L_Murata_DFE201610P` | L4 (BG27 DC-DC, connected by JP10) | Murata DFE201610P | |
 | `Crystal_SMD_2016-4Pin_2.0x1.6mm_Xtal13` | Y1 (38.4 MHz HFXO) | KiCad 2016 4-pin | **Modified:** pads renumbered so the crystal is on pads 1–2 (package pins 1 and 3) to match the 2-pin symbol. Case pads 3–4 have no net. |

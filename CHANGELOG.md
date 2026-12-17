@@ -4,6 +4,14 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-17: BG27 RF match inductors moved to 0201: L3 2n0 → LQP03HQ2N0B02D (C237446),
+  L2 3n2 → LQP03HQ3N2B02D (C237442). New `L_0201_0603Metric` footprint copied into the
+  library; both footprints swapped on the PCB in place.
+
+- 2026-12-17: BG27 antenna: no extra matching. The π-pad (R23, C30, C33) is removed from the eval
+  schematic and PCB; C34 of the datasheet match now feeds AE1 directly. The earring drops its
+  planned π-pad too: a little mismatch is fine with the phone held close.
+
 - 2026-12-17: Eval board BOM: INA228 monitors U3/U4 ordered as INA228AQDGSRQ1 (LCSC C5214669,
   low stock; the INA228AIDGSR had none). Test points and 3-pad solder jumpers excluded from the
   BOM.

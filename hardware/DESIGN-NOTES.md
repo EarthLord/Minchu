@@ -11,8 +11,7 @@
 > **Eval board first.** The eval board is built and tested before the earring. Every "for later"
 > option below (DNP footprints, strap resistor pairs, spare supercap footprints, series resistor
 > positions) goes on the eval board. The earring board then carries only what eval testing shows
-> is needed, to save space. The exception is the antenna tuning π-pad, which has to be on the
-> earring because the antenna depends on the earring's own layout.
+> is needed, to save space.
 >
 > Why each part was chosen, and what was rejected: [docs/decisions/](../docs/decisions/).
 > Datasheet file names below refer to [docs/references.md](../docs/references.md).
@@ -284,9 +283,11 @@ Firmware-relevant rules from these notes are collected in
    - **Antenna: PCB trace or chip antenna, TBD.** Poor efficiency is acceptable because the phone is
      held next to the earring.
      - QFN32 matching network from the datasheet: L1 2.0 nH, C1 1.6 pF, L2 3.2 nH, C2 18 pF.
-     - **Earring:** add a π-pad (0 Ω + 2 × DNP) for tuning on the flex.
-     - **Eval board:** its own antenna (e.g. a chip antenna) with its own matching. Its tuning
-       doesn't carry over to the earring.
+       Inductors in 0201: Murata LQP03HQ2N0B02D (2.0 nH) and LQP03HQ3N2B02D (3.2 nH), ±0.1 nH.
+     - **No extra antenna matching on either board:** the datasheet network feeds the antenna
+       directly, with no π-pad. A little mismatch costs some range, which doesn't matter with the
+       phone held next to the earring.
+     - **Eval board:** ANT2012LL13R2400A chip antenna, fed straight from the datasheet match.
      - Copper keepout on all layers under and around the antenna.
    - EM2 low-energy rules: LETIMER/PRS outputs and EM2 wake inputs only work on **ports A and B**
      (PA00–PA06, PB00–PB02 on QFN32). PRS GPIO inputs only from EXTI 0–7.
