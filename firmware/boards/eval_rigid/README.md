@@ -33,7 +33,7 @@ cable, not by the BG27. The same cable's 3.3 V can power the board through SRC f
 
 | Item | Default | Option |
 |---|---|---|
-| HFXO | 38M4 crystal (Y1), ±50 ppm, CL ≈ 10 pF, on-chip tuning caps | — |
+| HFXO | 38M4 crystal (Y1, NDK NX1612SD), ±50 ppm, CL 8 pF: set CTUNE for 8 pF, on-chip tuning caps | — |
 | Low-frequency clock | LFRCO (precision mode when BLE runs) | LFXO: 32k768 (Y2), CL 7 pF, GAIN 1, after moving JP11/JP12 to A–C |
 | DC-DC | **Off**: DVDD tied to VREGVDD by JP9, all supplies on 1V79 | On: only with JP9 cut, JP10 closed and SW2 at 2.5 V. Never enable it otherwise |
 | Supply | 1V79 from the AEM10330 (1.64–1.82 V); BG27 minimum 1.71 V | 2.50 V via SW2 |

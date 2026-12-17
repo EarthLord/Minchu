@@ -19,8 +19,8 @@ model is in `3D_models/`.
 
 | Footprint | Parts | Checked against | Notes |
 |---|---|---|---|
-| `QFN-40-1EP_5x5mm_P0.4mm_EP3.8x3.8mm` | AEM10330 | DS-AEM10330 v1.5, Fig. 23 | Matches: EP 3.80, pads 0.20 × 0.775 (datasheet 0.80). Thermal vias (3 × 3, Ø 0.2) added at layout. 3D model points to the UQFN-40 EP3.8 STEP (0.55 mm body; the part is 0.75 mm), since KiCad has no QFN-40 EP3.8 model. |
-| `QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm` | EFR32BG27 (QFN32) | BG27 datasheet rev 1.3, Table 7.2 | Close: EP 2.65 (Silabs land 2.80), pads 0.20 × 0.80 (0.22 × 0.76). The 2 × 2 EP paste matches Silabs (1.07 at 1.32 vs 1.10 at 1.30). |
+| `QFN-40-1EP_5x5mm_P0.4mm_EP3.8x3.8mm` | AEM10330 | DS-AEM10330 v1.5, Fig. 23 | Matches: EP 3.80, pads 0.20 × 0.775 (datasheet 0.80). EP vias: 4 × Ø 0.3 drill / 0.5 pad (pin 41) where the 3 × 3 paste squares meet; paste unchanged (rounded corners clear the via pads). 3D model points to the UQFN-40 EP3.8 STEP (0.55 mm body; the part is 0.75 mm), since KiCad has no QFN-40 EP3.8 model. |
+| `QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm` | EFR32BG27 (QFN32) | BG27 datasheet rev 1.3, Table 7.2 | Close: EP 2.65 (Silabs land 2.80), pads 0.20 × 0.80 (0.22 × 0.76). EP vias: 5 × Ø 0.3 drill / 0.5 pad (pin 33) in a cross between the paste squares. Paste squares cut from 1.07 to 0.95 at 1.45 pitch to clear the via pads (≈ 48 % EP coverage, was 65 %). |
 | `MSOP-10_3x3mm_P0.5mm` | INA228 (DGS, VSSOP-10) | TI DGS0010A | JEDEC MO-187 BA; TI's land is 1.45 × 0.30, KiCad's 1.5 × 0.35. |
 | `SOT-353_SC-70-5` | OPA376 (DCK, OPA376AIDCKR) | TI DCK | Standard SC70-5. DCK pins differ from DBV: 1 +IN, 2 V−, 3 −IN, 4 OUT, 5 V+; the `OPA376` symbol is numbered for DCK. |
 | `SOT-23-5` | Unused (was OPA376 DBV) | TI DBV | Kept for reference. |
@@ -34,7 +34,8 @@ model is in `3D_models/`.
 | `L_0402_1005Metric` | FB2, FB3 | Generic chip | |
 | `L_1008_2520Metric` | L1 (AEM10330 inductor) | Generic 1008 | Not the exact Murata land. Copper-pour keep-out under it on the board. |
 | `L_Murata_DFE201610P` | L4 (BG27 DC-DC, connected by JP10) | Murata DFE201610P | |
-| `Crystal_SMD_2016-4Pin_2.0x1.6mm_Xtal13` | Y1 (38.4 MHz HFXO) | KiCad 2016 4-pin | **Modified:** pads renumbered so the crystal is on pads 1–2 (package pins 1 and 3) to match the 2-pin symbol. Case pads 3–4 have no net. |
+| `Crystal_SMD_1612-4Pin_1.6x1.2mm_Xtal13` | Y1 (38.4 MHz HFXO, NDK NX1612SD) | KiCad `Crystal_SMD_WE_IQXC-26-4Pin_1.6x1.2mm` | **Modified:** pads renumbered so the crystal is on pads 1–2 (package pins 1 and 3) to match the 2-pin symbol; pads 3–4 (thermistor, cover) have no net. Pads 0.75 × 0.6 at 1.05 × 0.8 vs NDK 0.75 × 0.65 at 1.05 × 0.75: same outer extent, 0.2 mm gap instead of 0.1. |
+| `Crystal_SMD_2016-4Pin_2.0x1.6mm_Xtal13` | Unused (was Y1, TZ3398B) | KiCad 2016 4-pin | Same pad renumbering. |
 | `Crystal_SMD_2012-2Pin_2.0x1.2mm` | Y2 (32.768 kHz LFXO) | KiCad 2012 2-pin | |
 | `ADXL366BCCZRL7` | ADXL366 (LGA-12) | Added by hand | Model `3D_models/ADXL366BCCZ-RL7.stp`. |
 | `KXOB121K04F` | Solar cell | Added by hand | Model is `3D_models/KXOB061K08F-TR.stp`, a different KXOB cell (stand-in). |

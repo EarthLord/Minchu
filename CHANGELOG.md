@@ -4,6 +4,19 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-18: Y1 (38.4 MHz HFXO) changed from TZ3398B (2.0 × 1.6 mm, CL 10 pF) to NDK
+  NX1612SD-38.4MHZ-EXS00A-CS12755 (LCSC C3294588; 1.6 × 1.2 mm, ESR ≤ 50 Ω, CL 8 pF, built-in
+  thermistor unused). New `Crystal_SMD_1612-4Pin_1.6x1.2mm_Xtal13` footprint; swapped on the PCB
+  in place. Firmware must set HFXO CTUNE for 8 pF.
+
+- 2026-12-18: EP vias (Ø 0.3 drill, 0.5 pad, same pin as the EP) added to the QFN footprints, in
+  the gaps between the paste squares: QFN-32 (BG27) 5 in a cross, with the 4 paste squares cut to
+  0.95 mm to clear them; QFN-40 (AEM10330) 4 where the paste squares meet, paste unchanged.
+
+- 2026-12-17: RFVDD and PAVDD decoupling trimmed to bead + 1u + 120p each: the 100n caps C40 and
+  C43 (AN0002.2 reference) are removed from the MCU sheet and PCB to free space by the RF match.
+  In 0201 the 100n adds little over the 1u. Rationale in DESIGN-NOTES.
+
 - 2026-12-17: BG27 RF match inductors moved to 0201: L3 2n0 → LQP03HQ2N0B02D (C237446),
   L2 3n2 → LQP03HQ3N2B02D (C237442). New `L_0201_0603Metric` footprint copied into the
   library; both footprints swapped on the PCB in place.

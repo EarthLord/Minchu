@@ -259,13 +259,38 @@ Firmware-relevant rules from these notes are collected in
      - DECOUPLE: 1 µF (X7R/X8L, ≤ 2.75 µF incl. tolerance), + optional 0.1 µF.
      - AVDD: 1 µF + 10 nF.
      - IOVDD: 1 µF + 0.1 µF.
-     - RFVDD and PAVDD: each ferrite + 1.0 µF + 100 nF + 120 pF.
+     - RFVDD and PAVDD: each ferrite + 1.0 µF + 120 pF. AN0002.2 also lists 100 nF on each;
+       dropped to save space near the RF match.
+
+       | Part | Job | Why it stays / goes |
+       |---|---|---|
+       | Ferrite (1k@100M) | Isolates the radio supply from 1V79 both ways | Stays |
+       | 1 µF | Local store behind the bead for TX current steps; low-pass with the bead | Stays |
+       | 100 nF | Mid band (MHz to ~100s of MHz) | Dropped: in 0201 it has about the same ESL as the 1 µF, so above ~10 MHz the two behave alike |
+       | 120 pF | Self-resonant near 2.4 GHz: shorts RF at the pin | Stays, placed nearest the pin |
+
+       - Not done (yet): one bead + 1 µF shared by RFVDD and PAVDD, with a 120 pF at each pin.
+         Saves two more parts, but PA current steps would reach RFVDD (HFXO, synthesiser).
+         Try it on the eval board before the earring.
      - Size: 0201 for every cap of 1 µF or less, on the eval board too, so it tests the earring's
        parts. The 1 µF parts are 10 V X5R, which lose less to DC bias at 1.79 V than 6.3 V ones.
        Exception: DECOUPLE stays 0402 X7R. The datasheet asks for ≥ 0.6 µF after tolerance and
        DC bias, and no 0201 part reaches that.
    - **Clocks:**
-     - **38.4 MHz HFXO crystal fitted**: ±50 ppm over temperature and ageing, ESR ≤ 60 Ω, CL ≈ 10 pF.
+     - **38.4 MHz HFXO crystal fitted**: ±50 ppm over temperature and ageing, ESR ≤ 60 Ω.
+       Part: NDK NX1612SD-38.4MHZ-EXS00A-CS12755, 1.6 × 1.2 mm.
+
+       | Spec | NX1612SD | BG27 needs |
+       |---|---|---|
+       | ESR max | 50 Ω | ≤ 60 Ω |
+       | Tolerance + temp. + 1st-year ageing | ±10 + ±12 + ±0.7 ppm | ±50 ppm |
+       | CL | 8 pF (set CTUNE for 8 pF) | tested at 10 pF |
+       | Temperature | −30 to +85 °C | — |
+
+       - Pins: 1, 3 crystal; 2 thermistor + cover; 4 thermistor. Thermistor unused, pads 3–4 of
+         the footprint have no net.
+       - Rejected: ECS-384-8-48-CKY (1.2 × 1.0, ESR 100 Ω, not at JLC); TKD SX16Y038400BA1T004
+         (1612, series sheet gives ESR 80 Ω max at 32–52 MHz).
        On-chip tuning caps, so no external load caps. HFXO pins are limited to 1.4 V.
      - **No LFXO** on the earring. Low-frequency timing comes from the LFRCO. Its precision mode
        (±500 ppm, recalibrated from the HFXO) is used when BLE is active; plain LFRCO or ULFRCO

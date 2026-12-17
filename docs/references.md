@@ -30,3 +30,4 @@ Always check the vendor site for the latest revision.
 | DSHP10TS 10-way DIP switch (SW4) | KingTek | [PDF](http://www.kingtek.net.cn/pic/201601201417455112.pdf) | — |
 | TC33X trimmer (RV1–RV3) | Bourns | [PDF](https://www.bourns.com/pdfs/TC33.pdf) | — |
 | SM04B-SRSS-TB Qwiic connector (JST SH) | JST | [PDF](http://www.jst-mfg.com/product/pdf/eng/eSH.pdf) | — |
+| NX1612SD 38.4 MHz crystal (Y1) | NDK | [PDF](https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2208240930_NDK-NX1612SD-38-4MHZ-EXS00A-CS12755_C3294588.pdf) | `NX1612SD-38.4MHZ-EXS00A-CS12755.pdf` |
