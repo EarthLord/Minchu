@@ -4,6 +4,10 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-17: Eval board: Qwiic connector J1 is now the vertical JST SH BM04B-SRSS-TB (LCSC
+  C51940129). 3D models added for the TC33X trimmer and MSK12C02 switch. Board minimum clearance
+  0.153 mm, so the 0201, MSOP-10 and LGA-12 pad gaps pass DRC.
+
 - 2026-12-16: AEM10330 MPPT timing changed to T_MPP = L L (5.19 ms wait every 280 ms, both pins
   to GND) from L H, so it tracks a moving phone torch within 0.28 s. Room-light behaviour depends
   on whether CSRC is isolated during the wait: checked on the eval bench, with L H as fallback.

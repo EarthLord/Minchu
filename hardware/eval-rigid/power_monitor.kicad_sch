@@ -12483,7 +12483,7 @@
 				)
 			)
 		)
-		(property "Footprint" "minchu:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal"
+		(property "Footprint" "minchu:JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical"
 			(at 38.1 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -12527,7 +12527,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C160404"
+		(property "JLC_PN" "C51940129"
 			(at 38.1 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -12538,7 +12538,7 @@
 				)
 			)
 		)
-		(property "PN" "SM04B-SRSS-TB(LF)(SN)"
+		(property "PN" "XY-BM04B-SRSS-TB"
 			(at 38.1 45.72 0)
 			(hide yes)
 			(show_name no)
