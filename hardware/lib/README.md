@@ -22,7 +22,8 @@ model is in `3D_models/`.
 | `QFN-40-1EP_5x5mm_P0.4mm_EP3.8x3.8mm` | AEM10330 | DS-AEM10330 v1.5, Fig. 23 | Matches: EP 3.80, pads 0.20 × 0.775 (datasheet 0.80). Thermal vias (3 × 3, Ø 0.2) added at layout. 3D model points to the UQFN-40 EP3.8 STEP (0.55 mm body; the part is 0.75 mm), since KiCad has no QFN-40 EP3.8 model. |
 | `QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm` | EFR32BG27 (QFN32) | BG27 datasheet rev 1.3, Table 7.2 | Close: EP 2.65 (Silabs land 2.80), pads 0.20 × 0.80 (0.22 × 0.76). The 2 × 2 EP paste matches Silabs (1.07 at 1.32 vs 1.10 at 1.30). |
 | `MSOP-10_3x3mm_P0.5mm` | INA228 (DGS, VSSOP-10) | TI DGS0010A | JEDEC MO-187 BA; TI's land is 1.45 × 0.30, KiCad's 1.5 × 0.35. |
-| `SOT-23-5` | OPA376 (DBV) | TI DBV | Standard. |
+| `SOT-353_SC-70-5` | OPA376 (DCK, OPA376AIDCKR) | TI DCK | Standard SC70-5. DCK pins differ from DBV: 1 +IN, 2 V−, 3 −IN, 4 OUT, 5 V+; the `OPA376` symbol is numbered for DCK. |
+| `SOT-23-5` | Unused (was OPA376 DBV) | TI DBV | Kept for reference. |
 | `SOT-23-6` | TPS22917 (DBV) | TI DBV | Standard. |
 | `JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal` | Qwiic connector | JST SH | Exact part. |
 | `PinHeader_2x05_P1.27mm_Vertical_SMD` | Mini Simplicity (FTSH-105-01-L-DV-K-P) | Generic 2 × 5, 1.27 mm SMD | KiCad has no Samtec FTSH footprint. Check pads against Samtec's FTSH-105 land pattern before ordering. |

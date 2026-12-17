@@ -826,7 +826,7 @@
 					)
 				)
 			)
-			(property "Description" "Precision CMOS op-amp, rail-to-rail input and output, 2.2-5.5 V, 10 pA max input bias, 25 uV max offset. Pins for OPA376AIDBVT, SOT-23-5 (DBV)"
+			(property "Description" "Precision CMOS op-amp, rail-to-rail input and output, 2.2-5.5 V, 10 pA max input bias, 25 uV max offset. Pins for OPA376AIDCKR, SC-70-5 (DCK)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -858,7 +858,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SOT?23*"
+			(property "ki_fp_filters" "SOT?353* SC?70*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -892,7 +892,7 @@
 							)
 						)
 					)
-					(number "1"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -910,7 +910,7 @@
 							)
 						)
 					)
-					(number "3"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -928,7 +928,7 @@
 							)
 						)
 					)
-					(number "4"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -13062,7 +13062,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "minchu:SOT-23-5"
+		(property "Footprint" "minchu:SOT-353_SC-70-5"
 			(at 43.18 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -13084,7 +13084,7 @@
 				)
 			)
 		)
-		(property "Description" "Low-noise, low-offset CMOS rail-to-rail op-amp, SOT-23-5"
+		(property "Description" "Low-noise, low-offset CMOS rail-to-rail op-amp, SC-70-5"
 			(at 43.18 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -13095,7 +13095,7 @@
 				)
 			)
 		)
-		(property "Function" "OPA376AIDBVR, SOT-23-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
+		(property "Function" "OPA376AIDCKR, SC-70-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
 			(at 43.18 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -13106,7 +13106,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C42134"
+		(property "JLC_PN" "C2057475"
 			(at 43.18 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -13117,7 +13117,7 @@
 				)
 			)
 		)
-		(property "PN" "OPA376AIDBVR"
+		(property "PN" "OPA376AIDCKR"
 			(at 43.18 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -13185,7 +13185,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "minchu:SOT-23-5"
+		(property "Footprint" "minchu:SOT-353_SC-70-5"
 			(at 137.16 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -13207,7 +13207,7 @@
 				)
 			)
 		)
-		(property "Description" "Low-noise, low-offset CMOS rail-to-rail op-amp, SOT-23-5"
+		(property "Description" "Low-noise, low-offset CMOS rail-to-rail op-amp, SC-70-5"
 			(at 137.16 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -13218,7 +13218,7 @@
 				)
 			)
 		)
-		(property "Function" "OPA376AIDBVR, SOT-23-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
+		(property "Function" "OPA376AIDCKR, SC-70-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
 			(at 137.16 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -13229,7 +13229,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C42134"
+		(property "JLC_PN" "C2057475"
 			(at 137.16 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -13240,7 +13240,7 @@
 				)
 			)
 		)
-		(property "PN" "OPA376AIDBVR"
+		(property "PN" "OPA376AIDCKR"
 			(at 137.16 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -13653,7 +13653,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "minchu:SOT-23-5"
+		(property "Footprint" "minchu:SOT-353_SC-70-5"
 			(at 137.16 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -13675,7 +13675,7 @@
 				)
 			)
 		)
-		(property "Description" "Low-noise, low-offset CMOS rail-to-rail op-amp, SOT-23-5"
+		(property "Description" "Low-noise, low-offset CMOS rail-to-rail op-amp, SC-70-5"
 			(at 137.16 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -13686,7 +13686,7 @@
 				)
 			)
 		)
-		(property "Function" "OPA376AIDBVR, SOT-23-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
+		(property "Function" "OPA376AIDCKR, SC-70-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
 			(at 137.16 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -13697,7 +13697,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C42134"
+		(property "JLC_PN" "C2057475"
 			(at 137.16 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -13708,7 +13708,7 @@
 				)
 			)
 		)
-		(property "PN" "OPA376AIDBVR"
+		(property "PN" "OPA376AIDCKR"
 			(at 137.16 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -13974,7 +13974,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C2887910"
+		(property "JLC_PN" "C5214669"
 			(at 162.56 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -13985,7 +13985,7 @@
 				)
 			)
 		)
-		(property "PN" "INA228AIDGSR"
+		(property "PN" "INA228AQDGSRQ1"
 			(at 162.56 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -14567,7 +14567,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C2887910"
+		(property "JLC_PN" "C5214669"
 			(at 162.56 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -14578,7 +14578,7 @@
 				)
 			)
 		)
-		(property "PN" "INA228AIDGSR"
+		(property "PN" "INA228AQDGSRQ1"
 			(at 162.56 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -14929,7 +14929,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "minchu:SOT-23-5"
+		(property "Footprint" "minchu:SOT-353_SC-70-5"
 			(at 73.66 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -14951,7 +14951,7 @@
 				)
 			)
 		)
-		(property "Description" "Low-noise, low-offset CMOS rail-to-rail op-amp, SOT-23-5"
+		(property "Description" "Low-noise, low-offset CMOS rail-to-rail op-amp, SC-70-5"
 			(at 73.66 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -14962,7 +14962,7 @@
 				)
 			)
 		)
-		(property "Function" "OPA376AIDBVR, SOT-23-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
+		(property "Function" "OPA376AIDCKR, SC-70-5: precision CMOS op-amp, rail-to-rail in and out, 10 pA max bias"
 			(at 73.66 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -14973,7 +14973,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C42134"
+		(property "JLC_PN" "C2057475"
 			(at 73.66 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -14984,7 +14984,7 @@
 				)
 			)
 		)
-		(property "PN" "OPA376AIDBVR"
+		(property "PN" "OPA376AIDCKR"
 			(at 73.66 96.52 0)
 			(hide yes)
 			(show_name no)

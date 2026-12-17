@@ -61,7 +61,7 @@ refer to it).
   I²C bus. The adapter is an Adafruit MCP2221A breakout, which has 5.1 kΩ pull-ups. The board adds
   10 kΩ pull-ups to QWIIC_3V3, fitted without a jumper: about 3.4 kΩ in parallel, still fine for
   I²C.
-- Each INA228 reads bus voltage through its own CMOS op-amp (OPA376AIDBVR, SOT-23-5, powered from
+- Each INA228 reads bus voltage through its own CMOS op-amp (OPA376AIDCKR, SC-70-5, powered from
   QWIIC_3V3) wired as a unity buffer, with 10 MΩ and 100 pF at its input. The INA228's own VBUS
   input is about 1 MΩ while it converts: on SRC that takes µA, as much as a dim cell gives, and on
   storage it would add ~3 µA through the shunt, as large as the sleep current being measured. The

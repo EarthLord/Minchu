@@ -2745,6 +2745,12 @@
 		(uuid "b33a518e-77f0-4c4c-8ea4-25fe80adb3a6")
 	)
 	(junction
+		(at 78.74 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c6cbe476-7fd6-441d-9a95-681d50167024")
+	)
+	(junction
 		(at 157.48 165.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2815,42 +2821,6 @@
 	(no_connect
 		(at 220.98 45.72)
 		(uuid "fa7cbe57-1736-4bdd-9fae-f6a709310954")
-	)
-	(wire
-		(pts
-			(xy 78.74 144.78) (xy 83.82 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82bd2778-f2aa-48cd-b3bc-e6c64bb134bc")
-	)
-	(wire
-		(pts
-			(xy 83.82 147.32) (xy 78.74 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ec29a475-ac06-47c2-a682-9b00813f512a")
-	)
-	(wire
-		(pts
-			(xy 78.74 147.32) (xy 78.74 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a168970-e223-4124-aedc-3c22bb17cc6d")
-	)
-	(junction
-		(at 78.74 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c6cbe476-7fd6-441d-9a95-681d50167024")
 	)
 	(wire
 		(pts
@@ -2961,6 +2931,16 @@
 			(type default)
 		)
 		(uuid "18818e2b-3862-4d6a-9052-9d902ba1c59f")
+	)
+	(wire
+		(pts
+			(xy 78.74 147.32) (xy 78.74 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a168970-e223-4124-aedc-3c22bb17cc6d")
 	)
 	(wire
 		(pts
@@ -3344,6 +3324,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 144.78) (xy 83.82 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82bd2778-f2aa-48cd-b3bc-e6c64bb134bc")
+	)
+	(wire
+		(pts
 			(xy 205.74 124.46) (xy 215.9 124.46)
 		)
 		(stroke
@@ -3701,6 +3691,16 @@
 			(type default)
 		)
 		(uuid "e874536c-1b3a-4701-ae7a-f40e4c7c7c61")
+	)
+	(wire
+		(pts
+			(xy 83.82 147.32) (xy 78.74 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec29a475-ac06-47c2-a682-9b00813f512a")
 	)
 	(wire
 		(pts
@@ -20195,7 +20195,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -20698,7 +20698,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -20809,7 +20809,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -20920,7 +20920,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -22131,7 +22131,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -22319,7 +22319,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -23764,7 +23764,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)

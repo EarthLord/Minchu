@@ -4,6 +4,14 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-17: Eval board BOM: INA228 monitors U3/U4 ordered as INA228AQDGSRQ1 (LCSC C5214669,
+  low stock; the INA228AIDGSR had none). Test points and 3-pad solder jumpers excluded from the
+  BOM.
+
+- 2026-12-17: Eval board: VBUS buffer op-amps U1/U2 now OPA376AIDCKR, SC-70-5 (LCSC C2057475),
+  replacing the SOT-23-5 DBVR. The `OPA376` symbol's pins are renumbered for the DCK pinout
+  (+IN 1, V− 2, −IN 3, OUT 4, V+ 5); footprints swapped in place on the PCB with nets kept.
+
 - 2026-12-17: Eval board: Qwiic connector J1 is now the vertical JST SH BM04B-SRSS-TB (LCSC
   C51940129). 3D models added for the TC33X trimmer and MSK12C02 switch. Board minimum clearance
   0.153 mm, so the 0201, MSOP-10 and LGA-12 pad gaps pass DRC.
