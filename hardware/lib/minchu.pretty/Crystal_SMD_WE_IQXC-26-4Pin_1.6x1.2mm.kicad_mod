@@ -1,8 +1,8 @@
-(footprint "Crystal_SMD_1612-4Pin_1.6x1.2mm_Xtal13"
+(footprint "Crystal_SMD_WE_IQXC-26-4Pin_1.6x1.2mm"
 	(version 20260206)
 	(generator "kicad-footprint-generator")
 	(layer "F.Cu")
-	(descr "Wurth Elektronik, Crystal SMD SMT, 1.6x1.2mm package, SMD, https://www.we-online.com/en/components/products/WE-XTAL#/articles/IQXC-26; land pattern checked against NDK NX1612SD (pads 0.75 x 0.65 at 1.05 x 0.75; this one keeps a 0.2 mm gap, same outer extent); pads renumbered so the crystal is on pads 1-2 (package pins 1 and 3) and the case pins are 3-4")
+	(descr "Wurth Elektronik, Crystal SMD SMT, 1.6x1.2mm package, SMD, https://www.we-online.com/en/components/products/WE-XTAL#/articles/IQXC-26")
 	(property "Reference" "REF**"
 		(at 0 -1.8 0)
 		(layer "F.SilkS")
@@ -13,7 +13,7 @@
 			)
 		)
 	)
-	(property "Value" "Crystal_SMD_1612-4Pin_1.6x1.2mm_Xtal13"
+	(property "Value" "Crystal_SMD_WE_IQXC-26-4Pin_1.6x1.2mm"
 		(at 0 1.8 0)
 		(layer "F.Fab")
 		(effects
@@ -95,13 +95,13 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 	)
-	(pad "3" smd roundrect
+	(pad "2" smd roundrect
 		(at 0.525 0.4)
 		(size 0.75 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 	)
-	(pad "2" smd roundrect
+	(pad "3" smd roundrect
 		(at 0.525 -0.4)
 		(size 0.75 0.6)
 		(layers "F.Cu" "F.Mask" "F.Paste")

@@ -4,6 +4,21 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-19: QFN EP vias shrunk to Ø 0.15 drill / 0.35 pad (QFN-32 BG27 and QFN-40 AEM10330,
+  library and PCB). QFN-32 paste squares grown back to 1.025 mm (≈ 57 % EP coverage, was 48 %);
+  its four edge vias move to ±0.6875 to stay centred in the gaps. QFN-40 paste unchanged (≈ 62 %).
+
+- 2026-12-19: Cleared the "no pin in symbol" warnings on Update PCB:
+  - J1: `Conn_01x04_MountingPin` symbol; the two MP tabs go to GND.
+  - Y1: `Crystal_GND24` symbol with KiCad's stock `Crystal_SMD_WE_IQXC-26-4Pin_1.6x1.2mm`
+    footprint; pins 2 (cover) and 4 (thermistor) to GND. The renumbered 1612 Xtal13 footprint
+    is removed. Crystal pins 1 and 3 swap nets (HFXTAL_I on 1), which is harmless.
+  - SW1, SW3: MSK12C02 frame legs unnumbered in the footprint.
+
+- 2026-12-18: Accel SPI pins reordered on the BG27 for crossing-free routing: PC00 CS, PC01 MISO,
+  PC02 MOSI, PC03 SCLK (was SCLK, MOSI, MISO, CS). MCU sheet labels and GPIO map, PCB pad nets,
+  eval firmware pin map and design notes updated. INT1/INT2 stay on PA05/PB01.
+
 - 2026-12-18: Y1 (38.4 MHz HFXO) changed from TZ3398B (2.0 × 1.6 mm, CL 10 pF) to NDK
   NX1612SD-38.4MHZ-EXS00A-CS12755 (LCSC C3294588; 1.6 × 1.2 mm, ESR ≤ 50 Ω, CL 8 pF, built-in
   thermistor unused). New `Crystal_SMD_1612-4Pin_1.6x1.2mm_Xtal13` footprint; swapped on the PCB

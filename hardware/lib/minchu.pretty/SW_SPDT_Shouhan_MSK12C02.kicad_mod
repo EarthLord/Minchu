@@ -302,28 +302,28 @@
 		(roundrect_rratio 0.25)
 		(uuid "364639da-0a36-49e4-93b3-9133a1338c4d")
 	)
-	(pad "SH" smd roundrect
+	(pad "" smd roundrect
 		(at -3.675 -1.1)
 		(size 1.05 0.7)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(uuid "90df9a0b-8e17-4aa2-a2b0-9878d736e265")
 	)
-	(pad "SH" smd roundrect
+	(pad "" smd roundrect
 		(at -3.675 1.1)
 		(size 1.05 0.7)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(uuid "006c1223-2d29-4895-a0f8-a84419aa6f44")
 	)
-	(pad "SH" smd roundrect
+	(pad "" smd roundrect
 		(at 3.675 -1.1)
 		(size 1.05 0.7)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(uuid "60ba92af-3142-49ab-8dc1-6f54dd92b8cb")
 	)
-	(pad "SH" smd roundrect
+	(pad "" smd roundrect
 		(at 3.675 1.1)
 		(size 1.05 0.7)
 		(layers "F.Cu" "F.Mask" "F.Paste")

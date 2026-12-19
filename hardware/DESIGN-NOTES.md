@@ -213,8 +213,9 @@ Firmware-relevant rules from these notes are collected in
      ports A/B, so the same signals can feed PRS/LETIMER in EM2:
      - **INT1 → PA05 (GPIO.EM4WU0, EXTI 5)**
      - **INT2 → PB01 (GPIO.EM4WU3, EXTI 1)**
-     - The other QFN32 EM4WU pins, PC00 (EM4WU6) and PC05 (EM4WU7), are on port C and are not
-       EM2/PRS-capable.
+     - The other QFN32 EM4WU pins, PC00 (EM4WU6) and PC05 (EM4WU7), are on port C. As EM4WU pins
+       they can still interrupt in EM2/EM3 (RM: "All EM4 wake-up pins are also available as
+       interrupts in EM0/1/2/3"), but they can't feed PRS or LETIMER in EM2.
      - INT pins are push-pull with bus keepers, so no pull resistors are needed.
      - **Eval board:** test points on INT1, INT2 and the four SPI lines, and a 1 MΩ pull-up on CS
        so the part stays deselected while the BG27 pins float (reset, programming). Bus keepers
@@ -287,8 +288,8 @@ Firmware-relevant rules from these notes are collected in
        | CL | 8 pF (set CTUNE for 8 pF) | tested at 10 pF |
        | Temperature | −30 to +85 °C | — |
 
-       - Pins: 1, 3 crystal; 2 thermistor + cover; 4 thermistor. Thermistor unused, pads 3–4 of
-         the footprint have no net.
+       - Pins: 1, 3 crystal; 2 thermistor + cover; 4 thermistor. `Crystal_GND24` symbol: pins 2
+         and 4 on GND, which grounds the cover; the unused thermistor sits between GND and GND.
        - Rejected: ECS-384-8-48-CKY (1.2 × 1.0, ESR 100 Ω, not at JLC); TKD SX16Y038400BA1T004
          (1612, series sheet gives ESR 80 Ω max at 32–52 MHz).
        On-chip tuning caps, so no external load caps. HFXO pins are limited to 1.4 V.
@@ -335,6 +336,8 @@ Firmware-relevant rules from these notes are collected in
        pins 0–3 and EXTI4–7 to pins 4–7, so these don't clash.
      - PB02 SNS_STO: IADC0 (analog bus BEVEN0 → IADC0).
      - PC00–PC03 SPI on USART0 (EM0/EM1 only; port C keeps the A/B pins free).
+       Order PC00 CS, PC01 MISO, PC02 MOSI, PC03 SCLK matches the ADXL366 pads as placed, so the
+       four tracks don't cross. USART0 can route to any port C pin.
      - PC04 EN_SLEEP (output state held in EM2); PC05 ST_STO_RDY (EM4WU7, optional EM4 wake).
      - PD00 ST_STO_OVDIS (polled), PD01 spare on a test point, or the LFXO crystal (see Clocks).
      - **Earring:** same scheme; LEDs on PA00, PA04, PA06, PB00, PB02 (+ PA03 if SWV is dropped).

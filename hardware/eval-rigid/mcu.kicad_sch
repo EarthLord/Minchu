@@ -1086,6 +1086,289 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "minchu:Crystal_GND24"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Y"
+				(at 3.175 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Crystal_GND24"
+				(at 3.175 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Four pin crystal, GND on pins 2 and 4"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property private "KLC_S3.3" "The rectangle is not a symbol body but a graphical element"
+				(at 0 -12.7 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property private "KLC_S4.1" "Some pins are on 50mil grid to make the symbol small"
+				(at 0 -15.24 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "quartz ceramic resonator oscillator"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Crystal*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Crystal_GND24_0_1"
+				(polyline
+					(pts
+						(xy -2.54 2.286) (xy -2.54 3.556) (xy 2.54 3.556) (xy 2.54 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.286) (xy -2.54 -3.556) (xy 2.54 -3.556) (xy 2.54 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -1.27) (xy -2.032 1.27)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.143 2.54)
+					(end 1.143 -2.54)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.81) (xy 0 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 -1.27) (xy 2.032 1.27)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Crystal_GND24_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 1.27)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 1.27)
+					(hide yes)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "minchu:EFR32BG27C140F768IM32"
 			(pin_names
 				(offset 1.016)
@@ -3139,7 +3422,7 @@
 		)
 		(uuid "00e39b2c-50ed-422c-ad77-46afb3789101")
 	)
-	(text "• L3, C35, L2, C34: datasheet\n   match for QFN32\n• No extra antenna match: a\n   little mismatch is fine with\n   the phone held close\n• No copper under the antenna,\n   on any layer\n• Y1: 38M4 ±50 ppm, ESR ≤ 60 Ω.\n   NX1612SD: CL 8 pF, load caps\n   on-chip (set CTUNE for 8 pF).\n   Thermistor pins 3-4 unused"
+	(text "• L3, C35, L2, C34: datasheet\n   match for QFN32\n• No extra antenna match: a\n   little mismatch is fine with\n   the phone held close\n• No copper under the antenna,\n   on any layer\n• Y1: 38M4 ±50 ppm, ESR ≤ 60 Ω.\n   NX1612SD: CL 8 pF, load caps\n   on-chip (set CTUNE for 8 pF).\n   Pins 2, 4 (cover, thermistor) to GND"
 		(exclude_from_sim no)
 		(at 241.3 66.04 0)
 		(effects
@@ -3432,7 +3715,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 93.98) (xy 111.76 93.98)
+			(xy 121.92 93.98) (xy 104.14 93.98)
 		)
 		(stroke
 			(width 0)
@@ -3722,7 +4005,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 101.6) (xy 111.76 101.6)
+			(xy 116.84 101.6) (xy 104.14 101.6)
 		)
 		(stroke
 			(width 0)
@@ -4109,6 +4392,16 @@
 			(type default)
 		)
 		(uuid "e091f75b-cbc0-4e8e-bc57-11f5d9de3cfc")
+	)
+	(wire
+		(pts
+			(xy 95.25 97.79) (xy 99.06 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f59ef753-0b9d-40f1-b744-0110bacac5ca")
 	)
 	(wire
 		(pts
@@ -6927,7 +7220,7 @@
 				)
 				(uuid "4c8522a3-2799-46a4-b339-df8eef8ddd13")
 			)
-			(table_cell "ACC_SPI.SCLK"
+			(table_cell "ACC_SPI.CS"
 				(exclude_from_sim no)
 				(at 114.3 165.1 0)
 				(size 27.94 3.81)
@@ -6944,7 +7237,7 @@
 				)
 				(uuid "52dac884-810e-4d50-984e-f36b231e1932")
 			)
-			(table_cell "USART0 CLK, EM1"
+			(table_cell "USART0 CS, EM1"
 				(exclude_from_sim no)
 				(at 142.24 165.1 0)
 				(size 33.02 3.81)
@@ -6978,7 +7271,7 @@
 				)
 				(uuid "be14cc11-1eb4-44b6-80cc-370f74841ccc")
 			)
-			(table_cell "ACC_SPI.MOSI"
+			(table_cell "ACC_SPI.MISO"
 				(exclude_from_sim no)
 				(at 114.3 168.91 0)
 				(size 27.94 3.81)
@@ -6995,7 +7288,7 @@
 				)
 				(uuid "a4c9a2d8-ce36-4429-a598-b01e159f0036")
 			)
-			(table_cell "USART0 TX, EM1"
+			(table_cell "USART0 RX, EM1"
 				(exclude_from_sim no)
 				(at 142.24 168.91 0)
 				(size 33.02 3.81)
@@ -7029,7 +7322,7 @@
 				)
 				(uuid "8c3b383a-eeb9-4bd9-97ab-ed4917c46a02")
 			)
-			(table_cell "ACC_SPI.MISO"
+			(table_cell "ACC_SPI.MOSI"
 				(exclude_from_sim no)
 				(at 114.3 172.72 0)
 				(size 27.94 3.81)
@@ -7046,7 +7339,7 @@
 				)
 				(uuid "62d02ba1-9a84-4d01-a91e-c9955a363b4a")
 			)
-			(table_cell "USART0 RX, EM1"
+			(table_cell "USART0 TX, EM1"
 				(exclude_from_sim no)
 				(at 142.24 172.72 0)
 				(size 33.02 3.81)
@@ -7080,7 +7373,7 @@
 				)
 				(uuid "2770f571-fba0-4c6a-b6ab-cf369be03dd3")
 			)
-			(table_cell "ACC_SPI.CS"
+			(table_cell "ACC_SPI.SCLK"
 				(exclude_from_sim no)
 				(at 114.3 176.53 0)
 				(size 27.94 3.81)
@@ -7097,7 +7390,7 @@
 				)
 				(uuid "941362cf-e9c1-4490-b382-2ec4e53d675e")
 			)
-			(table_cell "USART0 CS, EM1"
+			(table_cell "USART0 CLK, EM1"
 				(exclude_from_sim no)
 				(at 142.24 176.53 0)
 				(size 33.02 3.81)
@@ -7360,7 +7653,7 @@
 		)
 		(uuid "0ae7ad0a-ff45-4845-aba6-f76de94bf0b2")
 	)
-	(label "ACC_SPI.CS"
+	(label "ACC_SPI.SCLK"
 		(at 162.56 119.38 0)
 		(effects
 			(font
@@ -7580,7 +7873,7 @@
 		)
 		(uuid "c0faf42c-2ce1-4071-8cbb-137c2d3e01f8")
 	)
-	(label "ACC_SPI.MISO"
+	(label "ACC_SPI.MOSI"
 		(at 162.56 116.84 0)
 		(effects
 			(font
@@ -7590,7 +7883,7 @@
 		)
 		(uuid "d583f609-4d0f-42bd-a355-5a31a309bcb8")
 	)
-	(label "ACC_SPI.SCLK"
+	(label "ACC_SPI.CS"
 		(at 162.56 111.76 0)
 		(effects
 			(font
@@ -7600,7 +7893,7 @@
 		)
 		(uuid "d88052f9-f45f-4fcc-a828-48a277db5ce9")
 	)
-	(label "ACC_SPI.MOSI"
+	(label "ACC_SPI.MISO"
 		(at 162.56 114.3 0)
 		(effects
 			(font
@@ -10648,8 +10941,8 @@
 		)
 	)
 	(symbol
-		(lib_id "minchu:Crystal")
-		(at 111.76 97.79 90)
+		(lib_id "minchu:Crystal_GND24")
+		(at 104.14 97.79 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10659,7 +10952,7 @@
 		(dnp no)
 		(uuid "8e9c1821-5c93-4039-9dec-6596e90e77ec")
 		(property "Reference" "Y1"
-			(at 109.22 96.52 90)
+			(at 108.204 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10670,7 +10963,7 @@
 			)
 		)
 		(property "Value" "38M4"
-			(at 109.22 99.06 90)
+			(at 108.204 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10680,8 +10973,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "minchu:Crystal_SMD_1612-4Pin_1.6x1.2mm_Xtal13"
-			(at 111.76 97.79 0)
+		(property "Footprint" "minchu:Crystal_SMD_WE_IQXC-26-4Pin_1.6x1.2mm"
+			(at 104.14 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10692,7 +10985,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 97.79 0)
+			(at 104.14 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10702,8 +10995,8 @@
 				)
 			)
 		)
-		(property "Description" "38.4MHz crystal, CL 8pF, ±10ppm, ±12ppm -30~85°C, ESR ≤ 50Ω, 1.6 x 1.2 mm, built-in thermistor (unused)"
-			(at 111.76 97.79 0)
+		(property "Description" "38.4MHz crystal, CL 8pF, ±10ppm, ±12ppm -30~85°C, ESR ≤ 50Ω, 1.6 x 1.2 mm, built-in thermistor (unused, pins 2-4 grounded)"
+			(at 104.14 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10714,7 +11007,7 @@
 			)
 		)
 		(property "Function" "HFXO 38.4 MHz: BG27 needs ±50 ppm, ESR ≤ 60 Ω; CTUNE set for CL 8 pF"
-			(at 111.76 97.79 0)
+			(at 104.14 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10725,7 +11018,7 @@
 			)
 		)
 		(property "JLC_PN" "C3294588"
-			(at 111.76 97.79 90)
+			(at 104.14 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10736,7 +11029,7 @@
 			)
 		)
 		(property "PN" "NX1612SD-38.4MHZ-EXS00A-CS12755"
-			(at 111.76 97.79 90)
+			(at 104.14 97.79 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10751,6 +11044,12 @@
 		)
 		(pin "2"
 			(uuid "2847b529-894d-456e-8d0c-ad12d0d5bcd2")
+		)
+		(pin "3"
+			(uuid "07d65541-49e2-4b6f-a1cb-317761607479")
+		)
+		(pin "4"
+			(uuid "fbbdcaa0-a5b6-4bc4-a18f-3cb4ff46f3a3")
 		)
 		(instances
 			(project "Minchu-eval"
@@ -12162,6 +12461,83 @@
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
 					(reference "C27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "minchu:GND")
+		(at 95.25 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e4000fda-d772-4775-a446-5fe01f6d42e2")
+		(property "Reference" "#PWR072"
+			(at 95.25 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 95.25 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 95.25 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 95.25 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea1aa402-8858-4d29-87c0-12878d560f1f")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)

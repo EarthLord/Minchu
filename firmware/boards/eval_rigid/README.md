@@ -20,10 +20,10 @@ cable, not by the BG27. The same cable's 3.3 V can power the board through SRC f
 | PB00 | LED2 | PRS async, EM2 | D3 cathode, low = on. |
 | PB01 | ACC_INT2 | EXTI1, EM4WU3 | ADXL366 INT2, push-pull. |
 | PB02 | SNS_STO | IADC0, EM2 | STO divider tap (÷2). |
-| PC00 | ACC_SPI.SCLK | USART0 CLK, EM1 | ADXL366 SPI, mode 0, 1–8 MHz. |
-| PC01 | ACC_SPI.MOSI | USART0 TX, EM1 | |
-| PC02 | ACC_SPI.MISO | USART0 RX, EM1 | |
-| PC03 | ACC_SPI.CS | USART0 CS, EM1 | Pulled up by R24, so the ADXL366 stays deselected while the pins float. |
+| PC00 | ACC_SPI.CS | USART0 CS, EM1 | ADXL366 SPI, mode 0, 1–8 MHz. Pulled up by R24, so the ADXL366 stays deselected while the pins float. |
+| PC01 | ACC_SPI.MISO | USART0 RX, EM1 | |
+| PC02 | ACC_SPI.MOSI | USART0 TX, EM1 | |
+| PC03 | ACC_SPI.SCLK | USART0 CLK, EM1 | |
 | PC04 | EN_SLEEP | GPIO out, held in EM2 | AEM10330 SLEEP control. Pulled up (SLEEP on); drive **low** while there is light and before LED or radio bursts. |
 | PC05 | ST_STO_RDY | GPIO in, EM4WU7 | AEM10330: storage above VCHRDY. |
 | PD00 | ST_STO_OVDIS / LFXO | GPIO in / LFXTAL_O | JP11 B–C (default): AEM10330 storage cut-off flag. A–C: crystal. |

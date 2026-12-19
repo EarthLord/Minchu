@@ -19,13 +19,14 @@ model is in `3D_models/`.
 
 | Footprint | Parts | Checked against | Notes |
 |---|---|---|---|
-| `QFN-40-1EP_5x5mm_P0.4mm_EP3.8x3.8mm` | AEM10330 | DS-AEM10330 v1.5, Fig. 23 | Matches: EP 3.80, pads 0.20 × 0.775 (datasheet 0.80). EP vias: 4 × Ø 0.3 drill / 0.5 pad (pin 41) where the 3 × 3 paste squares meet; paste unchanged (rounded corners clear the via pads). 3D model points to the UQFN-40 EP3.8 STEP (0.55 mm body; the part is 0.75 mm), since KiCad has no QFN-40 EP3.8 model. |
-| `QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm` | EFR32BG27 (QFN32) | BG27 datasheet rev 1.3, Table 7.2 | Close: EP 2.65 (Silabs land 2.80), pads 0.20 × 0.80 (0.22 × 0.76). EP vias: 5 × Ø 0.3 drill / 0.5 pad (pin 33) in a cross between the paste squares. Paste squares cut from 1.07 to 0.95 at 1.45 pitch to clear the via pads (≈ 48 % EP coverage, was 65 %). |
+| `QFN-40-1EP_5x5mm_P0.4mm_EP3.8x3.8mm` | AEM10330 | DS-AEM10330 v1.5, Fig. 23 | Matches: EP 3.80, pads 0.20 × 0.775 (datasheet 0.80). EP vias: 4 × Ø 0.15 drill / 0.35 pad (pin 41) where the 3 × 3 paste squares meet. Paste unchanged (≈ 62 % EP coverage; rounded corners clear the via pads by 0.1 mm). 3D model points to the UQFN-40 EP3.8 STEP (0.55 mm body; the part is 0.75 mm), since KiCad has no QFN-40 EP3.8 model. |
+| `QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm` | EFR32BG27 (QFN32) | BG27 datasheet rev 1.3, Table 7.2 | Close: EP 2.65 (Silabs land 2.80), pads 0.20 × 0.80 (0.22 × 0.76). EP vias: 5 × Ø 0.15 drill / 0.35 pad (pin 33) in a cross between the paste squares. Paste squares 1.025 at 1.375 pitch, edges touching the via pads (≈ 57 % EP coverage; stock was 1.07, 65 %). |
 | `MSOP-10_3x3mm_P0.5mm` | INA228 (DGS, VSSOP-10) | TI DGS0010A | JEDEC MO-187 BA; TI's land is 1.45 × 0.30, KiCad's 1.5 × 0.35. |
 | `SOT-353_SC-70-5` | OPA376 (DCK, OPA376AIDCKR) | TI DCK | Standard SC70-5. DCK pins differ from DBV: 1 +IN, 2 V−, 3 −IN, 4 OUT, 5 V+; the `OPA376` symbol is numbered for DCK. |
 | `SOT-23-5` | Unused (was OPA376 DBV) | TI DBV | Kept for reference. |
 | `SOT-23-6` | TPS22917 (DBV) | TI DBV | Standard. |
-| `JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal` | Qwiic connector | JST SH | Exact part. |
+| `JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical` | J1 Qwiic connector | JST SH | Used with the `Conn_01x04_MountingPin` symbol: the two `MP` tabs are on GND. |
+| `JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal` | Unused (was J1) | JST SH | Exact part. |
 | `PinHeader_2x05_P1.27mm_Vertical_SMD` | Mini Simplicity (FTSH-105-01-L-DV-K-P) | Generic 2 × 5, 1.27 mm SMD | KiCad has no Samtec FTSH footprint. Check pads against Samtec's FTSH-105 land pattern before ordering. |
 | `MountingHole_3.2mm_M3` | H1–H4 | — | Unplated, no annular ring. |
 | `C_0201_0603Metric`, `C_0402_1005Metric`, `C_0603_1608Metric` | Caps | Generic chip | 0201 for caps ≤ 1 µF on the mcu and accel sheets (earring size). |
@@ -34,8 +35,8 @@ model is in `3D_models/`.
 | `L_0402_1005Metric` | FB2, FB3 | Generic chip | |
 | `L_1008_2520Metric` | L1 (AEM10330 inductor) | Generic 1008 | Not the exact Murata land. Copper-pour keep-out under it on the board. |
 | `L_Murata_DFE201610P` | L4 (BG27 DC-DC, connected by JP10) | Murata DFE201610P | |
-| `Crystal_SMD_1612-4Pin_1.6x1.2mm_Xtal13` | Y1 (38.4 MHz HFXO, NDK NX1612SD) | KiCad `Crystal_SMD_WE_IQXC-26-4Pin_1.6x1.2mm` | **Modified:** pads renumbered so the crystal is on pads 1–2 (package pins 1 and 3) to match the 2-pin symbol; pads 3–4 (thermistor, cover) have no net. Pads 0.75 × 0.6 at 1.05 × 0.8 vs NDK 0.75 × 0.65 at 1.05 × 0.75: same outer extent, 0.2 mm gap instead of 0.1. |
-| `Crystal_SMD_2016-4Pin_2.0x1.6mm_Xtal13` | Unused (was Y1, TZ3398B) | KiCad 2016 4-pin | Same pad renumbering. |
+| `Crystal_SMD_WE_IQXC-26-4Pin_1.6x1.2mm` | Y1 (38.4 MHz HFXO, NDK NX1612SD) | NDK NX1612SD land pattern | Stock KiCad, unchanged. Pads 0.75 × 0.6 at 1.05 × 0.8 vs NDK 0.75 × 0.65 at 1.05 × 0.75: same outer extent, 0.2 mm gap instead of 0.1. Used with the `Crystal_GND24` symbol: pads 2 (cover) and 4 (thermistor) on GND. |
+| `Crystal_SMD_2016-4Pin_2.0x1.6mm_Xtal13` | Unused (was Y1, TZ3398B) | KiCad 2016 4-pin | Pads renumbered for the 2-pin `Crystal` symbol (crystal on pads 1–2). |
 | `Crystal_SMD_2012-2Pin_2.0x1.2mm` | Y2 (32.768 kHz LFXO) | KiCad 2012 2-pin | |
 | `ADXL366BCCZRL7` | ADXL366 (LGA-12) | Added by hand | Model `3D_models/ADXL366BCCZ-RL7.stp`. |
 | `KXOB121K04F` | Solar cell | Added by hand | Model is `3D_models/KXOB061K08F-TR.stp`, a different KXOB cell (stand-in). |
@@ -47,7 +48,7 @@ model is in `3D_models/`.
 | `SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm` | 3-pad jumpers defaulting to A–C | KiCad Jumper library | Pads 1–2 (A–C) bridged by a trace. |
 | `SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm` | 3-pad jumpers defaulting to B–C | KiCad Jumper library | KiCad has no pads 2–3 bridged version: solder B–C at assembly. |
 | `Potentiometer_Bourns_TC33X_Vertical` | LED trimmers (TC33X-2-501E) | Bourns TC33 | Exact part. |
-| `SW_SPDT_Shouhan_MSK12C02` | SPDT slide switches (MSK12C02) | Shou Han MSK12C02 | Exact part. |
+| `SW_SPDT_Shouhan_MSK12C02` | SPDT slide switches (MSK12C02) | Shou Han MSK12C02 | Exact part. **Modified:** the 4 frame legs (`SH`) are unnumbered, so they need no symbol pin; the frame floats. |
 | `TestPoint_Pad_D1.5mm` | Test points | — | 1.5 mm SMD pad, sized for a probe hook. |
 | `SW_DPDT_Hroparts_K3-2235S-L1` | SW2 (K3-2235S-L1, LCSC C188179) | LCSC PCB layout drawing | Drawn here, body and silk styled on KiCad's JS202011JCQN. Pads 1.2 × 1.95 at 2.5 mm pitch, rows 5.65 mm apart; pad 4 under pad 1. Locating holes 0.9 mm (measured, not dimensioned). 3D model `3D_models/SWS030-020V22SSA.stp` (compatible part). |
 | `CPH3225A`, `LED_QBLP655R-R03-S2897_D2mm_ReverseMount` | Supercaps, LEDs | Added by hand | Models in `3D_models/`. |
