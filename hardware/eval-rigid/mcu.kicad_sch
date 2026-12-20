@@ -3468,7 +3468,7 @@
 		)
 		(uuid "637b845f-f713-45da-812e-e4feb326e080")
 	)
-	(text "LFXO OPTION"
+	(text "LFXO + DEBUG PADS"
 		(exclude_from_sim no)
 		(at 198.12 127 0)
 		(effects
@@ -3503,9 +3503,9 @@
 		)
 		(uuid "848f1e26-48ac-46c8-96ea-7985a6ff9d75")
 	)
-	(text "• Default (LFRCO): JP11, JP12 on\n   B–C: PD00 = ST_STO_OVDIS,\n   PD01 = spare on TP11\n• LFXO: A–C on both; those two\n   signals give up their pins\n• Y2: CL 7 pF, no external caps\n   (on-chip tuning), ESR ≤ 100 kΩ"
+	(text "• Y2 always fitted on PD00/PD01\n• LFXO off (default, LFRCO): PD00,\n   PD01 are GPIO outputs for slow\n   debug signals; probe Y2's tabs\n• Edges couple ~1 pF pin to pin:\n   both pins outputs, no edge IRQ\n• No probe while LFXO runs\n• Y2: CL 7 pF, no external caps\n   (on-chip tuning), ESR ≤ 100 kΩ"
 		(exclude_from_sim no)
-		(at 243.84 129.54 0)
+		(at 223.52 129.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3536,7 +3536,7 @@
 		)
 		(uuid "d306221d-0d7c-4a7d-87e9-b83d72f051e8")
 	)
-	(text "• ST_LOAD isn't wired here: the\n   BG27 only runs with LOAD on\n• ST_STO_OVDIS is polled only: if\n   the AEM10330 cuts LOAD, the\n   BG27 is off anyway"
+	(text "• ST_LOAD isn't wired here: the\n   BG27 only runs with LOAD on\n• ST_STO_OVDIS: TP7 only. If the\n   AEM10330 cuts LOAD, the BG27\n   is off anyway"
 		(exclude_from_sim no)
 		(at 241.3 100.33 0)
 		(effects
@@ -3594,12 +3594,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6851b596-9f17-47bb-8985-ab9e47a42f76")
-	)
-	(junction
-		(at 88.9 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "75851e7e-632f-40fd-bbb8-d6cf09e5eb1f")
 	)
 	(junction
 		(at 205.74 53.34)
@@ -3665,6 +3659,26 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 134.62) (xy 213.36 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ceab0996-4a0a-4056-b28d-3a4c5f0587be")
+	)
+	(wire
+		(pts
+			(xy 203.2 149.86) (xy 213.36 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e502d632-e3ed-4d1e-88b2-2525a5728a21")
+	)
+	(wire
+		(pts
 			(xy 157.48 121.92) (xy 167.64 121.92)
 		)
 		(stroke
@@ -3672,16 +3686,6 @@
 			(type default)
 		)
 		(uuid "00c9dab1-73b8-4960-9d55-c80a8e227872")
-	)
-	(wire
-		(pts
-			(xy 213.36 138.43) (xy 213.36 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0754f429-7973-4af8-8725-359a26bdefed")
 	)
 	(wire
 		(pts
@@ -3795,16 +3799,6 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 134.62) (xy 226.06 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "213b19b6-a986-485e-816e-7fc619be96e4")
-	)
-	(wire
-		(pts
 			(xy 101.6 38.1) (xy 101.6 41.91)
 		)
 		(stroke
@@ -3872,16 +3866,6 @@
 			(type default)
 		)
 		(uuid "3ad80e86-6b05-42d8-b5b4-a8f9feb93ea9")
-	)
-	(wire
-		(pts
-			(xy 218.44 149.86) (xy 226.06 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ea80bcd-7215-4339-ae50-3665512a1b24")
 	)
 	(wire
 		(pts
@@ -4115,16 +4099,6 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 38.1) (xy 101.6 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "97715065-832c-45e6-b0b0-a803a787dca8")
-	)
-	(wire
-		(pts
 			(xy 121.92 87.63) (xy 119.38 87.63)
 		)
 		(stroke
@@ -4195,26 +4169,6 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 153.67) (xy 213.36 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6dc84a7-726d-4611-ab6b-d1e0fb1d8d8d")
-	)
-	(wire
-		(pts
-			(xy 208.28 134.62) (xy 203.2 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a78fefb9-dfa1-4279-97a6-546b75573c4d")
-	)
-	(wire
-		(pts
 			(xy 101.6 53.34) (xy 111.76 53.34)
 		)
 		(stroke
@@ -4242,16 +4196,6 @@
 			(type default)
 		)
 		(uuid "ac6774e6-7b09-4d43-93d2-5735c70118a8")
-	)
-	(wire
-		(pts
-			(xy 203.2 149.86) (xy 208.28 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac912172-080b-4139-97a5-9fd59863071d")
 	)
 	(wire
 		(pts
@@ -4375,7 +4319,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 38.1) (xy 88.9 38.1)
+			(xy 78.74 38.1) (xy 101.6 38.1)
 		)
 		(stroke
 			(width 0)
@@ -7526,7 +7470,7 @@
 				)
 				(uuid "285eff3b-6bee-4571-83e3-49007008370a")
 			)
-			(table_cell "ST_STO_OVDIS / LFXO"
+			(table_cell "LFXO / debug (Y2 tab)"
 				(exclude_from_sim no)
 				(at 114.3 187.96 0)
 				(size 27.94 3.81)
@@ -7543,7 +7487,7 @@
 				)
 				(uuid "274dc264-29be-4b17-b4e7-ec745cc8fa4a")
 			)
-			(table_cell "GPIO in / LFXTAL_O"
+			(table_cell "LFXTAL_O / GPIO out"
 				(exclude_from_sim no)
 				(at 142.24 187.96 0)
 				(size 33.02 3.81)
@@ -7577,7 +7521,7 @@
 				)
 				(uuid "8f482772-c2a5-42df-b1d7-2efa4fd24cfd")
 			)
-			(table_cell "spare (TP11) / LFXO"
+			(table_cell "LFXO / debug (Y2 tab)"
 				(exclude_from_sim no)
 				(at 114.3 191.77 0)
 				(size 27.94 3.81)
@@ -7594,7 +7538,7 @@
 				)
 				(uuid "0a0d0212-33cc-463b-ab87-afc1f2e67a15")
 			)
-			(table_cell "GPIO / LFXTAL_I"
+			(table_cell "LFXTAL_I / GPIO out"
 				(exclude_from_sim no)
 				(at 142.24 191.77 0)
 				(size 33.02 3.81)
@@ -7754,7 +7698,7 @@
 		(uuid "5411cc2f-4887-42fd-a415-3f03fc30008a")
 	)
 	(label "PD00"
-		(at 213.36 140.97 0)
+		(at 213.36 134.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7824,7 +7768,7 @@
 		(uuid "a8c70d12-5086-4060-90dc-1f26b8ba12c1")
 	)
 	(label "PD01"
-		(at 213.36 156.21 0)
+		(at 213.36 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7902,17 +7846,6 @@
 			(justify left bottom)
 		)
 		(uuid "f03c2d11-a8a9-4240-b9d3-38059e87ae64")
-	)
-	(hierarchical_label "ST_STO_OVDIS"
-		(shape input)
-		(at 226.06 134.62 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1558d431-8d96-418f-aa87-7d8c2ea370ee")
 	)
 	(hierarchical_label "ST_STO_RDY"
 		(shape input)
@@ -10139,121 +10072,6 @@
 		)
 	)
 	(symbol
-		(lib_id "minchu:SolderJumper_3_Open")
-		(at 213.36 149.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "65431caf-38d8-4d2f-af38-9d0b6dc55c5c")
-		(property "Reference" "JP12"
-			(at 213.36 145.415 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "B–C"
-			(at 213.36 147.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "minchu:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 213.36 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 213.36 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "3-pad solder jumper"
-			(at 213.36 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" "A–C: LFXO crystal; B–C: GPIO function (default)"
-			(at 213.36 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC_PN" ""
-			(at 213.36 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" ""
-			(at 213.36 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "81ba28f0-e45d-482c-a8af-86a60be27cd0")
-		)
-		(pin "2"
-			(uuid "1f8b569e-8e94-43cb-bf4b-be5ccf74014e")
-		)
-		(pin "3"
-			(uuid "a0b365b1-5133-4db9-adb8-7818c710466f")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
-					(reference "JP12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "minchu:C")
 		(at 111.76 57.15 0)
 		(unit 1)
@@ -10554,7 +10372,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "minchu:Crystal_SMD_2012-2Pin_2.0x1.2mm"
+		(property "Footprint" "minchu:Crystal_SMD_2012-2Pin_2.0x1.2mm_ProbeTabs"
 			(at 203.2 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -10587,7 +10405,7 @@
 				)
 			)
 		)
-		(property "Function" "32.768 kHz, CL 7 pF, ESR ≤ 100 kΩ"
+		(property "Function" "LFXO 32.768 kHz, CL 7 pF, ESR ≤ 100 kΩ; probe tabs = PD00/PD01 debug pads with LFXO off"
 			(at 203.2 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -10630,120 +10448,6 @@
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
 					(reference "Y2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "minchu:C")
-		(at 88.9 41.91 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7dc85ea6-767d-4968-9428-b78828e300bf")
-		(property "Reference" "C32"
-			(at 91.44 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 91.44 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "minchu:C_0201_0603Metric"
-			(at 88.9 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100nF 16V X5R ±10% 0201 MLCC"
-			(at 88.9 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" "IOVDD"
-			(at 88.9 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC_PN" "C307380"
-			(at 88.9 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" "CL03A104KO3NNNC"
-			(at 88.9 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0e4ef67a-6727-4a98-87bf-ed72d0332ca1")
-		)
-		(pin "2"
-			(uuid "6693e5db-eaa8-42c4-80e4-844d4840386b")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
-					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -11596,194 +11300,6 @@
 	)
 	(symbol
 		(lib_id "minchu:GND")
-		(at 88.9 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ac6a1f38-6897-4ab5-961f-2e58856c0550")
-		(property "Reference" "#PWR051"
-			(at 88.9 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 88.9 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 88.9 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 88.9 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "498359d5-02e6-4233-87eb-ec9132a70587")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
-					(reference "#PWR051")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "minchu:TestPoint")
-		(at 226.06 149.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "aebc5771-69dc-48da-911c-986b87434801")
-		(property "Reference" "TP11"
-			(at 228.6 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "PD01"
-			(at 228.6 146.558 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "minchu:TestPoint_Pad_D1.5mm"
-			(at 226.06 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Test point"
-			(at 226.06 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" "test point"
-			(at 226.06 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC_PN" ""
-			(at 226.06 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" ""
-			(at 226.06 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4177e36f-c379-4935-a396-c66e57ba6804")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
-					(reference "TP11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "minchu:GND")
 		(at 66.04 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -11854,121 +11370,6 @@
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
 					(reference "#PWR047")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "minchu:SolderJumper_3_Open")
-		(at 213.36 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bda6b393-d0f7-4a7d-85c4-a48af0347758")
-		(property "Reference" "JP11"
-			(at 213.36 130.175 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "B–C"
-			(at 213.36 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "minchu:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 213.36 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 213.36 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "3-pad solder jumper"
-			(at 213.36 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" "A–C: LFXO crystal; B–C: GPIO function (default)"
-			(at 213.36 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC_PN" ""
-			(at 213.36 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" ""
-			(at 213.36 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "adb9910a-acf4-4ab0-bdac-dfe0bf005476")
-		)
-		(pin "2"
-			(uuid "4212b35c-a5f0-4d9b-88a3-6bc7203263cf")
-		)
-		(pin "3"
-			(uuid "34696c31-4b8e-4f7f-ae6e-c293a707479b")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
-					(reference "JP11")
 					(unit 1)
 				)
 			)

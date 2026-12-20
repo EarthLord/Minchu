@@ -35,8 +35,7 @@ refer to it).
 | AEM10330 custom-mode resistors R9–R12 (fitted, behind open jumpers JP2–JP5), and STO_CFG[1] on an SPDT slide switch | Preset 2.95 V (STO_CFG = L H L H) vs. custom thresholds (L H H H, e.g. 3.2 V) | item 3. STO_CFG[1] is the only bit that differs. |
 | AEM10330 LOAD_CFG[1:0] on a DPDT slide switch | 1.79 V (H L) vs. 2.5 V (L H) rail | item 3, ADR-0004. Both bits change. Straps are re-read every 1.3 s. |
 | BG27 DC-DC: JP9 (bridged, DVDD–VREGVDD link) vs. JP10 (open, 2u2 buck inductor L4 to DVDD); both parts fitted | DC-DC off vs. on | item 5, ADR-0004. Never JP9 and JP10 closed with the DC-DC on. |
-| 32.768 kHz crystal on PD00/PD01 via solder jumpers JP11/JP12 (default: GPIO functions) | LFXO vs. LFRCO timing and EM2 current | item 5. With the crystal, ST_STO_OVDIS and the spare GPIO lose their pins. |
-| PD01 on a test point (TP11) | (test utility) Spare GPIO for bench signals | item 5 |
+| 32.768 kHz crystal (Y2) always on PD00/PD01 | LFXO vs. LFRCO timing and EM2 current | item 5. With the LFXO off, PD00/PD01 are slow debug outputs probed at Y2's tabs. |
 | 11 supercaps: 1 direct + 10 on DIP switches | Cap count for 2 h runtime and refill time | item 2 |
 | 10 Ω drain resistor across the bank, jumper-enabled | (test utility) | item 2. 1206 or larger, pulse-rated. |
 | Bulk MLCC on the STO pin, 47 µF | Whether it's needed, and whether 47 µF keeps STO clear of VOVDIS in the dark | item 2 |
@@ -143,8 +142,6 @@ on the silkscreen. Slide-switch positions name the pins the slider connects.
 | JP8 | sensing | 3-pad solder, A–C bridged | A–C: high-value divider on SNS_STO | B–C: switched divider (SNS_EN) | As JP7. |
 | JP9 | mcu | 2-pad solder, bridged | Closed: DVDD on 1V79, DC-DC off | Cut: for the DC-DC option | Never closed together with JP10 when the DC-DC is on. |
 | JP10 | mcu | 2-pad solder, open | Open | Closed: L4 → DVDD, DC-DC on (2.5 V option) | Needs JP9 cut, SW2 at 2.5 V and firmware enabling the DC-DC. |
-| JP11 | mcu | 3-pad solder, open | B–C: PD00 = ST_STO_OVDIS | A–C: PD00 = LFXO (Y2) | **Solder B–C at assembly:** KiCad has no 3-pad footprint with pads 2–3 bridged. |
-| JP12 | mcu | 3-pad solder, open | B–C: PD01 = spare on TP11 | A–C: PD01 = LFXO (Y2) | As JP11. Move both together. |
 | JP13–JP15 | leds | 2-pin header | Fitted: 0R series, as on the earring | Open: RV1–RV3 in series | |
 | RV1–RV3 | leds | 500R trimmer | Bypassed by JP13–JP15 | 0–500 Ω in series with D1–D3 | For a current limit if the rail goes to 2.5 V (≈ 220 Ω). |
 

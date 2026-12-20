@@ -174,8 +174,8 @@ Firmware-relevant rules from these notes are collected in
      rail, so it stays on a test point; ST_STO_RDY and ST_STO_OVDIS cover the same thresholds.
      **Eval board:** test points on every AEM10330 output (status pins, SRC, STO, LOAD). ST_LOAD
      goes only to its test point, since the BG27 runs only while LOAD is on. ST_STO_OVDIS adds
-     little either: once the AEM10330 cuts LOAD the BG27 is off anyway, so it is polled only and
-     shares its pin with the LFXO option.
+     little either: once the AEM10330 cuts LOAD the BG27 is off anyway, so it is on its test point
+     (TP7) only and its pin went to the LFXO crystal.
    - **Sensing for the BLE / charge-level feature**:
      - Supercap level: VSTO → high-value divider (≥ 10 MΩ total, ratio so 2.95 V reads < 1.7 V) →
        IADC pin, with ~100 nF at the ADC node. Leakage ≈ 0.15 µA.
@@ -259,7 +259,8 @@ Firmware-relevant rules from these notes are collected in
      - VREGVDD/DVDD: 10 µF + 0.1 µF.
      - DECOUPLE: 1 µF (X7R/X8L, ≤ 2.75 µF incl. tolerance), + optional 0.1 µF.
      - AVDD: 1 µF + 10 nF.
-     - IOVDD: 1 µF + 0.1 µF.
+     - IOVDD: 1 µF only. AN0002.2 also lists 0.1 µF; dropped, since in 0201 it has about the
+       same ESL as the 1 µF (as for RFVDD/PAVDD below). Keep the 1 µF right at pin 30.
      - RFVDD and PAVDD: each ferrite + 1.0 µF + 120 pF. AN0002.2 also lists 100 nF on each;
        dropped to save space near the RF match.
 
@@ -296,11 +297,21 @@ Firmware-relevant rules from these notes are collected in
      - **No LFXO** on the earring. Low-frequency timing comes from the LFRCO. Its precision mode
        (±500 ppm, recalibrated from the HFXO) is used when BLE is active; plain LFRCO or ULFRCO
        otherwise. PD00/PD01 are freed for GPIO.
-     - **Eval board:** an optional 32.768 kHz crystal (CL 7 pF, ESR ≤ 100 kΩ; LFXO GAIN 1, no
-       external caps since the tuning caps are on-chip) shares PD00/PD01 with ST_STO_OVDIS and a
-       spare test-point GPIO through two 3-pad solder jumpers (B–C, the GPIO functions, by
-       default). Both are expendable, so the crystal costs nothing else. This compares LFXO and
+     - **Eval board:** a 32.768 kHz crystal (Y2; CL 7 pF, ESR ≤ 100 kΩ; LFXO GAIN 1, no external
+       caps since the tuning caps are on-chip) is always on PD00/PD01. This compares LFXO and
        LFRCO timing and current.
+
+       | LFXO | PD00 / PD01 |
+       |---|---|
+       | On | Crystal; don't probe (~10 pF probe stops it) |
+       | Off (default) | Push-pull GPIO outputs for slow debug signals, probed at Y2's tabs |
+
+       - The footprint adds a 0.8 mm tab above pad 1 and below pad 2 (Cu + mask opening, no
+         paste), each on a short 6 mil neck under the mask, so solder stays on the crystal pads.
+       - At a few Hz the crystal is ≈ 1 pF between the pins. An edge on one pin couples a short
+         spike into the other: keep both as outputs, and no edge interrupt on either.
+       - Port D pins hold their state in EM2 but only toggle while awake.
+       - Keep the tabs clean: flux residue leaks at the LFXO's high impedance.
    - Expected current at 1.8 V, DC-DC off:
      - EM2: ≈ 2.2 µA (full RAM, RTC on LFRCO).
      - EM4: ≈ 0.14 µA.
@@ -339,7 +350,7 @@ Firmware-relevant rules from these notes are collected in
        Order PC00 CS, PC01 MISO, PC02 MOSI, PC03 SCLK matches the ADXL366 pads as placed, so the
        four tracks don't cross. USART0 can route to any port C pin.
      - PC04 EN_SLEEP (output state held in EM2); PC05 ST_STO_RDY (EM4WU7, optional EM4 wake).
-     - PD00 ST_STO_OVDIS (polled), PD01 spare on a test point, or the LFXO crystal (see Clocks).
+     - PD00/PD01: LFXO crystal, or slow debug outputs probed at its tabs with the LFXO off (see Clocks).
      - **Earring:** same scheme; LEDs on PA00, PA04, PA06, PB00, PB02 (+ PA03 if SWV is dropped).
 
 6. **LEDs: QT Brightek QBLP655R-R03-S2897**, eval board 3, earring quantity TBD (`QBLP655R-R03-S2897.pdf`)

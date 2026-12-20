@@ -37,7 +37,8 @@ model is in `3D_models/`.
 | `L_Murata_DFE201610P` | L4 (BG27 DC-DC, connected by JP10) | Murata DFE201610P | |
 | `Crystal_SMD_WE_IQXC-26-4Pin_1.6x1.2mm` | Y1 (38.4 MHz HFXO, NDK NX1612SD) | NDK NX1612SD land pattern | Stock KiCad, unchanged. Pads 0.75 × 0.6 at 1.05 × 0.8 vs NDK 0.75 × 0.65 at 1.05 × 0.75: same outer extent, 0.2 mm gap instead of 0.1. Used with the `Crystal_GND24` symbol: pads 2 (cover) and 4 (thermistor) on GND. |
 | `Crystal_SMD_2016-4Pin_2.0x1.6mm_Xtal13` | Unused (was Y1, TZ3398B) | KiCad 2016 4-pin | Pads renumbered for the 2-pin `Crystal` symbol (crystal on pads 1–2). |
-| `Crystal_SMD_2012-2Pin_2.0x1.2mm` | Y2 (32.768 kHz LFXO) | KiCad 2012 2-pin | |
+| `Crystal_SMD_2012-2Pin_2.0x1.2mm_ProbeTabs` | Y2 (32.768 kHz LFXO) | KiCad 2012 2-pin | **Modified:** a Ø 0.8 mm probe tab above pad 1 and below pad 2 (Cu + mask, no paste), each joined by a 0.35 mm long, 6 mil (0.1524 mm) mask-covered neck. Stock pads and paste unchanged; silk trimmed clear of the tabs; courtyard is a polygon hugging the crystal and the two tabs. |
+| `Crystal_SMD_2012-2Pin_2.0x1.2mm` | Unused (was Y2) | KiCad 2012 2-pin | |
 | `ADXL366BCCZRL7` | ADXL366 (LGA-12) | Added by hand | Model `3D_models/ADXL366BCCZ-RL7.stp`. |
 | `KXOB121K04F` | Solar cell | Added by hand | Model is `3D_models/KXOB061K08F-TR.stp`, a different KXOB cell (stand-in). |
 | `SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm`, `SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm` | JP9, JP10 (BG27 DC-DC select) | KiCad Jumper library | Excluded from BOM and position files. The bridged one has a trace between the pads; cut it to open. |

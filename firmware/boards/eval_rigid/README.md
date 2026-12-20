@@ -26,15 +26,15 @@ cable, not by the BG27. The same cable's 3.3 V can power the board through SRC f
 | PC03 | ACC_SPI.SCLK | USART0 CLK, EM1 | |
 | PC04 | EN_SLEEP | GPIO out, held in EM2 | AEM10330 SLEEP control. Pulled up (SLEEP on); drive **low** while there is light and before LED or radio bursts. |
 | PC05 | ST_STO_RDY | GPIO in, EM4WU7 | AEM10330: storage above VCHRDY. |
-| PD00 | ST_STO_OVDIS / LFXO | GPIO in / LFXTAL_O | JP11 B–C (default): AEM10330 storage cut-off flag. A–C: crystal. |
-| PD01 | spare / LFXO | GPIO / LFXTAL_I | JP12 B–C (default): spare on TP11. A–C: crystal. |
+| PD00 | LFXO / debug | LFXTAL_O / GPIO out | Y2 always fitted. LFXO off: slow debug output, probed at Y2's pad-2 tab. Keep both PD pins as push-pull outputs (edges couple ~1 pF through Y2); no edge interrupts here. |
+| PD01 | LFXO / debug | LFXTAL_I / GPIO out | As PD00; probed at Y2's pad-1 tab. |
 
 ## Clocks and power
 
 | Item | Default | Option |
 |---|---|---|
 | HFXO | 38M4 crystal (Y1, NDK NX1612SD), ±50 ppm, CL 8 pF: set CTUNE for 8 pF, on-chip tuning caps | — |
-| Low-frequency clock | LFRCO (precision mode when BLE runs) | LFXO: 32k768 (Y2), CL 7 pF, GAIN 1, after moving JP11/JP12 to A–C |
+| Low-frequency clock | LFRCO (precision mode when BLE runs) | LFXO: 32k768 (Y2), CL 7 pF, GAIN 1 |
 | DC-DC | **Off**: DVDD tied to VREGVDD by JP9, all supplies on 1V79 | On: only with JP9 cut, JP10 closed and SW2 at 2.5 V. Never enable it otherwise |
 | Supply | 1V79 from the AEM10330 (1.64–1.82 V); BG27 minimum 1.71 V | 2.50 V via SW2 |
 
@@ -50,4 +50,4 @@ cable, not by the BG27. The same cable's 3.3 V can power the board through SRC f
 - **IADC:** internal 1.21 V reference with analog gain 0.5, so 2.42 V full scale. The taps stay
   below AVDD (1V79).
 - **Status pins:** ST_LOAD is on a test point only (the BG27 runs only while LOAD is on).
-  ST_STO_OVDIS is lost when JP11 is moved to the crystal.
+  ST_STO_OVDIS is on TP7 only (no GPIO).

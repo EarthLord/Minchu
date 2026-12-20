@@ -4,6 +4,14 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-20: IOVDD decoupling trimmed to C31 1u: the 100n C32 is removed from the MCU sheet
+  (PCB to follow via Update PCB from Schematic).
+
+- 2026-12-20: Y2 (32.768 kHz) always on PD00/PD01: solder jumpers JP11, JP12 and test point TP11
+  removed. With the LFXO off, PD00/PD01 are slow debug outputs probed at new tabs (above pad 1,
+  below pad 2, 6 mil necks) on Y2's footprint (`Crystal_SMD_2012-2Pin_2.0x1.2mm_ProbeTabs`). ST_STO_OVDIS no longer reaches the
+  BG27 (TP7 only); its sheet pins and hierarchical labels are removed.
+
 - 2026-12-19: QFN EP vias shrunk to Ø 0.15 drill / 0.35 pad (QFN-32 BG27 and QFN-40 AEM10330,
   library and PCB). QFN-32 paste squares grown back to 1.025 mm (≈ 57 % EP coverage, was 48 %);
   its four edge vias move to ±0.6875 to stay centred in the gaps. QFN-40 paste unchanged (≈ 62 %).

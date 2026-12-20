@@ -2470,7 +2470,7 @@
 		)
 		(uuid "213e585f-d596-42cd-ae88-763aa22f6065")
 	)
-	(text "ST_STO swings to VSTO (up to 2.95 V), above\nthe BG27's I/O rail: test point only. ST_STO_RDY\nand ST_STO_OVDIS carry the same thresholds.\nST_LOAD: test point only; the BG27 runs only\nwhile LOAD is on."
+	(text "ST_STO swings to VSTO (up to 2.95 V), above\nthe BG27's I/O rail: test point only. ST_STO_RDY\n(to the BG27) carries the same thresholds;\nST_STO_OVDIS: test point only.\nST_LOAD: test point only; the BG27 runs only\nwhile LOAD is on."
 		(exclude_from_sim no)
 		(at 233.68 142.24 0)
 		(effects
@@ -2761,12 +2761,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d0dae19c-f7f7-4339-89f5-db767f021bc5")
-	)
-	(junction
-		(at 215.9 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dc0ef4f6-c21d-45bf-afea-83f08448c35c")
 	)
 	(junction
 		(at 55.88 137.16)
@@ -3391,16 +3385,6 @@
 			(type default)
 		)
 		(uuid "93ff9720-dd99-4610-9e3e-14ef03c585a6")
-	)
-	(wire
-		(pts
-			(xy 215.9 154.94) (xy 231.14 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9424ce0f-6213-4bd0-82ac-e944e9e93e9d")
 	)
 	(wire
 		(pts
@@ -20155,17 +20139,6 @@
 			(justify left)
 		)
 		(uuid "4074caca-1b6c-49d1-839b-26ea6f5c516c")
-	)
-	(hierarchical_label "ST_STO_OVDIS"
-		(shape output)
-		(at 231.14 154.94 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4f622eca-e5cb-4653-8bf0-6b85c7b221c6")
 	)
 	(hierarchical_label "STO"
 		(shape bidirectional)
