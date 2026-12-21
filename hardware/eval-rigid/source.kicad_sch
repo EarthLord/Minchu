@@ -14659,7 +14659,7 @@
 				)
 			)
 		)
-		(property "Footprint" "minchu:SW_SPDT_Shouhan_MSK12C02"
+		(property "Footprint" "minchu:SW_SPDT_Wurth_WS-SLSU_450404015514"
 			(at 180.34 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -14681,7 +14681,7 @@
 				)
 			)
 		)
-		(property "Description" "SPDT slide switch, right angle, SMD"
+		(property "Description" "SPDT slide switch, right angle, SMD, non-shorting (break-before-make), 300 mA 5 V, 6.7 x 2.7 mm (Würth WS-SLSU)"
 			(at 180.34 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -14703,7 +14703,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C431540"
+		(property "JLC_PN" "C5446870"
 			(at 180.34 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -14714,7 +14714,7 @@
 				)
 			)
 		)
-		(property "PN" "MSK12C02"
+		(property "PN" "450404015514"
 			(at 180.34 91.44 0)
 			(hide yes)
 			(show_name no)

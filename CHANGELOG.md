@@ -4,6 +4,23 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-21: All SPDT slide switches (SW1, SW3, new SW5) changed from Shou Han MSK12C02 to
+  Würth 450404015514 (WS-SLSU: 300 mA 5 V, non-shorting/break-before-make, was 50 mA). New
+  footprint `SW_SPDT_Wurth_WS-SLSU_450404015514` on Würth's land pattern, same pin positions as
+  the MSK one. PCB: Update PCB from Schematic with footprint update.
+
+- 2026-12-21: Optional LED boost on the eval board. New `boost` sheet: U10 TPS612994YBHR (100 mA
+  input limit, 2.0 V set by R25 294k), L4 1 µH DFE201610E, C48/C49 22 µF, TP21 on VBOOST, and
+  JP16 (2-pin header) as its 1V79 input, current-measurement point and on/off. On the leds sheet
+  SW5 (MSK12C02) picks the LED anode rail VLED: 1V79 through JP11 (default) or VBOOST. New
+  library symbol `TPS61299_YBH` and footprint `Texas_DSBGA-6_0.88x1.268mm_Layout2x3_P0.4mm`.
+  PCB: run Update PCB from Schematic.
+
+- 2026-12-21: BG27 DC-DC not used on the eval board either: JP9/JP10 (DC-DC select), L4 and C38
+  removed; DVDD wired to VREGVDD, VREGSW no-connect. 1V79 now enters the mcu, accel and leds
+  sheets as `1V79_IN` through new 2.54 mm 2-pin jumpers JP9, JP10, JP11 on those sheets (shunts
+  fitted), for per-block current measurement or running without the LEDs. PCB: run Update PCB from Schematic.
+
 - 2026-12-20: IOVDD decoupling trimmed to C31 1u: the 100n C32 is removed from the MCU sheet
   (PCB to follow via Update PCB from Schematic).
 

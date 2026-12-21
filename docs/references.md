@@ -18,6 +18,7 @@ Always check the vendor site for the latest revision.
 | QBLP655R-R03-S2897 LED | QT Brightek | [PDF](https://www.qt-brightek.com/datasheet/QBLP655R-R03-S2897.pdf) | `QBLP655R-R03-S2897.pdf` |
 | INA228 power monitor | Texas Instruments | [PDF](https://www.ti.com/lit/ds/symlink/ina228.pdf) | `ina228.pdf` |
 | TPS22917 load switch | Texas Instruments | [PDF](https://www.ti.com/lit/ds/symlink/tps22917.pdf) | `tps22917.pdf` |
+| TPS61299 / TPS612994 boost converter (U10, eval LED boost) | Texas Instruments | [PDF](https://www.ti.com/lit/ds/symlink/tps61299.pdf) | `tps61299.pdf` |
 | OPA376 op-amp (VBUS buffers) | Texas Instruments | [PDF](https://www.ti.com/lit/ds/symlink/opa376.pdf) | — |
 | ANT2012LL13R2400A 2.4 GHz chip antenna | Pulse / Yageo | [PDF](https://www.farnell.com/datasheets/3760943.pdf) | `ANT2012LL13R2400A.pdf` |
 
@@ -25,7 +26,7 @@ Always check the vendor site for the latest revision.
 
 | Part / document | Vendor | Datasheet | Local file |
 |---|---|---|---|
-| MSK12C02 SPDT slide switch (SW1, SW3) | Shou Han | [PDF](https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_SHOU-HAN-MSK12C02_C431540.pdf) | — |
+| 450404015514 WS-SLSU SPDT slide switch (SW1, SW3, SW5) | Würth Elektronik | [PDF](https://www.we-online.com/components/products/datasheet/450404015514.pdf) | `450404015514.pdf` |
 | K3-2235S-L1 DPDT slide switch (SW2) | Korean Hroparts | [LCSC C188179](https://www.lcsc.com/product-detail/C188179.html) | — |
 | DSHP10TS 10-way DIP switch (SW4) | KingTek | [PDF](http://www.kingtek.net.cn/pic/201601201417455112.pdf) | — |
 | TC33X trimmer (RV1–RV3) | Bourns | [PDF](https://www.bourns.com/pdfs/TC33.pdf) | — |

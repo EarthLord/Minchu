@@ -34,22 +34,24 @@ model is in `3D_models/`.
 | `L_0201_0603Metric` | L3, L2 (RF match) | Generic chip | Murata LQP03HQ, 0201 (earring size). |
 | `L_0402_1005Metric` | FB2, FB3 | Generic chip | |
 | `L_1008_2520Metric` | L1 (AEM10330 inductor) | Generic 1008 | Not the exact Murata land. Copper-pour keep-out under it on the board. |
-| `L_Murata_DFE201610P` | L4 (BG27 DC-DC, connected by JP10) | Murata DFE201610P | |
+| `L_Murata_DFE201610P` | L4 (boost inductor, DFE201610E-1R0M=P2) | Murata DFE201610P | Same 2.0 × 1.6 mm land as the DFE201610E. |
+| `Texas_DSBGA-6_0.88x1.268mm_Layout2x3_P0.4mm` | U10 (TPS612994YBHR, YBH) | TI YBH0006-C03, TPS61299 datasheet rev G | **Modified** copy of KiCad's `Texas_DSBGA-6_0.855x1.255mm_Layout2x3_P0.4mm_LevelB`: pads Ø 0.2 NSMD with 0.05 mask margin (was Ø 0.23), paste 0.21 mm squares (was 0.15), courtyard ±0.8 × ±1.0 (was ±1.43 × ±1.63), fab outline to the 0.88 × 1.268 body. 3D model is the stock `WLCSP-6_1.46x1.1mm_Layout3x2_P0.4mm`, turned 90° (larger stand-in). |
 | `Crystal_SMD_WE_IQXC-26-4Pin_1.6x1.2mm` | Y1 (38.4 MHz HFXO, NDK NX1612SD) | NDK NX1612SD land pattern | Stock KiCad, unchanged. Pads 0.75 × 0.6 at 1.05 × 0.8 vs NDK 0.75 × 0.65 at 1.05 × 0.75: same outer extent, 0.2 mm gap instead of 0.1. Used with the `Crystal_GND24` symbol: pads 2 (cover) and 4 (thermistor) on GND. |
 | `Crystal_SMD_2016-4Pin_2.0x1.6mm_Xtal13` | Unused (was Y1, TZ3398B) | KiCad 2016 4-pin | Pads renumbered for the 2-pin `Crystal` symbol (crystal on pads 1–2). |
 | `Crystal_SMD_2012-2Pin_2.0x1.2mm_ProbeTabs` | Y2 (32.768 kHz LFXO) | KiCad 2012 2-pin | **Modified:** a Ø 0.8 mm probe tab above pad 1 and below pad 2 (Cu + mask, no paste), each joined by a 0.35 mm long, 6 mil (0.1524 mm) mask-covered neck. Stock pads and paste unchanged; silk trimmed clear of the tabs; courtyard is a polygon hugging the crystal and the two tabs. |
 | `Crystal_SMD_2012-2Pin_2.0x1.2mm` | Unused (was Y2) | KiCad 2012 2-pin | |
 | `ADXL366BCCZRL7` | ADXL366 (LGA-12) | Added by hand | Model `3D_models/ADXL366BCCZ-RL7.stp`. |
 | `KXOB121K04F` | Solar cell | Added by hand | Model is `3D_models/KXOB061K08F-TR.stp`, a different KXOB cell (stand-in). |
-| `SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm`, `SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm` | JP9, JP10 (BG27 DC-DC select) | KiCad Jumper library | Excluded from BOM and position files. The bridged one has a trace between the pads; cut it to open. |
+| `SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm`, `SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm` | JP2–JP5 use the open one; the bridged one is unused (was JP9) | KiCad Jumper library | Excluded from BOM and position files. The bridged one has a trace between the pads; cut it to open. |
 | `R_0805_2012Metric`, `R_1206_3216Metric` | 14 Ω Qwiic source resistor (0805), 10 Ω bank resistor (1206) | Generic chip | |
 | `L_0603_1608Metric` | FB1 ferrite bead (0603) | Generic chip | KiCad has no separate ferrite footprint. |
 | `Fiducial_1mm_Mask2mm` | FID1–FID3 | — | |
-| `PinHeader_1x02_P2.54mm_Vertical` | 2-pin header jumpers (PZ254V-11-02P) | Generic 1 × 2, 2.54 mm | |
+| `PinHeader_1x02_P2.54mm_Vertical` | 2-pin header jumpers (PZ254V-11-02P): JP1, JP6, JP9–JP11, JP13–JP16 | Generic 1 × 2, 2.54 mm | |
 | `SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm` | 3-pad jumpers defaulting to A–C | KiCad Jumper library | Pads 1–2 (A–C) bridged by a trace. |
-| `SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm` | 3-pad jumpers defaulting to B–C | KiCad Jumper library | KiCad has no pads 2–3 bridged version: solder B–C at assembly. |
+| `SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm` | Unused (was JP11, JP12 for the LFXO) | KiCad Jumper library | KiCad has no pads 2–3 bridged version: solder B–C at assembly. |
 | `Potentiometer_Bourns_TC33X_Vertical` | LED trimmers (TC33X-2-501E) | Bourns TC33 | Exact part. |
-| `SW_SPDT_Shouhan_MSK12C02` | SPDT slide switches (MSK12C02) | Shou Han MSK12C02 | Exact part. **Modified:** the 4 frame legs (`SH`) are unnumbered, so they need no symbol pin; the frame floats. |
+| `SW_SPDT_Wurth_WS-SLSU_450404015514` | SW1, SW3, SW5 (Würth 450404015514) | Würth datasheet rev 002.000, recommended land pattern | Copy of `SW_SPDT_Shouhan_MSK12C02` (same pin positions: pin 2 0.75 mm off-centre toward pin 3, pegs at ±1.5). Changed to Würth's land: signal pads 0.7 × 1.1 at y −2.05 (outer edge 2.6 from the pegs), frame tabs 1.0 × 0.8 at ±3.75, ±1.15, peg holes Ø 0.9. Frame tabs unnumbered; the frame floats. The MSK12C02 also fits. 3D model is the MSK stand-in. |
+| `SW_SPDT_Shouhan_MSK12C02` | Unused (was SW1, SW3) | Shou Han MSK12C02 | **Modified:** the 4 frame legs (`SH`) are unnumbered, so they need no symbol pin; the frame floats. |
 | `TestPoint_Pad_D1.5mm` | Test points | — | 1.5 mm SMD pad, sized for a probe hook. |
 | `SW_DPDT_Hroparts_K3-2235S-L1` | SW2 (K3-2235S-L1, LCSC C188179) | LCSC PCB layout drawing | Drawn here, body and silk styled on KiCad's JS202011JCQN. Pads 1.2 × 1.95 at 2.5 mm pitch, rows 5.65 mm apart; pad 4 under pad 1. Locating holes 0.9 mm (measured, not dimensioned). 3D model `3D_models/SWS030-020V22SSA.stp` (compatible part). |
 | `CPH3225A`, `LED_QBLP655R-R03-S2897_D2mm_ReverseMount` | Supercaps, LEDs | Added by hand | Models in `3D_models/`. |
@@ -58,6 +60,9 @@ model is in `3D_models/`.
 
 Symbols `SolderJumper_2_Bridged` and `SolderJumper_2_Open` are KiCad's Jumper-library symbols, redrawn
 with the same line style as `SolderJumper_3_Open`.
+
+Symbol `TPS61299_YBH` is a copy of `TPS22917` with the box widened and pins redrawn for the YBH
+balls (A1 VIN, B1 SW, C1 EN, A2 GND, B2 VOUT, C2 VSEL); it fits every TPS61299x YBH version.
 
 Symbol `Antenna_Shield` is KiCad's Device-library symbol (pin 1 antenna, pin 2 shield/GND), redrawn
 in this library's format; AE1 uses it mirrored so pin 2 sits away from the feed trace.

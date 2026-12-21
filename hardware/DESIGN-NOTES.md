@@ -236,25 +236,25 @@ Firmware-relevant rules from these notes are collected in
      - Datasheet minimum in this mode is **1.71 V** on DVDD, AVDD, IOVDD, RFVDD and PAVDD. The
        AEM10330 normally holds 1.75–1.82 V, but its VLOAD,MIN is 1.64 V, so the margin is only
        ~40 mV. Verify on the bench under radio peaks. The fallback is LOAD_CFG = L H (2.50 V) with
-       the BG27 buck DC-DC in regulation (VREGVDD ≥ 2.2 V); that needs the buck inductor footprint
-       on VREGSW. The earring board gets only the option eval testing selects.
-     - **Eval board:** both options are fitted and chosen with 2-pad solder jumpers, so switching
-       needs no part changes:
+       the DC-DC still unused (that mode allows up to 3.8 V). The earring board gets only the
+       option eval testing selects.
+     - **Eval board:** DC-DC not used either, with no inductor or buck output cap. The BG27 draws
+       little next to the LEDs, so the buck's saving at 2.5 V is estimated from the datasheet
+       after bench tests instead of built.
+       - DC-DC bypass mode (inductor fitted, DC-DC parked in bypass) was rejected: the datasheet
+         asks for VREGVDD ≥ 1.8 V in bypass vs. 1.71 V with DVDD shorted, and the bypass switch
+         adds 1.75–3 Ω.
+     - **Eval board supply jumpers:** 1V79 enters the mcu, accel and leds sheets as `1V79_IN` and
+       passes a 2.54 mm 2-pin header on that sheet (JP9, JP10, JP11; JP16 on the boost sheet; shunts fitted) before
+       becoming the block's own `1V79`. Pull a shunt to measure
+       that block's current with an ammeter across the pins, or to run without the LEDs.
 
-       | Option | JP9 (DVDD–VREGVDD) | JP10 (L4 → DVDD) | SW2 LOAD_CFG | Firmware |
-       |---|---|---|---|---|
-       | 1.79 V, DC-DC off (default) | Closed (bridged by a trace) | Open | 1.79 V | DC-DC off |
-       | 2.5 V, DC-DC on | Cut open | Solder closed | 2.5 V | DC-DC on |
-
-       - L4 (2.2 µH) and C38 (4.7 µF on DVDD) are fitted. With JP9 closed, C38 is extra DVDD
-         decoupling; with JP10 closed it is the buck output cap.
-       - JP10 sits on the DVDD side of L4, so the VREGSW switch node stays short. With JP10 open,
-         VREGSW only sees L4's open end, which counts as floating.
-       - Never JP9 and JP10 closed with the DC-DC on: that ties the buck output to its input.
-       - At reset the DC-DC is in bypass (VREGSW tied to VREGVDD inside the chip), so with JP10
-         closed DVDD is powered through L4 until firmware starts the buck.
-       - 2.5 V with DC-DC off (JP9 closed, SW2 at 2.5 V) is also valid: the DC-DC-off mode
-         allows supplies up to 3.8 V.
+       | Jumper | Block | Net on the block side |
+       |---|---|---|
+       | JP9 | mcu (BG27, its decoupling, J2 VTARGET) | `/mcu/1V79` |
+       | JP10 | accel (ADXL366, R24 CS pull-up) | `/accel/1V79` |
+       | JP11 | leds (D1–D3 anodes through SW5 at 1-2) | `/leds/1V79` |
+       | JP16 | boost (U10 input and EN) | `/boost/1V79` |
    - Decoupling per AN0002.2:
      - VREGVDD/DVDD: 10 µF + 0.1 µF.
      - DECOUPLE: 1 µF (X7R/X8L, ≤ 2.75 µF incl. tolerance), + optional 0.1 µF.
@@ -372,6 +372,22 @@ Firmware-relevant rules from these notes are collected in
      and a test point on the GPIO side for checking glitter waveforms. 500 Ω covers the 2.5 V
      fallback. The jumpers are fitted by default (0 Ω, as on the earring).
    - **Earring:** a series resistor position only if eval testing shows it's needed.
+   - **Eval board LED boost (option):** SW5 (SPDT, break-before-make) puts the LED anodes (`VLED`)
+     on 1V79 through JP11 (1-2, default, as on the earring) or on `VBOOST` from the boost sheet (2-3).
+     - U10 TPS612994YBHR (LCSC C22427463): 95 nA IQ, 100 mA (80–120 mA) average input current
+       limit. The AEM10330 LOAD supplies ~60 mA typ, so a lower limit keeps a short or a trimmer at
+       0 Ω from pulling 1V79 below the BG27's 1.71 V. The standard 1.2 A TPS61299 allows 500 mA
+       average between 1.8 and 2.5 V out and is not used.
+     - VOUT set by R25 on VSEL, read at start-up only: 294k = 2.0 V (fitted), 237k = 2.2 V; no
+       2.1 V step. 2.0 V cuts the GPIO-side drop and still lets a GPIO high (1.79 V) turn the LED
+       off; 2.2 V covers the whole VF bin. EN tied to the input: JP16 powers and enables it.
+     - L4 1 µH Murata DFE201610E-1R0M=P2 (C161082, Isat 2.7 A). The inductor ripple is a fixed
+       ~350 mA per pulse at any limit; the limit sets the pulse rate. C48 22 µF on the input supplies
+       the peaks so the AEM and an ammeter at JP16 see the average. C49 22 µF on VOUT (≥ 4 µF
+       effective). Start-up runs at ~80 mA average for < 1 ms (C48 and the 1V79 caps cover it).
+     - Footprint `Texas_DSBGA-6_0.88x1.268mm_Layout2x3_P0.4mm` (0.4 mm pitch, 0.2 mm NSMD pads).
+     - **Earring candidate:** TPS612993 (50 mA, 38–62 mA limit, same package), not stocked at
+       JLC; TPSM81299 module (inductor inside) once its low-limit versions reach production.
    - Driven straight from BG27 port A/B GPIOs, GPIO → (series resistor) → cathode, anode to the
      AEM10330 1.79 V rail.
    - Red only, because of the 1.8 V rail. Blue, green and white LEDs need ≈ 2.7–3 V and are not

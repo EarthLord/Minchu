@@ -368,9 +368,19 @@
 				(justify left)
 			)
 		)
-		(pin "1V79" input
+		(pin "1V79_IN" input
 			(at 241.3 76.2 180)
 			(uuid "2ed60ef2-4362-4360-a21f-a438e3576c2b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VBOOST" input
+			(at 241.3 78.74 180)
+			(uuid "b86c034b-7279-42c9-bbe1-92a3251d80fb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -382,6 +392,72 @@
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c"
 					(page "10")
+				)
+			)
+		)
+	)
+
+	(sheet
+		(at 190.5 116.84)
+		(size 30.48 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 229 191 1)
+		)
+		(uuid "7b3c2e51-4d0a-4f1e-9c62-5a1b8e0d4c17")
+		(property "Sheetname" "boost"
+			(at 190.5 116.1284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "boost.kicad_sch"
+			(at 190.5 130.1246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "1V79_IN" input
+			(at 190.5 121.92 180)
+			(uuid "3be9f3a4-5f1e-42ee-9da8-983bb047ce0c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VBOOST" output
+			(at 220.98 121.92 0)
+			(uuid "dfcd0d73-2cc8-48eb-9aec-50a4a173dba6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c"
+					(page "11")
 				)
 			)
 		)
@@ -521,7 +597,7 @@
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c"
-					(page "11")
+					(page "12")
 				)
 			)
 		)
@@ -688,7 +764,7 @@
 				(justify left)
 			)
 		)
-		(pin "1V79" input
+		(pin "1V79_IN" input
 			(at 241.3 50.8 180)
 			(uuid "2262f93c-f5f2-4f0d-926c-cf2f02ed2f6b")
 			(effects
@@ -913,7 +989,7 @@
 				(justify left)
 			)
 		)
-		(pin "1V79" input
+		(pin "1V79_IN" input
 			(at 175.26 73.66 180)
 			(uuid "e3fa8f0c-155e-46ec-b6e3-b27998f4a616")
 			(effects
@@ -1000,6 +1076,66 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 182.88 121.92) (xy 190.5 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66a1ff3b-2446-4eb4-b09c-4b5a6d099c46")
+	)
+	(label "1V79"
+		(at 182.88 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9b20d5b4-2f81-4e06-8cdd-689541f58f96")
+	)
+	(wire
+		(pts
+			(xy 220.98 121.92) (xy 236.22 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34d5c76c-6012-4508-b59c-273eab9ab4bc")
+	)
+	(wire
+		(pts
+			(xy 236.22 121.92) (xy 236.22 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f49a1a4-7cb3-42bb-be85-85e5cf2c976f")
+	)
+	(wire
+		(pts
+			(xy 236.22 78.74) (xy 241.3 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd2726c9-3040-4d93-a433-24a1e0c64364")
+	)
+	(label "VBOOST"
+		(at 223.52 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8ca40151-3ddb-49d7-bd38-3860ad8647bf")
 	)
 	(sheet
 		(at 17.78 30.48)

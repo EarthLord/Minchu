@@ -2346,6 +2346,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "minchu:Jumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.794 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Jumper_2_Open"
+				(at 0 -2.286 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Jumper, 2-pole, open"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Jumper* TestPoint*2Pads* TestPoint*Bridge*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Jumper_2_Open_0_0"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Jumper_2_Open_0_1"
+				(arc
+					(start -1.524 1.27)
+					(mid 0 1.778)
+					(end 1.524 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Jumper_2_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "minchu:L"
 			(pin_numbers
 				(hide yes)
@@ -3413,7 +3579,7 @@
 	)
 	(text "IOVDD"
 		(exclude_from_sim no)
-		(at 77.47 53.34 0)
+		(at 90.17 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3480,7 +3646,7 @@
 		)
 		(uuid "6b4b9384-8178-44c1-a74c-7a1319084c94")
 	)
-	(text "• Default: DC-DC off, every supply\n   on 1V79; JP9 (bridged) ties\n   DVDD to VREGVDD\n• 2.5 V option: cut JP9, solder\n   JP10, LOAD_CFG to 2.5 V (SW2),\n   enable the DC-DC in firmware.\n   Never JP9 + JP10 with DC-DC on\n• All supplies need ≥ 1.71 V: check\n   1V79 under radio peaks\n• Each cap sits at its own pin\n• RFVDD, PAVDD: bead + 1u + 120p,\n   120p nearest the pin. AN0002.2's\n   100n dropped: same 0201 ESL as 1u"
+	(text "• DC-DC not used: DVDD tied to\n   VREGVDD, VREGSW open, no L or\n   output C (MCU draw ≪ LEDs')\n• Buck savings at 2.5 V: estimated\n   from the datasheet, not built\n• All supplies need ≥ 1.71 V: check\n   1V79 under radio peaks\n• Each cap sits at its own pin\n• RFVDD, PAVDD: bead + 1u + 120p,\n   120p nearest the pin. AN0002.2's\n   100n dropped: same 0201 ESL as 1u"
 		(exclude_from_sim no)
 		(at 241.3 30.48 0)
 		(effects
@@ -3491,7 +3657,7 @@
 		)
 		(uuid "7d994b13-1f09-450a-b215-cc58cbc85e58")
 	)
-	(text "SUPPLIES (DC-DC off by default)"
+	(text "SUPPLIES (DC-DC not used)"
 		(exclude_from_sim no)
 		(at 25.4 30.48 0)
 		(effects
@@ -3516,7 +3682,7 @@
 	)
 	(text "VREGVDD"
 		(exclude_from_sim no)
-		(at 31.75 53.34 0)
+		(at 44.45 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3527,7 +3693,7 @@
 	)
 	(text "AVDD"
 		(exclude_from_sim no)
-		(at 54.61 53.34 0)
+		(at 67.31 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3560,40 +3726,16 @@
 		(uuid "f3089613-7327-4693-b4b8-cd049360cbb7")
 	)
 	(junction
-		(at 66.04 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "05582f15-0b8d-43a1-9563-e8b9c64f866e")
-	)
-	(junction
 		(at 139.7 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "28335f37-fce2-4ea5-a3f2-c2eb4b2f135b")
 	)
 	(junction
-		(at 111.76 53.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "393c4d4e-46f8-4985-b95c-303c384e8e7f")
-	)
-	(junction
-		(at 121.92 53.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4118b512-666d-4cbb-b1ef-c3668dd796e0")
-	)
-	(junction
-		(at 33.02 38.1)
+		(at 45.72 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4badcd8d-ca91-43a8-bf1e-ab776483d928")
-	)
-	(junction
-		(at 43.18 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6851b596-9f17-47bb-8985-ab9e47a42f76")
 	)
 	(junction
 		(at 205.74 53.34)
@@ -3602,16 +3744,16 @@
 		(uuid "7da7d59b-fc2c-4de1-b510-6fdc77fc8f2e")
 	)
 	(junction
-		(at 101.6 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "811964fb-7e2f-4bfb-874c-c8343c74a510")
-	)
-	(junction
 		(at 109.22 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8c3fa3ad-842c-4e76-8693-369dfe9c549a")
+	)
+	(junction
+		(at 68.58 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ad0fb110-d024-4989-976c-3595b130efaa")
 	)
 	(junction
 		(at 165.1 53.34)
@@ -3626,6 +3768,12 @@
 		(uuid "c7c535f9-ce18-4165-b807-9606c2371f19")
 	)
 	(junction
+		(at 91.44 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d432b75f-83c7-4a92-a514-6038282b11e7")
+	)
+	(junction
 		(at 154.94 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3636,6 +3784,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d95e13af-3e6d-4050-bf4b-40e621be19c4")
+	)
+	(junction
+		(at 101.6 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d9c69d7f-beae-400f-82e5-f3315b777209")
 	)
 	(no_connect
 		(at 68.58 121.92)
@@ -3654,28 +3808,12 @@
 		(uuid "5ae444c1-7d4d-44df-9485-18c13068e627")
 	)
 	(no_connect
+		(at 121.92 106.68)
+		(uuid "8d0ecee1-d861-4cfd-81c8-690945439f60")
+	)
+	(no_connect
 		(at 68.58 124.46)
 		(uuid "de3917b5-4736-41a9-b10c-05d22456d3d4")
-	)
-	(wire
-		(pts
-			(xy 203.2 134.62) (xy 213.36 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ceab0996-4a0a-4056-b28d-3a4c5f0587be")
-	)
-	(wire
-		(pts
-			(xy 203.2 149.86) (xy 213.36 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e502d632-e3ed-4d1e-88b2-2525a5728a21")
 	)
 	(wire
 		(pts
@@ -3696,6 +3834,16 @@
 			(type default)
 		)
 		(uuid "09fc1453-d8e4-428d-b247-acb5872dbafb")
+	)
+	(wire
+		(pts
+			(xy 22.86 38.1) (xy 27.94 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d78492d-5c80-46b5-a974-c5f1cfa5be1d")
 	)
 	(wire
 		(pts
@@ -3759,16 +3907,6 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 53.34) (xy 121.92 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "171c1527-227c-4114-bd27-79cace68f131")
-	)
-	(wire
-		(pts
 			(xy 157.48 111.76) (xy 162.56 111.76)
 		)
 		(stroke
@@ -3796,16 +3934,6 @@
 			(type default)
 		)
 		(uuid "207ab419-827b-4287-a779-659b77718dbf")
-	)
-	(wire
-		(pts
-			(xy 101.6 38.1) (xy 101.6 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "21709141-1a6d-499d-bfc9-7d714a863292")
 	)
 	(wire
 		(pts
@@ -3846,16 +3974,6 @@
 			(type default)
 		)
 		(uuid "2880bc86-95f0-4fd4-9d47-76fb9f24a63f")
-	)
-	(wire
-		(pts
-			(xy 101.6 49.53) (xy 101.6 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b3dd255-06ce-4a4e-a356-a57e06e6ba8f")
 	)
 	(wire
 		(pts
@@ -3909,16 +4027,6 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 38.1) (xy 43.18 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5afafc89-7d86-4989-bf59-a051d7af2038")
-	)
-	(wire
-		(pts
 			(xy 195.58 53.34) (xy 205.74 53.34)
 		)
 		(stroke
@@ -3926,16 +4034,6 @@
 			(type default)
 		)
 		(uuid "611f7d68-09b0-4dd1-ab75-ecd9e38a603d")
-	)
-	(wire
-		(pts
-			(xy 142.24 53.34) (xy 144.78 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "61debebc-342c-4820-897b-615511798928")
 	)
 	(wire
 		(pts
@@ -3989,6 +4087,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 38.1) (xy 101.6 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "749f3551-e062-4091-95c5-21d4c58a0be0")
+	)
+	(wire
+		(pts
 			(xy 116.84 101.6) (xy 104.14 101.6)
 		)
 		(stroke
@@ -4009,16 +4117,6 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 38.1) (xy 55.88 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77b0220c-b70e-4afa-a812-c0e78f5bff2a")
-	)
-	(wire
-		(pts
 			(xy 101.6 38.1) (xy 154.94 38.1)
 		)
 		(stroke
@@ -4029,7 +4127,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 38.1) (xy 33.02 38.1)
+			(xy 38.1 38.1) (xy 55.88 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4049,7 +4147,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 38.1) (xy 66.04 38.1)
+			(xy 55.88 38.1) (xy 68.58 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4209,13 +4307,13 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 38.1) (xy 78.74 38.1)
+			(xy 91.44 38.1) (xy 101.6 38.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b557fcd1-90f5-4335-9744-95d64b08408d")
+		(uuid "b62ac8dc-dd36-4dbe-b492-b97831649400")
 	)
 	(wire
 		(pts
@@ -4299,27 +4397,17 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 106.68) (xy 116.84 106.68)
+			(xy 203.2 134.62) (xy 213.36 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d243f198-bd14-4664-bb79-aade91ab5e9b")
+		(uuid "ceab0996-4a0a-4056-b28d-3a4c5f0587be")
 	)
 	(wire
 		(pts
-			(xy 121.92 53.34) (xy 127 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d63176fc-a4fb-4703-af16-084505675edc")
-	)
-	(wire
-		(pts
-			(xy 78.74 38.1) (xy 101.6 38.1)
+			(xy 78.74 38.1) (xy 91.44 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4339,6 +4427,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 149.86) (xy 213.36 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e502d632-e3ed-4d1e-88b2-2525a5728a21")
+	)
+	(wire
+		(pts
 			(xy 95.25 97.79) (xy 99.06 97.79)
 		)
 		(stroke
@@ -4346,6 +4444,16 @@
 			(type default)
 		)
 		(uuid "f59ef753-0b9d-40f1-b744-0110bacac5ca")
+	)
+	(wire
+		(pts
+			(xy 78.74 38.1) (xy 68.58 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f626946c-33bd-4831-b352-daa8aa09bb35")
 	)
 	(wire
 		(pts
@@ -7627,16 +7735,6 @@
 		)
 		(uuid "3a31ee15-6231-4012-99e6-800fe4b4ebf5")
 	)
-	(label "VREGSW"
-		(at 116.84 106.68 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3a6990a2-55b1-4a96-b47e-80f0e488e1b4")
-	)
 	(label "PD01"
 		(at 162.56 132.08 0)
 		(effects
@@ -7677,16 +7775,6 @@
 		)
 		(uuid "4afd9165-8a87-405b-b1b4-d338ddbd92c6")
 	)
-	(label "VREGSW"
-		(at 144.78 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "536d9921-e4ef-4847-bc27-1b889de1d354")
-	)
 	(label "SWDIO"
 		(at 162.56 86.36 0)
 		(effects
@@ -7716,6 +7804,16 @@
 			(justify left bottom)
 		)
 		(uuid "60f5ec1d-ce40-4b25-9a60-15e385df4ec2")
+	)
+	(label "1V79"
+		(at 38.1 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6a69469a-5c72-4074-aace-6e588a62c630")
 	)
 	(label "DVDD"
 		(at 135.89 71.12 90)
@@ -7913,9 +8011,9 @@
 		)
 		(uuid "76c6990b-a737-423a-86cc-716eefec8c51")
 	)
-	(hierarchical_label "1V79"
+	(hierarchical_label "1V79_IN"
 		(shape input)
-		(at 27.94 38.1 180)
+		(at 22.86 38.1 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7959,7 +8057,7 @@
 	)
 	(symbol
 		(lib_id "minchu:GND")
-		(at 55.88 45.72 0)
+		(at 68.58 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7969,7 +8067,7 @@
 		(dnp no)
 		(uuid "0dac0239-18de-4105-9908-e38df43bbc4a")
 		(property "Reference" "#PWR046"
-			(at 55.88 52.07 0)
+			(at 68.58 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7980,7 +8078,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 55.88 49.53 0)
+			(at 68.58 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7990,7 +8088,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 55.88 45.72 0)
+			(at 68.58 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8001,7 +8099,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 45.72 0)
+			(at 68.58 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8012,7 +8110,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 55.88 45.72 0)
+			(at 68.58 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8457,118 +8555,6 @@
 		)
 	)
 	(symbol
-		(lib_id "minchu:L")
-		(at 138.43 53.34 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "22659321-5e90-4f49-b2f0-72ba307a711b")
-		(property "Reference" "L4"
-			(at 139.7 49.53 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2u2"
-			(at 139.7 51.31 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "minchu:L_Murata_DFE201610P"
-			(at 138.43 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 138.43 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "2.2µH ±20% 1.2A 138mΩ 2.0 x 1.6 mm multilayer inductor"
-			(at 138.43 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" "DC-DC buck inductor, VREGSW to DVDD through JP10 (2.5 V option)"
-			(at 138.43 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC_PN" "C86093"
-			(at 138.43 53.34 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" "LQM2MPN2R2MG0L"
-			(at 138.43 53.34 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c3aed3eb-0b8e-4f56-9d6b-68d75b4e0954")
-		)
-		(pin "2"
-			(uuid "5820ab61-99f1-4550-a1e4-61bf1753639c")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
-					(reference "L4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "minchu:C")
 		(at 205.74 57.15 0)
 		(unit 1)
@@ -8684,7 +8670,7 @@
 	)
 	(symbol
 		(lib_id "minchu:GND")
-		(at 33.02 45.72 0)
+		(at 45.72 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8694,7 +8680,7 @@
 		(dnp no)
 		(uuid "2771c3a3-50d6-495e-b92d-0364fd2f4c0d")
 		(property "Reference" "#PWR044"
-			(at 33.02 52.07 0)
+			(at 45.72 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8705,7 +8691,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 33.02 49.53 0)
+			(at 45.72 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8715,7 +8701,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 45.72 0)
+			(at 45.72 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8726,7 +8712,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 45.72 0)
+			(at 45.72 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8737,7 +8723,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 33.02 45.72 0)
+			(at 45.72 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9100,120 +9086,6 @@
 		)
 	)
 	(symbol
-		(lib_id "minchu:SolderJumper_2_Bridged")
-		(at 101.6 45.72 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "401e7483-170a-4dad-b11f-30b53b37cd67")
-		(property "Reference" "JP9"
-			(at 104.14 44.45 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "DC-DC off"
-			(at 104.14 46.99 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "minchu:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
-			(at 101.6 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 101.6 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "2-pad solder jumper, bridged by a trace (cut to open)"
-			(at 101.6 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" "DVDD-VREGVDD link, DC-DC off (default). Cut to use the DC-DC; never closed with JP10 and the DC-DC on"
-			(at 101.6 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC_PN" ""
-			(at 101.6 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" ""
-			(at 101.6 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8ac014d9-75a7-4f44-850d-f346919bd808")
-		)
-		(pin "2"
-			(uuid "db7b4f4c-a52d-4740-b3e2-7e3340bb0382")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
-					(reference "JP9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "minchu:GND")
 		(at 69.85 80.01 0)
 		(unit 1)
@@ -9292,7 +9164,7 @@
 	)
 	(symbol
 		(lib_id "minchu:C")
-		(at 33.02 41.91 0)
+		(at 45.72 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9302,7 +9174,7 @@
 		(dnp no)
 		(uuid "42fd1553-7abf-49d0-97b7-8c459f41d684")
 		(property "Reference" "C26"
-			(at 35.56 40.64 0)
+			(at 48.26 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9313,7 +9185,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 35.56 43.18 0)
+			(at 48.26 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9324,7 +9196,7 @@
 			)
 		)
 		(property "Footprint" "minchu:C_0402_1005Metric"
-			(at 33.02 41.91 0)
+			(at 45.72 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9335,7 +9207,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 41.91 0)
+			(at 45.72 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9346,7 +9218,7 @@
 			)
 		)
 		(property "Description" "10µF 6.3V X5R ±20% 0402 MLCC"
-			(at 33.02 41.91 0)
+			(at 45.72 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9357,7 +9229,7 @@
 			)
 		)
 		(property "Function" "VREGVDD bulk"
-			(at 33.02 41.91 0)
+			(at 45.72 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9368,7 +9240,7 @@
 			)
 		)
 		(property "JLC_PN" "C15525"
-			(at 33.02 41.91 0)
+			(at 45.72 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9379,7 +9251,7 @@
 			)
 		)
 		(property "PN" "CL05A106MQ5NUNC"
-			(at 33.02 41.91 0)
+			(at 45.72 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9405,8 +9277,8 @@
 		)
 	)
 	(symbol
-		(lib_id "minchu:C")
-		(at 78.74 41.91 0)
+		(lib_id "minchu:Jumper_2_Open")
+		(at 33.02 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9414,31 +9286,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4f583e04-4da2-4da3-96a8-0c8732a9c566")
-		(property "Reference" "C31"
-			(at 81.28 40.64 0)
+		(uuid "479f9fd6-8f84-4d91-8f83-b1c23c96e955")
+		(property "Reference" "JP9"
+			(at 29.464 36.322 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "1u"
-			(at 81.28 43.18 0)
+		(property "Value" "MCU 1V79"
+			(at 36.322 39.878 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "minchu:C_0201_0603Metric"
-			(at 78.74 41.91 0)
+		(property "Footprint" "minchu:PinHeader_1x02_P2.54mm_Vertical"
+			(at 33.02 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9449,7 +9321,121 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 41.91 0)
+			(at 33.02 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1 x 2 pin header, 2.54 mm, through hole"
+			(at 33.02 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Shunt fitted for normal use. Remove to measure this block's 1V79 current with an ammeter across the pins, or to cut its supply"
+			(at 33.02 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C492401"
+			(at 33.02 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "PZ254V-11-02P"
+			(at 33.02 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "41617e00-0053-47f0-bc0a-a26fd1d17f5e")
+		)
+		(pin "2"
+			(uuid "eb2a9645-e4ee-4271-b1c5-f69cd7dd5132")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
+					(reference "JP9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "minchu:C")
+		(at 91.44 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4f583e04-4da2-4da3-96a8-0c8732a9c566")
+		(property "Reference" "C31"
+			(at 93.98 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1u"
+			(at 93.98 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "minchu:C_0201_0603Metric"
+			(at 91.44 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9460,7 +9446,7 @@
 			)
 		)
 		(property "Description" "1µF 10V X5R ±20% 0201 MLCC"
-			(at 78.74 41.91 0)
+			(at 91.44 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9471,7 +9457,7 @@
 			)
 		)
 		(property "Function" "IOVDD bulk"
-			(at 78.74 41.91 0)
+			(at 91.44 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9482,7 +9468,7 @@
 			)
 		)
 		(property "JLC_PN" "C76935"
-			(at 78.74 41.91 0)
+			(at 91.44 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9493,7 +9479,7 @@
 			)
 		)
 		(property "PN" "GRM033R61A105ME44D"
-			(at 78.74 41.91 0)
+			(at 91.44 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9627,120 +9613,6 @@
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
 					(reference "FB2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "minchu:C")
-		(at 121.92 57.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5a27218e-c7c4-4756-8c27-5eefd01684ba")
-		(property "Reference" "C38"
-			(at 124.46 55.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4u7"
-			(at 124.46 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "minchu:C_0402_1005Metric"
-			(at 121.92 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 121.92 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4.7µF 10V X5R ±20% 0402 MLCC"
-			(at 121.92 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" "DVDD bulk: DC-DC output cap with JP10, extra DVDD decoupling with JP9"
-			(at 121.92 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC_PN" "C23733"
-			(at 121.92 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" "CL05A475MP5NRNC"
-			(at 121.92 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "29dad926-6c60-4570-8e5e-e3468a9c38b8")
-		)
-		(pin "2"
-			(uuid "ecfdbbfb-b0dc-460b-ba62-eab315e47dae")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
-					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -10341,7 +10213,7 @@
 	)
 	(symbol
 		(lib_id "minchu:Crystal")
-		(at 203.2 138.43 90)
+		(at 203.2 138.43 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10351,7 +10223,7 @@
 		(dnp no)
 		(uuid "7daa9fa8-9a1e-4294-8d7b-f988c8888a27")
 		(property "Reference" "Y2"
-			(at 200.66 137.16 90)
+			(at 206.502 139.7 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10362,7 +10234,7 @@
 			)
 		)
 		(property "Value" "32k768"
-			(at 200.66 139.7 90)
+			(at 206.502 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10568,83 +10440,6 @@
 		)
 	)
 	(symbol
-		(lib_id "minchu:GND")
-		(at 121.92 60.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7ffa5c90-ae92-4e26-8184-15f63cb39be8")
-		(property "Reference" "#PWR056"
-			(at 121.92 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 121.92 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 121.92 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 121.92 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 121.92 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8f29e964-fd41-4884-bbbc-22b1e9d2b10d")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
-					(reference "#PWR056")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "minchu:Crystal_GND24")
 		(at 104.14 97.79 270)
 		(unit 1)
@@ -10766,7 +10561,7 @@
 	)
 	(symbol
 		(lib_id "minchu:C")
-		(at 55.88 41.91 0)
+		(at 68.58 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10776,7 +10571,7 @@
 		(dnp no)
 		(uuid "98c24e0d-b2b5-45dd-a78a-a96ed239dd34")
 		(property "Reference" "C28"
-			(at 58.42 40.64 0)
+			(at 71.12 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10787,7 +10582,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 58.42 43.18 0)
+			(at 71.12 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10798,7 +10593,7 @@
 			)
 		)
 		(property "Footprint" "minchu:C_0201_0603Metric"
-			(at 55.88 41.91 0)
+			(at 68.58 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10809,7 +10604,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 41.91 0)
+			(at 68.58 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10820,7 +10615,7 @@
 			)
 		)
 		(property "Description" "1µF 10V X5R ±20% 0201 MLCC"
-			(at 55.88 41.91 0)
+			(at 68.58 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10831,7 +10626,7 @@
 			)
 		)
 		(property "Function" "AVDD bulk"
-			(at 55.88 41.91 0)
+			(at 68.58 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10842,7 +10637,7 @@
 			)
 		)
 		(property "JLC_PN" "C76935"
-			(at 55.88 41.91 0)
+			(at 68.58 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10853,7 +10648,7 @@
 			)
 		)
 		(property "PN" "GRM033R61A105ME44D"
-			(at 55.88 41.91 0)
+			(at 68.58 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10994,7 +10789,7 @@
 	)
 	(symbol
 		(lib_id "minchu:C")
-		(at 66.04 41.91 0)
+		(at 78.74 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11004,7 +10799,7 @@
 		(dnp no)
 		(uuid "a6c71f77-ec1d-4377-b056-ab71c1856e9c")
 		(property "Reference" "C29"
-			(at 68.58 40.64 0)
+			(at 81.28 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11015,7 +10810,7 @@
 			)
 		)
 		(property "Value" "10n"
-			(at 68.58 43.18 0)
+			(at 81.28 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11026,7 +10821,7 @@
 			)
 		)
 		(property "Footprint" "minchu:C_0201_0603Metric"
-			(at 66.04 41.91 0)
+			(at 78.74 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11037,7 +10832,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 41.91 0)
+			(at 78.74 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11048,7 +10843,7 @@
 			)
 		)
 		(property "Description" "10nF 10V X7R ±10% 0201 MLCC"
-			(at 66.04 41.91 0)
+			(at 78.74 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11059,7 +10854,7 @@
 			)
 		)
 		(property "Function" "AVDD"
-			(at 66.04 41.91 0)
+			(at 78.74 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11070,7 +10865,7 @@
 			)
 		)
 		(property "JLC_PN" "C76941"
-			(at 66.04 41.91 0)
+			(at 78.74 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11081,7 +10876,7 @@
 			)
 		)
 		(property "PN" "GRM033R71A103KA01D"
-			(at 66.04 41.91 0)
+			(at 78.74 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11223,7 +11018,7 @@
 	)
 	(symbol
 		(lib_id "minchu:GND")
-		(at 43.18 45.72 0)
+		(at 55.88 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11233,7 +11028,7 @@
 		(dnp no)
 		(uuid "aa5d6173-24a3-44c9-bcb1-4944423cec8c")
 		(property "Reference" "#PWR045"
-			(at 43.18 52.07 0)
+			(at 55.88 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11244,7 +11039,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 43.18 49.53 0)
+			(at 55.88 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11254,7 +11049,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 43.18 45.72 0)
+			(at 55.88 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11265,7 +11060,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 45.72 0)
+			(at 55.88 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11276,7 +11071,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 43.18 45.72 0)
+			(at 55.88 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11300,7 +11095,7 @@
 	)
 	(symbol
 		(lib_id "minchu:GND")
-		(at 66.04 45.72 0)
+		(at 78.74 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11310,7 +11105,7 @@
 		(dnp no)
 		(uuid "b341fd0e-f69a-46d1-a436-6c6a6432e803")
 		(property "Reference" "#PWR047"
-			(at 66.04 52.07 0)
+			(at 78.74 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11321,7 +11116,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 66.04 49.53 0)
+			(at 78.74 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11331,7 +11126,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 66.04 45.72 0)
+			(at 78.74 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11342,7 +11137,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 45.72 0)
+			(at 78.74 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11353,7 +11148,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 66.04 45.72 0)
+			(at 78.74 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11489,7 +11284,7 @@
 	)
 	(symbol
 		(lib_id "minchu:GND")
-		(at 78.74 45.72 0)
+		(at 91.44 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11499,7 +11294,7 @@
 		(dnp no)
 		(uuid "c288ec0d-d291-46bb-b09e-ff0794202b1a")
 		(property "Reference" "#PWR050"
-			(at 78.74 52.07 0)
+			(at 91.44 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11510,7 +11305,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 78.74 49.53 0)
+			(at 91.44 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11520,7 +11315,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 78.74 45.72 0)
+			(at 91.44 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11531,7 +11326,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 45.72 0)
+			(at 91.44 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11542,7 +11337,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 78.74 45.72 0)
+			(at 91.44 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11559,118 +11354,6 @@
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
 					(reference "#PWR050")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "minchu:SolderJumper_2_Open")
-		(at 130.81 53.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d48e3ef6-ab92-494c-ab4b-350c8cb6f821")
-		(property "Reference" "JP10"
-			(at 129.54 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "DC-DC on"
-			(at 129.54 51.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "minchu:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 130.81 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 130.81 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "2-pad solder jumper, open"
-			(at 130.81 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" "Connects L4 to DVDD for the DC-DC (2.5 V option). Close only with JP9 cut"
-			(at 130.81 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC_PN" ""
-			(at 130.81 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" ""
-			(at 130.81 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3effd1e0-0366-4269-b938-9e5ee0defa23")
-		)
-		(pin "2"
-			(uuid "39c56a7b-b52e-48c1-9216-d244ea24906d")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
-					(reference "JP10")
 					(unit 1)
 				)
 			)
@@ -11755,7 +11438,7 @@
 	)
 	(symbol
 		(lib_id "minchu:C")
-		(at 43.18 41.91 0)
+		(at 55.88 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11765,7 +11448,7 @@
 		(dnp no)
 		(uuid "e3dc615b-ff0a-408c-928f-46bac9a27ce4")
 		(property "Reference" "C27"
-			(at 45.72 40.64 0)
+			(at 58.42 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11776,7 +11459,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 45.72 43.18 0)
+			(at 58.42 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11787,7 +11470,7 @@
 			)
 		)
 		(property "Footprint" "minchu:C_0201_0603Metric"
-			(at 43.18 41.91 0)
+			(at 55.88 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11798,7 +11481,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 41.91 0)
+			(at 55.88 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11809,7 +11492,7 @@
 			)
 		)
 		(property "Description" "100nF 16V X5R ±10% 0201 MLCC"
-			(at 43.18 41.91 0)
+			(at 55.88 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11820,7 +11503,7 @@
 			)
 		)
 		(property "Function" "VREGVDD"
-			(at 43.18 41.91 0)
+			(at 55.88 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11831,7 +11514,7 @@
 			)
 		)
 		(property "JLC_PN" "C307380"
-			(at 43.18 41.91 0)
+			(at 55.88 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11842,7 +11525,7 @@
 			)
 		)
 		(property "PN" "CL03A104KO3NNNC"
-			(at 43.18 41.91 0)
+			(at 55.88 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

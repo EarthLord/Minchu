@@ -589,6 +589,196 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "minchu:SW_SPDT"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_SPDT"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Switch, single pole double throw"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_SPDT_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.651 0.254) (xy 1.651 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_SPDT_1_1"
+				(rectangle
+					(start -3.175 3.81)
+					(end 3.175 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "minchu:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -748,7 +938,7 @@
 		)
 		(uuid "c9e9890f-1edf-475b-a5f4-995fbbf7d66f")
 	)
-	(text "• Anode on 1V79, cathode sinks into a BG27 GPIO: GPIO low = LED on\n• LED[0..2] go to port A/B pins, so LETIMER/PRS can drive them in EM2\n• Red AlInGaP: VF 1.6–2.2 V at 3 mA (bin), so it lights from 1.79 V;\n   blue, green and white need ≈ 2.7–3 V\n• Absolute max: IF 30 mA, IFP 100 mA (1/10 duty, 1 kHz), VR 5 V\n• Reverse mount: shines through a hole in the board\n• TP18–TP20: glitter waveforms at the GPIO\n• Energy: ~1 mA at 1 % duty adds ~10 µA per LED"
+	(text "• Anode on VLED, cathode sinks into a BG27 GPIO: GPIO low = LED on\n• SW5 sets VLED: 1V79 direct (JP11) or VBOOST 2.0 V (boost sheet, JP16)\n   for more headroom over the VF bin; GPIO high (1.79 V) still turns LEDs off\n• LED[0..2] go to port A/B pins, so LETIMER/PRS can drive them in EM2\n• Red AlInGaP: VF 1.6–2.2 V at 3 mA (bin), so it lights from 1.79 V;\n   blue, green and white need ≈ 2.7–3 V\n• Absolute max: IF 30 mA, IFP 100 mA (1/10 duty, 1 kHz), VR 5 V\n• Reverse mount: shines through a hole in the board\n• TP18–TP20: glitter waveforms at the GPIO\n• Energy: ~1 mA at 1 % duty adds ~10 µA per LED"
 		(exclude_from_sim no)
 		(at 147.32 45.72 0)
 		(effects
@@ -912,16 +1102,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 48.26) (xy 60.96 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c154dcd-5e01-459e-a76f-26dab440edb4")
-	)
-	(wire
-		(pts
 			(xy 73.66 81.28) (xy 81.28 81.28)
 		)
 		(stroke
@@ -1079,16 +1259,6 @@
 			(type default)
 		)
 		(uuid "90670501-32ce-4815-930d-70a23e256a73")
-	)
-	(wire
-		(pts
-			(xy 60.96 48.26) (xy 60.96 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91c7dbae-845f-428e-9de1-a83136d2d8cf")
 	)
 	(wire
 		(pts
@@ -8081,9 +8251,9 @@
 		)
 		(uuid "d6e546c9-e2ea-40e1-bec7-e5e33c739c49")
 	)
-	(hierarchical_label "1V79"
+	(hierarchical_label "1V79_IN"
 		(shape input)
-		(at 50.8 48.26 180)
+		(at 43.18 40.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9241,6 +9411,118 @@
 	)
 	(symbol
 		(lib_id "minchu:Jumper_2_Open")
+		(at 53.34 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9d916cee-882a-4238-8bab-9690df8747f9")
+		(property "Reference" "JP11"
+			(at 53.34 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED 1V79"
+			(at 53.34 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "minchu:PinHeader_1x02_P2.54mm_Vertical"
+			(at 53.34 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1 x 2 pin header, 2.54 mm, through hole"
+			(at 53.34 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Shunt fitted for normal use. Remove to measure this block's 1V79 current with an ammeter across the pins, or to cut its supply"
+			(at 53.34 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C492401"
+			(at 53.34 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "PZ254V-11-02P"
+			(at 53.34 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e1e216c8-5bbd-4056-80a5-1b74912cddeb")
+		)
+		(pin "2"
+			(uuid "f9778981-c55c-423c-b42e-f88ea0ac3f10")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/2f1a1886-5d74-492c-8d1d-9786c2893707"
+					(reference "JP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "minchu:Jumper_2_Open")
 		(at 86.36 53.34 0)
 		(unit 1)
 		(body_style 1)
@@ -9457,6 +9739,204 @@
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/2f1a1886-5d74-492c-8d1d-9786c2893707"
 					(reference "TP19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 43.18 40.64) (xy 48.26 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc616239-a309-4f37-95c4-a726c3857b0f")
+	)
+	(label "1V79"
+		(at 58.42 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9cf01933-d3c2-4825-aa59-adc590db7e74")
+	)
+	(wire
+		(pts
+			(xy 58.42 40.64) (xy 58.42 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0159d00-e399-4c81-a6a5-2aeac2b61df3")
+	)
+	(wire
+		(pts
+			(xy 63.5 48.26) (xy 63.5 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "461ff0df-9887-4ff9-aeab-e5d455532f3f")
+	)
+	(wire
+		(pts
+			(xy 63.5 43.18) (xy 71.12 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d5e5a8c-2a1c-4f76-847f-d249ca1be11e")
+	)
+	(hierarchical_label "VBOOST"
+		(shape input)
+		(at 71.12 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cd2f927c-2c6e-4347-9a88-71c34c9cb04e")
+	)
+	(wire
+		(pts
+			(xy 60.96 58.42) (xy 60.96 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcd89211-9324-4b51-9523-3352018e293d")
+	)
+	(label "VLED"
+		(at 60.96 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d52ca009-57d0-4789-8ee8-614c3b47ba63")
+	)
+	(symbol
+		(lib_id "minchu:SW_SPDT")
+		(at 60.96 53.34 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e45ef421-fc81-4534-a2e0-088998d95966")
+		(property "Reference" "SW5"
+			(at 66.04 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED supply"
+			(at 66.04 54.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "minchu:SW_SPDT_Wurth_WS-SLSU_450404015514"
+			(at 60.96 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "SPDT slide switch, right angle, SMD, non-shorting (break-before-make), 300 mA 5 V, 6.7 x 2.7 mm (Würth WS-SLSU)"
+			(at 60.96 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "LED anode supply VLED: pin 1 side = 1V79 direct (through JP11), pin 3 side = VBOOST from the boost sheet"
+			(at 60.96 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C5446870"
+			(at 60.96 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "450404015514"
+			(at 60.96 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "394cbe13-194a-47ef-b59b-c77d59c5a6a3")
+		)
+		(pin "2"
+			(uuid "707b8849-3077-4d35-8e38-211d426f2c49")
+		)
+		(pin "3"
+			(uuid "bc0cdbfe-6f63-434b-9a31-2d3781e6ef66")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/2f1a1886-5d74-492c-8d1d-9786c2893707"
+					(reference "SW5")
 					(unit 1)
 				)
 			)

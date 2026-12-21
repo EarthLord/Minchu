@@ -34,7 +34,8 @@ refer to it).
 |---|---|---|
 | AEM10330 custom-mode resistors R9–R12 (fitted, behind open jumpers JP2–JP5), and STO_CFG[1] on an SPDT slide switch | Preset 2.95 V (STO_CFG = L H L H) vs. custom thresholds (L H H H, e.g. 3.2 V) | item 3. STO_CFG[1] is the only bit that differs. |
 | AEM10330 LOAD_CFG[1:0] on a DPDT slide switch | 1.79 V (H L) vs. 2.5 V (L H) rail | item 3, ADR-0004. Both bits change. Straps are re-read every 1.3 s. |
-| BG27 DC-DC: JP9 (bridged, DVDD–VREGVDD link) vs. JP10 (open, 2u2 buck inductor L4 to DVDD); both parts fitted | DC-DC off vs. on | item 5, ADR-0004. Never JP9 and JP10 closed with the DC-DC on. |
+| 1V79 supply jumpers JP9 (mcu), JP10 (accel), JP11 (leds), JP16 (boost), 2.54 mm, shunts fitted | (test utility) Per-block current; LEDs disconnected | Remove a shunt and put an ammeter across the pins. |
+| LED boost U10 (TPS612994, 2.0 V, 100 mA input limit), picked for the LED anodes by SPDT SW5 | 1V79 direct vs. a 2.0 V LED rail: brightness, VF-bin spread, energy lost in the boost | item 6. Boost sheet; R25 sets 2.0 V (237k for 2.2 V). |
 | 32.768 kHz crystal (Y2) always on PD00/PD01 | LFXO vs. LFRCO timing and EM2 current | item 5. With the LFXO off, PD00/PD01 are slow debug outputs probed at Y2's tabs. |
 | 11 supercaps: 1 direct + 10 on DIP switches | Cap count for 2 h runtime and refill time | item 2 |
 | 10 Ω drain resistor across the bank, jumper-enabled | (test utility) | item 2. 1206 or larger, pulse-rated. |
@@ -132,7 +133,7 @@ on the silkscreen. Slide-switch positions name the pins the slider connects.
 | Ref | Sheet | Kind | Default | Other setting | Notes |
 |---|---|---|---|---|---|
 | SW1 | source | SPDT slide, break-before-make | 2-3: solar cell | 1-2: Qwiic 3.3 V → SRC | Qwiic powers the board for programming; the debugger doesn't. |
-| SW2 | harvester | DPDT slide | 1-2 + 4-5: LOAD_CFG = H L, 1.79 V | 2-3 + 5-6: L H, 2.50 V | Re-read every 1.3 s. 2.5 V with the DC-DC on also needs JP9/JP10. |
+| SW2 | harvester | DPDT slide | 1-2 + 4-5: LOAD_CFG = H L, 1.79 V | 2-3 + 5-6: L H, 2.50 V | Re-read every 1.3 s. The BG27 DC-DC stays unused at 2.5 V too. |
 | SW3 | harvester | SPDT slide | 2-3: STO_CFG = L H L H, 2.95 V preset | 1-2: L H H H, custom | Custom also needs JP2–JP5 closed. |
 | SW4 | storage | 10-way DIP | Per test (C13 is always in) | Switch k adds C(13+k) | Change with the bank drained, or all caps at the same voltage. |
 | JP1 | harvester | 2-pin header | Open: EN_SLEEP pulled up, SLEEP on | Fitted: EN_SLEEP low, SLEEP off | Fit for programming and bench tests. |
@@ -140,8 +141,9 @@ on the silkscreen. Slide-switch positions name the pins the slider connects.
 | JP6 | storage | 2-pin header | Open | Fitted: R13 (10R) drains the bank | Close every SW4 switch first; ≈ 10 s. |
 | JP7 | sensing | 3-pad solder, A–C bridged | A–C: high-value divider on SNS_SRC (also ACMP0 wake) | B–C: switched divider (SNS_EN) | Cut the A–C trace before bridging B–C. |
 | JP8 | sensing | 3-pad solder, A–C bridged | A–C: high-value divider on SNS_STO | B–C: switched divider (SNS_EN) | As JP7. |
-| JP9 | mcu | 2-pad solder, bridged | Closed: DVDD on 1V79, DC-DC off | Cut: for the DC-DC option | Never closed together with JP10 when the DC-DC is on. |
-| JP10 | mcu | 2-pad solder, open | Open | Closed: L4 → DVDD, DC-DC on (2.5 V option) | Needs JP9 cut, SW2 at 2.5 V and firmware enabling the DC-DC. |
+| JP9–JP11 | mcu, accel, leds | 2-pin header | Fitted: 1V79 to mcu (JP9), accel (JP10), leds (JP11) | Open: that block unpowered, or ammeter across the pins | Needs 3 shunts at assembly. The mcu block needs JP9 to run. JP11 carries the LED current only with SW5 at 1-2. |
+| JP16 | boost | 2-pin header | Fitted: boost U10 powered and enabled (EN tied to its input) | Open: boost off, or ammeter across the pins for its input current | Needs a shunt at assembly. Pull it for EM2 baselines with SW5 at 1-2. |
+| SW5 | leds | SPDT slide, break-before-make | 1-2: LED anodes (VLED) on 1V79 through JP11, as on the earring | 2-3: VLED on VBOOST (2.0 V) | Break-before-make keeps VBOOST off the 1V79 rail while switching. |
 | JP13–JP15 | leds | 2-pin header | Fitted: 0R series, as on the earring | Open: RV1–RV3 in series | |
 | RV1–RV3 | leds | 500R trimmer | Bypassed by JP13–JP15 | 0–500 Ω in series with D1–D3 | For a current limit if the rail goes to 2.5 V (≈ 220 Ω). |
 

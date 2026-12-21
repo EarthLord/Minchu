@@ -27,6 +27,11 @@ The eval board lays out both options so the fallback can be tested: a 0 Ω DVDD�
 buck must not have DVDD tied to its input. The earring board gets only the option that eval
 testing selects.
 
+**Amendment 2026-12-21:** the eval board no longer lays out the buck. The BG27 draws little next
+to the LEDs, so the buck's saving at 2.5 V is estimated from the datasheet after bench tests. Both
+1.79 V and 2.5 V run with the DC-DC unused (DVDD tied to VREGVDD; allowed up to 3.8 V). DC-DC
+bypass mode was rejected: it needs VREGVDD ≥ 1.8 V, against 1.71 V with DVDD shorted.
+
 ## Consequences
 
 - **Thin margin.** The BG27 minimum in this mode is 1.71 V. The AEM10330 normally holds 1.75–1.82 V,
