@@ -1142,6 +1142,16 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 48.26) (xy 63.5 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "461ff0df-9887-4ff9-aeab-e5d455532f3f")
+	)
+	(wire
+		(pts
 			(xy 81.28 101.6) (xy 83.82 101.6)
 		)
 		(stroke
@@ -1189,6 +1199,16 @@
 			(type default)
 		)
 		(uuid "69694163-77f5-44fd-ba31-706975249f2f")
+	)
+	(wire
+		(pts
+			(xy 63.5 43.18) (xy 71.12 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d5e5a8c-2a1c-4f76-847f-d249ca1be11e")
 	)
 	(wire
 		(pts
@@ -1282,6 +1302,16 @@
 	)
 	(wire
 		(pts
+			(xy 58.42 40.64) (xy 58.42 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0159d00-e399-4c81-a6a5-2aeac2b61df3")
+	)
+	(wire
+		(pts
 			(xy 60.96 60.96) (xy 60.96 81.28)
 		)
 		(stroke
@@ -1289,6 +1319,16 @@
 			(type default)
 		)
 		(uuid "c98d4dc8-d3a7-4aff-a12f-fe0ae96fe0fa")
+	)
+	(wire
+		(pts
+			(xy 43.18 40.64) (xy 48.26 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc616239-a309-4f37-95c4-a726c3857b0f")
 	)
 	(wire
 		(pts
@@ -1359,6 +1399,16 @@
 			(type default)
 		)
 		(uuid "faaecf48-6cd9-4ef9-bd1b-7a051e449efa")
+	)
+	(wire
+		(pts
+			(xy 60.96 58.42) (xy 60.96 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcd89211-9324-4b51-9523-3352018e293d")
 	)
 	(wire
 		(pts
@@ -8231,6 +8281,16 @@
 		)
 		(uuid "6d4cf96e-22a3-4651-9176-68b2119d9988")
 	)
+	(label "1V79"
+		(at 58.42 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9cf01933-d3c2-4825-aa59-adc590db7e74")
+	)
 	(label "LED2"
 		(at 101.6 101.6 0)
 		(effects
@@ -8241,6 +8301,16 @@
 		)
 		(uuid "cd0985f7-8de1-4295-a02c-51b376a37d31")
 	)
+	(label "VLED"
+		(at 60.96 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d52ca009-57d0-4789-8ee8-614c3b47ba63")
+	)
 	(label "LED1"
 		(at 101.6 81.28 0)
 		(effects
@@ -8250,6 +8320,17 @@
 			(justify left bottom)
 		)
 		(uuid "d6e546c9-e2ea-40e1-bec7-e5e33c739c49")
+	)
+	(hierarchical_label "VBOOST"
+		(shape input)
+		(at 71.12 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cd2f927c-2c6e-4347-9a88-71c34c9cb04e")
 	)
 	(hierarchical_label "1V79_IN"
 		(shape input)
@@ -9743,87 +9824,6 @@
 				)
 			)
 		)
-	)
-	(wire
-		(pts
-			(xy 43.18 40.64) (xy 48.26 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc616239-a309-4f37-95c4-a726c3857b0f")
-	)
-	(label "1V79"
-		(at 58.42 40.64 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9cf01933-d3c2-4825-aa59-adc590db7e74")
-	)
-	(wire
-		(pts
-			(xy 58.42 40.64) (xy 58.42 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c0159d00-e399-4c81-a6a5-2aeac2b61df3")
-	)
-	(wire
-		(pts
-			(xy 63.5 48.26) (xy 63.5 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "461ff0df-9887-4ff9-aeab-e5d455532f3f")
-	)
-	(wire
-		(pts
-			(xy 63.5 43.18) (xy 71.12 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6d5e5a8c-2a1c-4f76-847f-d249ca1be11e")
-	)
-	(hierarchical_label "VBOOST"
-		(shape input)
-		(at 71.12 43.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "cd2f927c-2c6e-4347-9a88-71c34c9cb04e")
-	)
-	(wire
-		(pts
-			(xy 60.96 58.42) (xy 60.96 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fcd89211-9324-4b51-9523-3352018e293d")
-	)
-	(label "VLED"
-		(at 60.96 60.96 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d52ca009-57d0-4789-8ee8-614c3b47ba63")
 	)
 	(symbol
 		(lib_id "minchu:SW_SPDT")

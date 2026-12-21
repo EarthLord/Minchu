@@ -381,10 +381,13 @@ Firmware-relevant rules from these notes are collected in
      - VOUT set by R25 on VSEL, read at start-up only: 294k = 2.0 V (fitted), 237k = 2.2 V; no
        2.1 V step. 2.0 V cuts the GPIO-side drop and still lets a GPIO high (1.79 V) turn the LED
        off; 2.2 V covers the whole VF bin. EN tied to the input: JP16 powers and enables it.
-     - L4 1 µH Murata DFE201610E-1R0M=P2 (C161082, Isat 2.7 A). The inductor ripple is a fixed
-       ~350 mA per pulse at any limit; the limit sets the pulse rate. C48 22 µF on the input supplies
-       the peaks so the AEM and an ammeter at JP16 see the average. C49 22 µF on VOUT (≥ 4 µF
-       effective). Start-up runs at ~80 mA average for < 1 ms (C48 and the 1V79 caps cover it).
+     - L4 1 µH Murata DFE18SAN1R0MG0L (C560043; 1.6 × 0.8 × 0.6 mm metal alloy, Isat 2.1 A,
+       DCR 128 mΩ). Smaller 1 µH parts are multilayer ferrite with ≥ 300 mΩ or saturate below the
+       ~350 mA peaks; the extra DCR over a 2016 part costs about 1 % at LED currents.
+       The inductor ripple is a fixed ~350 mA per pulse at any limit; the limit sets the pulse
+       rate. C48 22 µF on the input supplies the peaks so the AEM and an ammeter at JP16 see
+       the average. C49 22 µF on VOUT (≥ 4 µF effective). Start-up runs at ~80 mA average for
+       < 1 ms (C48 and the 1V79 caps cover it).
      - Footprint `Texas_DSBGA-6_0.88x1.268mm_Layout2x3_P0.4mm` (0.4 mm pitch, 0.2 mm NSMD pads).
      - **Earring candidate:** TPS612993 (50 mA, 38–62 mA limit, same package), not stocked at
        JLC; TPSM81299 module (inductor inside) once its low-limit versions reach production.

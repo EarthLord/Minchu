@@ -34,7 +34,7 @@ model is in `3D_models/`.
 | `L_0201_0603Metric` | L3, L2 (RF match) | Generic chip | Murata LQP03HQ, 0201 (earring size). |
 | `L_0402_1005Metric` | FB2, FB3 | Generic chip | |
 | `L_1008_2520Metric` | L1 (AEM10330 inductor) | Generic 1008 | Not the exact Murata land. Copper-pour keep-out under it on the board. |
-| `L_Murata_DFE201610P` | L4 (boost inductor, DFE201610E-1R0M=P2) | Murata DFE201610P | Same 2.0 × 1.6 mm land as the DFE201610E. |
+| `L_Murata_DFE201610P` | Unused (was L4 as BG27 DC-DC, then boost inductor) | Murata DFE201610P | |
 | `Texas_DSBGA-6_0.88x1.268mm_Layout2x3_P0.4mm` | U10 (TPS612994YBHR, YBH) | TI YBH0006-C03, TPS61299 datasheet rev G | **Modified** copy of KiCad's `Texas_DSBGA-6_0.855x1.255mm_Layout2x3_P0.4mm_LevelB`: pads Ø 0.2 NSMD with 0.05 mask margin (was Ø 0.23), paste 0.21 mm squares (was 0.15), courtyard ±0.8 × ±1.0 (was ±1.43 × ±1.63), fab outline to the 0.88 × 1.268 body. 3D model is the stock `WLCSP-6_1.46x1.1mm_Layout3x2_P0.4mm`, turned 90° (larger stand-in). |
 | `Crystal_SMD_WE_IQXC-26-4Pin_1.6x1.2mm` | Y1 (38.4 MHz HFXO, NDK NX1612SD) | NDK NX1612SD land pattern | Stock KiCad, unchanged. Pads 0.75 × 0.6 at 1.05 × 0.8 vs NDK 0.75 × 0.65 at 1.05 × 0.75: same outer extent, 0.2 mm gap instead of 0.1. Used with the `Crystal_GND24` symbol: pads 2 (cover) and 4 (thermistor) on GND. |
 | `Crystal_SMD_2016-4Pin_2.0x1.6mm_Xtal13` | Unused (was Y1, TZ3398B) | KiCad 2016 4-pin | Pads renumbered for the 2-pin `Crystal` symbol (crystal on pads 1–2). |
@@ -44,7 +44,7 @@ model is in `3D_models/`.
 | `KXOB121K04F` | Solar cell | Added by hand | Model is `3D_models/KXOB061K08F-TR.stp`, a different KXOB cell (stand-in). |
 | `SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm`, `SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm` | JP2–JP5 use the open one; the bridged one is unused (was JP9) | KiCad Jumper library | Excluded from BOM and position files. The bridged one has a trace between the pads; cut it to open. |
 | `R_0805_2012Metric`, `R_1206_3216Metric` | 14 Ω Qwiic source resistor (0805), 10 Ω bank resistor (1206) | Generic chip | |
-| `L_0603_1608Metric` | FB1 ferrite bead (0603) | Generic chip | KiCad has no separate ferrite footprint. |
+| `L_0603_1608Metric` | FB1 ferrite bead (0603), L4 boost inductor (Murata DFE18SAN1R0MG0L) | Generic chip | KiCad has no separate ferrite footprint. Check L4 against Murata's DFE18SAN land pattern before ordering. |
 | `Fiducial_1mm_Mask2mm` | FID1–FID3 | — | |
 | `PinHeader_1x02_P2.54mm_Vertical` | 2-pin header jumpers (PZ254V-11-02P): JP1, JP6, JP9–JP11, JP13–JP16 | Generic 1 × 2, 2.54 mm | |
 | `SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm` | 3-pad jumpers defaulting to A–C | KiCad Jumper library | Pads 1–2 (A–C) bridged by a trace. |

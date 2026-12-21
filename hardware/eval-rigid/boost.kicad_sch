@@ -9,7 +9,6 @@
 		(comment 1 "CERN-OHL-W-2.0")
 	)
 	(lib_symbols
-
 		(symbol "minchu:C"
 			(pin_numbers
 				(hide yes)
@@ -165,7 +164,6 @@
 			)
 			(embedded_fonts no)
 		)
-
 		(symbol "minchu:GND"
 			(power global)
 			(pin_numbers
@@ -281,7 +279,6 @@
 			)
 			(embedded_fonts no)
 		)
-
 		(symbol "minchu:Jumper_2_Open"
 			(pin_numbers
 				(hide yes)
@@ -448,7 +445,6 @@
 			)
 			(embedded_fonts no)
 		)
-
 		(symbol "minchu:L"
 			(pin_numbers
 				(hide yes)
@@ -627,7 +623,6 @@
 			)
 			(embedded_fonts no)
 		)
-
 		(symbol "minchu:R"
 			(pin_numbers
 				(hide yes)
@@ -768,7 +763,217 @@
 			)
 			(embedded_fonts no)
 		)
-
+		(symbol "minchu:TPS61299_YBH"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 1.27 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "TPS61299_YBH"
+				(at 1.27 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "minchu:Texas_DSBGA-6_0.88x1.268mm_Layout2x3_P0.4mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps61299.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Synchronous boost converter, 95 nA IQ, 0.5-5.5 V in, 1.8-5.5 V out set by VSEL resistor, average input current limit by version (TPS612993 50 mA, TPS612994 100 mA, TPS61299 1.2 A), true disconnect at EN low. YBH DSBGA-6, 1.2 x 0.8 mm, 0.4 mm pitch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "boost step-up DC-DC TPS61299 TPS612993 TPS612994 input current limit"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Texas*DSBGA*6*P0.4mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPS61299_YBH_0_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 7.62 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TPS61299_YBH_1_1"
+				(pin power_in line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 7.62 270)
+					(length 2.54)
+					(name "SW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "C1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "VSEL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "C2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "minchu:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -892,218 +1097,17 @@
 			)
 			(embedded_fonts no)
 		)
-
-		(symbol "minchu:TPS61299_YBH"
-			(pin_names
-				(offset 0.254)
+	)
+	(text "• U10 TPS612994: boost for the LED anodes; SW5 on the leds sheet selects it\n• 100 mA average input limit (80–120 mA) keeps the AEM10330 LOAD (60 mA typ)\n   near its rating; start-up runs at ~80 mA for < 1 ms, covered by C48 and the 1V79 caps\n• R25 on VSEL sets VOUT, read at start-up only: 294k = 2.0 V, 237k = 2.2 V\n   (2.1 V not available); keep VSEL < 10 pF, R25 next to U10\n• EN tied to VIN: JP16 fitted = boost on; remove JP16 to turn it off\n   or to measure its input current with an ammeter\n• L4 1u: fixed ~350 mA peak ripple per pulse; C48 (22u) supplies the peaks so\n   the AEM and an ammeter at JP16 see the average. Keep the C48–L4–U10 loop tight\n• C49 22u: ≥ 4 µF effective at VOUT (datasheet minimum)\n• Earring candidate: TPS612993 (50 mA limit), same YBH package"
+		(exclude_from_sim no)
+		(at 25.4 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 1.27 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "TPS61299_YBH"
-				(at 1.27 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "minchu:Texas_DSBGA-6_0.88x1.268mm_Layout2x3_P0.4mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps61299.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Synchronous boost converter, 95 nA IQ, 0.5-5.5 V in, 1.8-5.5 V out set by VSEL resistor, average input current limit by version (TPS612993 50 mA, TPS612994 100 mA, TPS61299 1.2 A), true disconnect at EN low. YBH DSBGA-6, 1.2 x 0.8 mm, 0.4 mm pitch"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "boost step-up DC-DC TPS61299 TPS612993 TPS612994 input current limit"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Texas*DSBGA*6*P0.4mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TPS61299_YBH_0_1"
-				(rectangle
-					(start -7.62 5.08)
-					(end 7.62 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "TPS61299_YBH_1_1"
-				(pin power_in line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 -2.54 0)
-					(length 2.54)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "C1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 7.62 270)
-					(length 2.54)
-					(name "SW"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name "VOUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 -2.54 180)
-					(length 2.54)
-					(name "VSEL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "C2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
+			(justify left top)
 		)
+		(uuid "0e57102a-d8bf-4d7b-87ef-4456347b2028")
 	)
 	(text "LED BOOST"
 		(exclude_from_sim no)
@@ -1117,16 +1121,195 @@
 		)
 		(uuid "133507e0-bd3d-4c9c-be2a-11b56953f1b4")
 	)
-	(text "• U10 TPS612994: boost for the LED anodes; SW5 on the leds sheet selects it\n• 100 mA average input limit (80–120 mA) keeps the AEM10330 LOAD (60 mA typ)\n   near its rating; start-up runs at ~80 mA for < 1 ms, covered by C48 and the 1V79 caps\n• R25 on VSEL sets VOUT, read at start-up only: 294k = 2.0 V, 237k = 2.2 V\n   (2.1 V not available); keep VSEL < 10 pF, R25 next to U10\n• EN tied to VIN: JP16 fitted = boost on; remove JP16 to turn it off\n   or to measure its input current with an ammeter\n• L4 1u: fixed ~350 mA peak ripple per pulse; C48 (22u) supplies the peaks so\n   the AEM and an ammeter at JP16 see the average. Keep the C48–L4–U10 loop tight\n• C49 22u: ≥ 4 µF effective at VOUT (datasheet minimum)\n• Earring candidate: TPS612993 (50 mA limit), same YBH package"
-		(exclude_from_sim no)
-		(at 25.4 101.6 0)
+	(junction
+		(at 60.96 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2ac45232-652b-4d20-b24c-7d73986d1155")
+	)
+	(junction
+		(at 73.66 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "64445fde-440d-4917-aad8-f9e839deda46")
+	)
+	(junction
+		(at 121.92 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7c5c6f1f-b4a9-4edb-b929-919d80a31697")
+	)
+	(junction
+		(at 114.3 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "81548c1b-ac75-444f-a3dc-6829448acfce")
+	)
+	(junction
+		(at 73.66 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9d177b86-61fc-47fd-8318-99233acaddf7")
+	)
+	(wire
+		(pts
+			(xy 114.3 73.66) (xy 121.92 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "055a7349-989a-4992-9a34-0490061313ed")
+	)
+	(wire
+		(pts
+			(xy 99.06 73.66) (xy 114.3 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "170b6f7c-08fb-4baf-8c7d-f15c59d00130")
+	)
+	(wire
+		(pts
+			(xy 99.06 78.74) (xy 104.14 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3131007f-3b6b-427e-807b-d8ae07ccc9ba")
+	)
+	(wire
+		(pts
+			(xy 121.92 73.66) (xy 129.54 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3dbfa394-310e-490b-985f-9b6737f211f4")
+	)
+	(wire
+		(pts
+			(xy 73.66 78.74) (xy 78.74 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "429fc31b-c6a6-4063-8f8d-5e2dfa794470")
+	)
+	(wire
+		(pts
+			(xy 60.96 60.96) (xy 73.66 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47363419-7a35-4dd9-bff1-ae31f936eb4e")
+	)
+	(wire
+		(pts
+			(xy 73.66 73.66) (xy 78.74 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56f54622-d851-4367-974c-cc2fb4adbf21")
+	)
+	(wire
+		(pts
+			(xy 73.66 60.96) (xy 73.66 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e796f79-19d1-4126-ac61-1fa92091f8ff")
+	)
+	(wire
+		(pts
+			(xy 73.66 73.66) (xy 73.66 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7dc75e1f-6a14-43f0-8679-6871ecdfdc28")
+	)
+	(wire
+		(pts
+			(xy 88.9 60.96) (xy 88.9 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d4a7950-7c49-4818-b404-adeb2d5ecb44")
+	)
+	(wire
+		(pts
+			(xy 38.1 60.96) (xy 43.18 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f6aa6c9-b43b-477a-a79e-a0dd1497bb19")
+	)
+	(wire
+		(pts
+			(xy 53.34 60.96) (xy 60.96 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a25a0474-8ff0-4814-aacc-b17704bbb19d")
+	)
+	(wire
+		(pts
+			(xy 60.96 60.96) (xy 60.96 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be3a04d3-6e0d-4266-8d82-08656ef87f64")
+	)
+	(wire
+		(pts
+			(xy 114.3 73.66) (xy 114.3 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e36a313d-1e84-48d6-b185-a09db574ed76")
+	)
+	(wire
+		(pts
+			(xy 73.66 60.96) (xy 81.28 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4045579-d794-4b02-940d-733299a0f51f")
+	)
+	(label "1V79"
+		(at 53.34 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left top)
+			(justify left bottom)
 		)
-		(uuid "0e57102a-d8bf-4d7b-87ef-4456347b2028")
+		(uuid "7cb07230-cab7-435c-8ef4-b509235b566a")
 	)
 	(hierarchical_label "1V79_IN"
 		(shape input)
@@ -1139,15 +1322,16 @@
 		)
 		(uuid "7c189db0-61b6-4be4-b66a-cc211d8173b5")
 	)
-	(wire
-		(pts
-			(xy 38.1 60.96) (xy 43.18 60.96)
+	(hierarchical_label "VBOOST"
+		(shape output)
+		(at 129.54 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
 		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f6aa6c9-b43b-477a-a79e-a0dd1497bb19")
+		(uuid "be860a86-b3fd-4510-99f7-c9244773cb70")
 	)
 	(symbol
 		(lib_id "minchu:Jumper_2_Open")
@@ -1261,71 +1445,9 @@
 			)
 		)
 	)
-	(label "1V79"
-		(at 53.34 60.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7cb07230-cab7-435c-8ef4-b509235b566a")
-	)
-	(wire
-		(pts
-			(xy 53.34 60.96) (xy 60.96 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a25a0474-8ff0-4814-aacc-b17704bbb19d")
-	)
-	(wire
-		(pts
-			(xy 60.96 60.96) (xy 73.66 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47363419-7a35-4dd9-bff1-ae31f936eb4e")
-	)
-	(wire
-		(pts
-			(xy 73.66 60.96) (xy 81.28 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f4045579-d794-4b02-940d-733299a0f51f")
-	)
-	(junction
-		(at 60.96 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2ac45232-652b-4d20-b24c-7d73986d1155")
-	)
-	(junction
-		(at 73.66 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9d177b86-61fc-47fd-8318-99233acaddf7")
-	)
-	(wire
-		(pts
-			(xy 60.96 60.96) (xy 60.96 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be3a04d3-6e0d-4266-8d82-08656ef87f64")
-	)
 	(symbol
-		(lib_id "minchu:C")
-		(at 60.96 66.04 0)
+		(lib_id "minchu:R")
+		(at 104.14 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1333,9 +1455,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9898bba5-18ae-4e47-8e6a-e1e6a1f50ae7")
-		(property "Reference" "C48"
-			(at 63.5 64.77 0)
+		(uuid "10d9c909-a408-408b-9990-7266bfa15656")
+		(property "Reference" "R25"
+			(at 106.68 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1345,8 +1467,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u"
-			(at 63.5 67.31 0)
+		(property "Value" "294k"
+			(at 106.68 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1356,8 +1478,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "minchu:C_0603_1608Metric"
-			(at 60.96 66.04 0)
+		(property "Footprint" "minchu:R_0603_1608Metric"
+			(at 104.14 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1368,7 +1490,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 66.04 0)
+			(at 104.14 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1378,8 +1500,8 @@
 				)
 			)
 		)
-		(property "Description" "22µF 6.3V X5R ±20% 0603 MLCC"
-			(at 60.96 66.04 0)
+		(property "Description" "294kΩ ±1% 100mW 0603 thick film resistor"
+			(at 104.14 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1389,8 +1511,8 @@
 				)
 			)
 		)
-		(property "Function" "Boost input capacitor: supplies the ~350 mA inductor peaks so the 1V79 rail and an ammeter at JP16 see the average (≥ 2.2 µF effective needed)"
-			(at 60.96 66.04 0)
+		(property "Function" "VSEL resistor: sets VBOOST to 2.0 V (237k for 2.2 V)"
+			(at 104.14 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1400,8 +1522,8 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C59461"
-			(at 60.96 66.04 0)
+		(property "JLC_PN" "C25813"
+			(at 104.14 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1411,8 +1533,8 @@
 				)
 			)
 		)
-		(property "PN" "CL10A226MQ8NRNC"
-			(at 60.96 66.04 0)
+		(property "PN" "0603WAF2943T5E"
+			(at 104.14 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1423,15 +1545,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "c008eef0-53e3-49e0-ad55-a32c8e0c61bd")
+			(uuid "689bc471-dc40-41fc-b661-629838a422de")
 		)
 		(pin "2"
-			(uuid "68580015-5566-4775-b0b7-cc7fdc3b8861")
+			(uuid "bbbf7a60-9b1a-4713-80f0-931b9e858129")
 		)
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/7b3c2e51-4d0a-4f1e-9c62-5a1b8e0d4c17"
-					(reference "C48")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -1439,7 +1561,7 @@
 	)
 	(symbol
 		(lib_id "minchu:GND")
-		(at 60.96 69.85 0)
+		(at 88.9 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1447,9 +1569,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "778dc1b3-581b-41b5-8bb9-3dcd2fe66b75")
-		(property "Reference" "#PWR081"
-			(at 60.96 76.2 0)
+		(uuid "358b14a4-c46d-4d82-8d60-56e9a6af1de1")
+		(property "Reference" "#PWR082"
+			(at 88.9 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1460,7 +1582,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 60.96 73.66 0)
+			(at 88.9 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1470,7 +1592,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 60.96 69.85 0)
+			(at 88.9 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1481,7 +1603,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 69.85 0)
+			(at 88.9 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1492,7 +1614,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 60.96 69.85 0)
+			(at 88.9 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1503,62 +1625,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "551c8706-7df8-436d-96c3-de74ddf673ea")
+			(uuid "7b53bb99-4d50-4a69-811c-f32d20531838")
 		)
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/7b3c2e51-4d0a-4f1e-9c62-5a1b8e0d4c17"
-					(reference "#PWR081")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
 		)
-	)
-	(wire
-		(pts
-			(xy 73.66 60.96) (xy 73.66 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6e796f79-19d1-4126-ac61-1fa92091f8ff")
-	)
-	(wire
-		(pts
-			(xy 73.66 73.66) (xy 73.66 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7dc75e1f-6a14-43f0-8679-6871ecdfdc28")
-	)
-	(junction
-		(at 73.66 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "64445fde-440d-4917-aad8-f9e839deda46")
-	)
-	(wire
-		(pts
-			(xy 73.66 73.66) (xy 78.74 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56f54622-d851-4367-974c-cc2fb4adbf21")
-	)
-	(wire
-		(pts
-			(xy 73.66 78.74) (xy 78.74 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "429fc31b-c6a6-4063-8f8d-5e2dfa794470")
 	)
 	(symbol
 		(lib_id "minchu:L")
@@ -1582,7 +1658,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 85.09 64.77 90)
+			(at 85.09 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1591,7 +1667,7 @@
 				)
 			)
 		)
-		(property "Footprint" "minchu:L_Murata_DFE201610P"
+		(property "Footprint" "minchu:L_0603_1608Metric"
 			(at 85.09 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -1613,7 +1689,7 @@
 				)
 			)
 		)
-		(property "Description" "1µH ±20% 2.7A 57mΩ 2.0 x 1.6 x 1.0 mm power inductor"
+		(property "Description" "1µH ±20% 2.1A 128mΩ 1.6 x 0.8 x 0.6 mm metal alloy power inductor"
 			(at 85.09 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -1624,7 +1700,7 @@
 				)
 			)
 		)
-		(property "Function" "Boost inductor, 1 µH per TPS61299 datasheet; Isat well above the 350 mA peak ripple"
+		(property "Function" "Boost inductor, 1 µH per TPS61299 datasheet; Isat 2.1 A, well above the ~350 mA peak ripple"
 			(at 85.09 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -1635,7 +1711,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C161082"
+		(property "JLC_PN" "C560043"
 			(at 85.09 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -1646,7 +1722,7 @@
 				)
 			)
 		)
-		(property "PN" "DFE201610E-1R0M=P2"
+		(property "PN" "DFE18SAN1R0MG0L"
 			(at 85.09 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -1672,15 +1748,82 @@
 			)
 		)
 	)
-	(wire
-		(pts
-			(xy 88.9 60.96) (xy 88.9 68.58)
+	(symbol
+		(lib_id "minchu:GND")
+		(at 104.14 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "47b2211e-b075-4f9f-bcb6-939c8c8e2ac4")
+		(property "Reference" "#PWR083"
+			(at 104.14 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(stroke
-			(width 0)
-			(type default)
+		(property "Value" "GND"
+			(at 104.14 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(uuid "8d4a7950-7c49-4818-b404-adeb2d5ecb44")
+		(property "Footprint" ""
+			(at 104.14 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e073c5cb-5963-43b0-a30c-e92b768230fd")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/7b3c2e51-4d0a-4f1e-9c62-5a1b8e0d4c17"
+					(reference "#PWR083")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "minchu:TPS61299_YBH")
@@ -1810,7 +1953,7 @@
 	)
 	(symbol
 		(lib_id "minchu:GND")
-		(at 88.9 83.82 0)
+		(at 60.96 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1818,9 +1961,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "358b14a4-c46d-4d82-8d60-56e9a6af1de1")
-		(property "Reference" "#PWR082"
-			(at 88.9 90.17 0)
+		(uuid "778dc1b3-581b-41b5-8bb9-3dcd2fe66b75")
+		(property "Reference" "#PWR081"
+			(at 60.96 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1831,7 +1974,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 88.9 87.63 0)
+			(at 60.96 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1841,7 +1984,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 83.82 0)
+			(at 60.96 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1852,7 +1995,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 83.82 0)
+			(at 60.96 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1863,7 +2006,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 88.9 83.82 0)
+			(at 60.96 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1874,273 +2017,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "7b53bb99-4d50-4a69-811c-f32d20531838")
+			(uuid "551c8706-7df8-436d-96c3-de74ddf673ea")
 		)
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/7b3c2e51-4d0a-4f1e-9c62-5a1b8e0d4c17"
-					(reference "#PWR082")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
 		)
-	)
-	(wire
-		(pts
-			(xy 99.06 78.74) (xy 104.14 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3131007f-3b6b-427e-807b-d8ae07ccc9ba")
-	)
-	(symbol
-		(lib_id "minchu:R")
-		(at 104.14 82.55 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "10d9c909-a408-408b-9990-7266bfa15656")
-		(property "Reference" "R25"
-			(at 106.68 81.28 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "294k"
-			(at 106.68 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "minchu:R_0603_1608Metric"
-			(at 104.14 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 104.14 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "294kΩ ±1% 100mW 0603 thick film resistor"
-			(at 104.14 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" "VSEL resistor: sets VBOOST to 2.0 V (237k for 2.2 V)"
-			(at 104.14 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC_PN" "C25813"
-			(at 104.14 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" "0603WAF2943T5E"
-			(at 104.14 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "689bc471-dc40-41fc-b661-629838a422de")
-		)
-		(pin "2"
-			(uuid "bbbf7a60-9b1a-4713-80f0-931b9e858129")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/7b3c2e51-4d0a-4f1e-9c62-5a1b8e0d4c17"
-					(reference "R25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "minchu:GND")
-		(at 104.14 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "47b2211e-b075-4f9f-bcb6-939c8c8e2ac4")
-		(property "Reference" "#PWR083"
-			(at 104.14 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 104.14 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 104.14 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 104.14 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 104.14 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e073c5cb-5963-43b0-a30c-e92b768230fd")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/7b3c2e51-4d0a-4f1e-9c62-5a1b8e0d4c17"
-					(reference "#PWR083")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 99.06 73.66) (xy 114.3 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "170b6f7c-08fb-4baf-8c7d-f15c59d00130")
-	)
-	(wire
-		(pts
-			(xy 114.3 73.66) (xy 121.92 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "055a7349-989a-4992-9a34-0490061313ed")
-	)
-	(wire
-		(pts
-			(xy 121.92 73.66) (xy 129.54 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3dbfa394-310e-490b-985f-9b6737f211f4")
-	)
-	(junction
-		(at 114.3 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "81548c1b-ac75-444f-a3dc-6829448acfce")
-	)
-	(junction
-		(at 121.92 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7c5c6f1f-b4a9-4edb-b929-919d80a31697")
-	)
-	(wire
-		(pts
-			(xy 114.3 73.66) (xy 114.3 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e36a313d-1e84-48d6-b185-a09db574ed76")
 	)
 	(symbol
 		(lib_id "minchu:C")
-		(at 114.3 78.74 0)
+		(at 60.96 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2148,9 +2038,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "fb17dee1-efec-4812-9e06-2adf52fac1d3")
-		(property "Reference" "C49"
-			(at 116.84 77.47 0)
+		(uuid "9898bba5-18ae-4e47-8e6a-e1e6a1f50ae7")
+		(property "Reference" "C48"
+			(at 63.5 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2161,7 +2051,7 @@
 			)
 		)
 		(property "Value" "22u"
-			(at 116.84 80.01 0)
+			(at 63.5 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2172,7 +2062,7 @@
 			)
 		)
 		(property "Footprint" "minchu:C_0603_1608Metric"
-			(at 114.3 78.74 0)
+			(at 60.96 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2183,7 +2073,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 78.74 0)
+			(at 60.96 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2194,7 +2084,7 @@
 			)
 		)
 		(property "Description" "22µF 6.3V X5R ±20% 0603 MLCC"
-			(at 114.3 78.74 0)
+			(at 60.96 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2204,8 +2094,8 @@
 				)
 			)
 		)
-		(property "Function" "Boost output capacitor (≥ 4 µF effective at VOUT)"
-			(at 114.3 78.74 0)
+		(property "Function" "Boost input capacitor: supplies the ~350 mA inductor peaks so the 1V79 rail and an ammeter at JP16 see the average (≥ 2.2 µF effective needed)"
+			(at 60.96 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2216,7 +2106,7 @@
 			)
 		)
 		(property "JLC_PN" "C59461"
-			(at 114.3 78.74 0)
+			(at 60.96 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2227,7 +2117,7 @@
 			)
 		)
 		(property "PN" "CL10A226MQ8NRNC"
-			(at 114.3 78.74 0)
+			(at 60.96 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2238,92 +2128,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "869f5e19-04be-45a2-8933-5e661739faeb")
+			(uuid "c008eef0-53e3-49e0-ad55-a32c8e0c61bd")
 		)
 		(pin "2"
-			(uuid "c4376fb8-8fb8-46ed-95c3-d3911c1e5c45")
+			(uuid "68580015-5566-4775-b0b7-cc7fdc3b8861")
 		)
 		(instances
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/7b3c2e51-4d0a-4f1e-9c62-5a1b8e0d4c17"
-					(reference "C49")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "minchu:GND")
-		(at 114.3 82.55 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bbdc2134-f118-40a9-9a6e-2891da34e95f")
-		(property "Reference" "#PWR084"
-			(at 114.3 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 114.3 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 114.3 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 114.3 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "73d96fd8-0370-43ea-8700-b77681de73ea")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/7b3c2e51-4d0a-4f1e-9c62-5a1b8e0d4c17"
-					(reference "#PWR084")
+					(reference "C48")
 					(unit 1)
 				)
 			)
@@ -2440,16 +2253,195 @@
 			)
 		)
 	)
-	(hierarchical_label "VBOOST"
-		(shape output)
-		(at 129.54 73.66 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+	(symbol
+		(lib_id "minchu:GND")
+		(at 114.3 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bbdc2134-f118-40a9-9a6e-2891da34e95f")
+		(property "Reference" "#PWR084"
+			(at 114.3 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
-			(justify left)
 		)
-		(uuid "be860a86-b3fd-4510-99f7-c9244773cb70")
+		(property "Value" "GND"
+			(at 114.3 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 114.3 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "73d96fd8-0370-43ea-8700-b77681de73ea")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/7b3c2e51-4d0a-4f1e-9c62-5a1b8e0d4c17"
+					(reference "#PWR084")
+					(unit 1)
+				)
+			)
+		)
 	)
-	(embedded_fonts no)
+	(symbol
+		(lib_id "minchu:C")
+		(at 114.3 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fb17dee1-efec-4812-9e06-2adf52fac1d3")
+		(property "Reference" "C49"
+			(at 116.84 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22u"
+			(at 116.84 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "minchu:C_0603_1608Metric"
+			(at 114.3 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "22µF 6.3V X5R ±20% 0603 MLCC"
+			(at 114.3 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Boost output capacitor (≥ 4 µF effective at VOUT)"
+			(at 114.3 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_PN" "C59461"
+			(at 114.3 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL10A226MQ8NRNC"
+			(at 114.3 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "869f5e19-04be-45a2-8933-5e661739faeb")
+		)
+		(pin "2"
+			(uuid "c4376fb8-8fb8-46ed-95c3-d3911c1e5c45")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/7b3c2e51-4d0a-4f1e-9c62-5a1b8e0d4c17"
+					(reference "C49")
+					(unit 1)
+				)
+			)
+		)
+	)
 )

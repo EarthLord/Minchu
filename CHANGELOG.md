@@ -10,7 +10,7 @@ Board revisions and firmware releases in one timeline. Newest first.
   the MSK one. PCB: Update PCB from Schematic with footprint update.
 
 - 2026-12-21: Optional LED boost on the eval board. New `boost` sheet: U10 TPS612994YBHR (100 mA
-  input limit, 2.0 V set by R25 294k), L4 1 µH DFE201610E, C48/C49 22 µF, TP21 on VBOOST, and
+  input limit, 2.0 V set by R25 294k), L4 1 µH Murata DFE18SAN1R0MG0L (1608), C48/C49 22 µF, TP21 on VBOOST, and
   JP16 (2-pin header) as its 1V79 input, current-measurement point and on/off. On the leds sheet
   SW5 (MSK12C02) picks the LED anode rail VLED: 1V79 through JP11 (default) or VBOOST. New
   library symbol `TPS61299_YBH` and footprint `Texas_DSBGA-6_0.88x1.268mm_Layout2x3_P0.4mm`.
