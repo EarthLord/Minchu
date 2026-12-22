@@ -4,6 +4,9 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-21: Accel SPI data lines renamed MOSI → COPI and MISO → CIPO (bus ACC_SPI{SCLK COPI
+  CIPO CS}, labels, TP13/TP14 values, PCB net names, firmware pin map, design notes).
+
 - 2026-12-21: All SPDT slide switches (SW1, SW3, new SW5) changed from Shou Han MSK12C02 to
   Würth 450404015514 (WS-SLSU: 300 mA 5 V, non-shorting/break-before-make, was 50 mA). New
   footprint `SW_SPDT_Wurth_WS-SLSU_450404015514` on Würth's land pattern, same pin positions as

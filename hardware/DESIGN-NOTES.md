@@ -347,7 +347,7 @@ Firmware-relevant rules from these notes are collected in
        pins 0–3 and EXTI4–7 to pins 4–7, so these don't clash.
      - PB02 SNS_STO: IADC0 (analog bus BEVEN0 → IADC0).
      - PC00–PC03 SPI on USART0 (EM0/EM1 only; port C keeps the A/B pins free).
-       Order PC00 CS, PC01 MISO, PC02 MOSI, PC03 SCLK matches the ADXL366 pads as placed, so the
+       Order PC00 CS, PC01 CIPO, PC02 COPI, PC03 SCLK matches the ADXL366 pads as placed, so the
        four tracks don't cross. USART0 can route to any port C pin.
      - PC04 EN_SLEEP (output state held in EM2); PC05 ST_STO_RDY (EM4WU7, optional EM4 wake).
      - PD00/PD01: LFXO crystal, or slow debug outputs probed at its tabs with the LFXO off (see Clocks).

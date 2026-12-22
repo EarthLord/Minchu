@@ -728,7 +728,7 @@
 				(justify left top)
 			)
 		)
-		(pin "ACC_SPI{SCLK MOSI MISO CS}" bidirectional
+		(pin "ACC_SPI{SCLK COPI CIPO CS}" bidirectional
 			(at 241.3 35.56 180)
 			(uuid "ffc503c5-57a3-4fea-b167-4ae162138cb6")
 			(effects
@@ -1088,7 +1088,7 @@
 				(justify left)
 			)
 		)
-		(pin "ACC_SPI{SCLK MOSI MISO CS}" bidirectional
+		(pin "ACC_SPI{SCLK COPI CIPO CS}" bidirectional
 			(at 218.44 35.56 0)
 			(uuid "67d1b858-7002-432b-b0bf-38a1e134e149")
 			(effects

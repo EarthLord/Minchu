@@ -48,6 +48,7 @@ touching a `.kicad_sch` or `.kicad_sym` file.
 | Paper | A4 |
 | Power symbols | GND only. Rails are labels named for their voltage or source (e.g. `1V8`, `3V3_USB`) |
 | Hierarchical pins | input, output or bidirectional; never passive |
+| SPI signal names | `SCLK`, `COPI`, `CIPO`, `CS`; never MOSI/MISO. Buses as `ACC_SPI{SCLK COPI CIPO CS}`. Same names in docs, test-point values and firmware |
 | Test points | In the sheet whose node they probe |
 | Design blocks | Not used |
 | Grid | Pin ends on 2.54 mm; two-pin parts centred so both ends land on grid |

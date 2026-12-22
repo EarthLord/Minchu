@@ -7323,7 +7323,7 @@
 				)
 				(uuid "be14cc11-1eb4-44b6-80cc-370f74841ccc")
 			)
-			(table_cell "ACC_SPI.MISO"
+			(table_cell "ACC_SPI.CIPO"
 				(exclude_from_sim no)
 				(at 114.3 168.91 0)
 				(size 27.94 3.81)
@@ -7374,7 +7374,7 @@
 				)
 				(uuid "8c3b383a-eeb9-4bd9-97ab-ed4917c46a02")
 			)
-			(table_cell "ACC_SPI.MOSI"
+			(table_cell "ACC_SPI.COPI"
 				(exclude_from_sim no)
 				(at 114.3 172.72 0)
 				(size 27.94 3.81)
@@ -7915,7 +7915,7 @@
 		)
 		(uuid "c0faf42c-2ce1-4071-8cbb-137c2d3e01f8")
 	)
-	(label "ACC_SPI.MOSI"
+	(label "ACC_SPI.COPI"
 		(at 162.56 116.84 0)
 		(effects
 			(font
@@ -7935,7 +7935,7 @@
 		)
 		(uuid "d88052f9-f45f-4fcc-a828-48a277db5ce9")
 	)
-	(label "ACC_SPI.MISO"
+	(label "ACC_SPI.CIPO"
 		(at 162.56 114.3 0)
 		(effects
 			(font
@@ -8033,7 +8033,7 @@
 		)
 		(uuid "b47cc178-c3fa-47f3-93d5-64c21e813dc3")
 	)
-	(hierarchical_label "ACC_SPI{SCLK MOSI MISO CS}"
+	(hierarchical_label "ACC_SPI{SCLK COPI CIPO CS}"
 		(shape bidirectional)
 		(at 195.58 111.76 0)
 		(effects

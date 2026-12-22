@@ -11160,7 +11160,7 @@
 		)
 		(uuid "12ea100e-36b3-4cfa-99c3-43385225042b")
 	)
-	(label "ACC_SPI.MOSI"
+	(label "ACC_SPI.COPI"
 		(at 86.36 78.74 0)
 		(effects
 			(font
@@ -11180,7 +11180,7 @@
 		)
 		(uuid "22a932f1-18f7-4eae-b5cb-16e7d4ef3e27")
 	)
-	(label "ACC_SPI.MISO"
+	(label "ACC_SPI.CIPO"
 		(at 91.44 109.22 0)
 		(effects
 			(font
@@ -11190,7 +11190,7 @@
 		)
 		(uuid "26ff61e3-aff1-4275-b7b0-4b2555bd2879")
 	)
-	(label "ACC_SPI.MISO"
+	(label "ACC_SPI.CIPO"
 		(at 86.36 81.28 0)
 		(effects
 			(font
@@ -11210,7 +11210,7 @@
 		)
 		(uuid "58fcb651-c0dc-4100-afbe-7fcbd49da07a")
 	)
-	(label "ACC_SPI.MOSI"
+	(label "ACC_SPI.COPI"
 		(at 73.66 109.22 0)
 		(effects
 			(font
@@ -11283,7 +11283,7 @@
 		)
 		(uuid "9cceb561-c89a-4039-8566-440d09174d35")
 	)
-	(hierarchical_label "ACC_SPI{SCLK MOSI MISO CS}"
+	(hierarchical_label "ACC_SPI{SCLK COPI CIPO CS}"
 		(shape bidirectional)
 		(at 55.88 71.12 180)
 		(effects
@@ -11773,7 +11773,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MISO"
+		(property "Value" "CIPO"
 			(at 93.98 103.378 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12106,7 +12106,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MOSI"
+		(property "Value" "COPI"
 			(at 76.2 103.378 0)
 			(show_name no)
 			(do_not_autoplace no)
