@@ -1,0 +1,55 @@
+(footprint "Logo_Minchu_Mark_5mm_CopperMask"
+	(version 20260206)
+	(generator "minchu_logo")
+	(layer "F.Cu")
+	(descr "Minchu mark, 5 x 5 mm, copper under solder mask, tone on tone")
+	(tags "logo minchu")
+	(property "Reference" "REF**"
+		(at 0 -3.50 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Logo_Minchu_Mark_5mm_CopperMask"
+		(at 0 3.50 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+	(fp_poly
+		(pts
+			(xy -0.1052 -2.4584) (xy -0.0542 -2.4901) (xy 0.0000 -2.5000) (xy 0.0542 -2.4901)
+			(xy 0.1052 -2.4584) (xy 2.4549 -0.1088) (xy 2.4863 -0.0635) (xy 2.4999 -0.0050)
+			(xy 2.4901 0.0542) (xy 2.4768 0.0812) (xy 2.4549 0.1088) (xy 0.1088 2.4549)
+			(xy 0.0635 2.4863) (xy 0.0050 2.4999) (xy -0.0542 2.4901) (xy -0.0855 2.4741)
+			(xy -0.1088 2.4549) (xy -0.3961 1.2438) (xy -0.3580 1.2215) (xy 0.9353 -0.0900)
+			(xy 0.9535 -0.1176) (xy 0.9598 -0.1500) (xy 0.9483 -0.1924) (xy 0.9264 -0.2172)
+			(xy 0.8859 -0.2339) (xy 0.1221 -0.2347) (xy 0.5005 -1.1395) (xy 0.5028 -1.1727)
+			(xy 0.4921 -1.2043) (xy 0.4702 -1.2293) (xy 0.4508 -1.2404) (xy 0.4070 -1.2460)
+			(xy 0.3755 -1.2352) (xy 0.3580 -1.2215) (xy -0.9353 0.0900) (xy -0.9535 0.1176)
+			(xy -0.9591 0.1390) (xy -0.9568 0.1720) (xy -0.9421 0.2016) (xy -0.9172 0.2233)
+			(xy -0.8859 0.2339) (xy -0.1236 0.2346) (xy -0.5005 1.1395) (xy -0.5028 1.1727)
+			(xy -0.4921 1.2043) (xy -0.4702 1.2293) (xy -0.4403 1.2440) (xy -0.3961 1.2438)
+			(xy -0.1088 2.4549) (xy -2.4549 0.1088) (xy -2.4863 0.0635) (xy -2.4999 0.0050)
+			(xy -2.4901 -0.0542) (xy -2.4741 -0.0855) (xy -2.4549 -0.1088)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+	)
+	(embedded_fonts no)
+)

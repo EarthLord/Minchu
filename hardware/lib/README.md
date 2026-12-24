@@ -46,6 +46,9 @@ model is in `3D_models/`.
 | `R_0805_2012Metric`, `R_1206_3216Metric` | 14 Ω Qwiic source resistor (0805), 10 Ω bank resistor (1206) | Generic chip | |
 | `L_0603_1608Metric` | FB1 ferrite bead (0603), L4 boost inductor (Murata DFE18SAN1R0MG0L) | Generic chip | KiCad has no separate ferrite footprint. Check L4 against Murata's DFE18SAN land pattern before ordering. |
 | `Fiducial_1mm_Mask2mm` | FID1–FID3 | — | |
+| `Logo_Minchu_QR_15mm_*`, `Logo_Minchu_QR_19mm_*` | Project logo, a QR code to `https://earthlord.github.io/minchu` | — | Two finishes: `SilkScreen`, `GoldSilk` (bare copper outer line, rigid boards only: a closed ring can't be cut in coverlay). For white silkscreen on dark mask. Board-only (no symbol, not in BOM or position files). Details: [`assets/logo/`](../../assets/logo/README.md). |
+| `Logo_Minchu_QR_15mm_Flex_*`, `Logo_Minchu_QR_19mm_Flex_*` | Project logo for flex with black coverlay | — | Two bolts: `CopperBolt` (bare copper), `PolyimideBolt` (coverlay opening, no copper, F.Cu rule area). Bare copper outer line in four bars. Board-only. |
+| `Logo_Minchu_Mark_5mm_*`, `Logo_Minchu_Mark_10mm_*` | Small mark, same diamond and bolt without the code | — | Four finishes: `SilkScreen`, `CopperMask`, `CopperBare`, `GoldSilk`. Board-only. |
 | `PinHeader_1x02_P2.54mm_Vertical` | 2-pin header jumpers (PZ254V-11-02P): JP1, JP6, JP9–JP11, JP13–JP16 | Generic 1 × 2, 2.54 mm | |
 | `SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm` | 3-pad jumpers defaulting to A–C | KiCad Jumper library | Pads 1–2 (A–C) bridged by a trace. |
 | `SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm` | Unused (was JP11, JP12 for the LFXO) | KiCad Jumper library | KiCad has no pads 2–3 bridged version: solder B–C at assembly. |
