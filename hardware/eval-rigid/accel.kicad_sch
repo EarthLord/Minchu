@@ -1075,7 +1075,7 @@
 		)
 		(uuid "58e1da1b-3160-4397-8a5d-29be83ee7608")
 	)
-	(text "• INT1 → PA05 (EM4WU0), INT2 → PB01 (EM4WU3): wake from\n   EM4, and feed PRS/LETIMER in EM2 (ports A/B only)\n• INT pins are push-pull with bus keepers: no pull resistors\n• TP16, TP17: scope the interrupts while tuning thresholds\n• TP12–TP15: SPI lines, for a logic analyser\n• SPI mode 0, 1–8 MHz, BG27 port C; I²C only if pins run short\n• R24 holds CS high while BG27 pins float (reset, programming);\n   bus keepers cover only SCLK and INT1/2. 1.8 µA while CS is low"
+	(text "• INT1 → PA05 (EM4WU0), INT2 → PB01 (EM4WU3): wake from\n   EM4, and feed PRS/LETIMER in EM2 (ports A/B only)\n• INT pins are push-pull with bus keepers: no pull resistors\n• TP16, TP17: scope the interrupts while tuning thresholds\n• TP12–TP15: SPI lines, for a logic analyser\n• SPI mode 0, 1–8 MHz, BG27 port C; I²C only if pins run short\n• R24 holds CS high while BG27 pins float (reset, programming);\n   bus keepers cover only SCLK and INT1/2. 1.2 µA while CS is low"
 		(exclude_from_sim no)
 		(at 182.88 68.58 0)
 		(effects
@@ -12740,7 +12740,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "1M5"
 			(at 80.01 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12773,7 +12773,7 @@
 				)
 			)
 		)
-		(property "Description" "1MΩ ±1% 100mW 0603 thick film resistor"
+		(property "Description" "1.5MΩ ±1% 100mW 0603 thick film resistor"
 			(at 77.47 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -12795,7 +12795,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C22935"
+		(property "JLC_PN" "C4172"
 			(at 77.47 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -12806,7 +12806,7 @@
 				)
 			)
 		)
-		(property "PN" "0603WAF1004T5E"
+		(property "PN" "0603WAF1504T5E"
 			(at 77.47 91.44 0)
 			(hide yes)
 			(show_name no)

@@ -1040,7 +1040,7 @@
 		)
 		(uuid "1e4c12c1-e2fc-4277-a012-2d6fa6eeac21")
 	)
-	(text "• Taps are on the harvester side of the INA228 shunts,\n   so the INA228s include the dividers' current\n• SRC reaches 3.3 V open-circuit on the Qwiic supply;\n   the earring only needs the cell's 2.76 V\n• JP7 on A–C also feeds ACMP0 (strong-light wake in EM2):\n   only the always-on divider works while the BG27 sleeps"
+	(text "• Taps are on the harvester side of the INA228 shunts,\n   so the INA228s include the dividers' current\n• SRC reaches 3.3 V open-circuit on the Qwiic supply;\n   the earring only needs the cell's 2.76 V\n• SNS_SRC also feeds ACMP0 (strong-light wake in EM2), so\n   SRC has only the always-on divider: no switched option"
 		(exclude_from_sim no)
 		(at 116.84 30.48 0)
 		(effects
@@ -1051,7 +1051,7 @@
 		)
 		(uuid "2b688d7f-17fd-4630-970b-2a53437e9a87")
 	)
-	(text "• U6/U7 TPS22917: ON high ≥ 1 V, so the 1.79 V GPIO drives it.\n   Off 10 nA typ (≤ 100 nA to 85 °C), on 0.5 µA\n• Rail-side switch: the ADC pin sits at 0 V while off. A low-side\n   switch would leave it at the rail, above IOVDD\n• VOUT is up 120–200 µs after ON (CT open). QOD open: the\n   200 kΩ divider discharges VOUT\n• No input cap: the load is µA, and SRC stays bare of capacitance\n• Smart pull-down holds ON low at power-up; R14 also keeps it\n   low if the BG27 resets with SNS_EN high\n• Below 1 V (dark SRC) the switch is unspecified: nothing to read"
+	(text "• U7 TPS22917: ON high ≥ 1 V, so the 1.79 V GPIO drives it.\n   Off 10 nA typ (≤ 100 nA to 85 °C), on 0.5 µA\n• Rail-side switch: the ADC pin sits at 0 V while off. A low-side\n   switch would leave it at the rail, above IOVDD\n• VOUT is up 120–200 µs after ON (CT open). QOD open: the\n   200 kΩ divider discharges VOUT\n• No input cap: the load is µA\n• Smart pull-down holds ON low at power-up; R14 also keeps it\n   low if the BG27 resets with SNS_EN high\n• Below 1 V on STO the switch is unspecified"
 		(exclude_from_sim no)
 		(at 116.84 53.34 0)
 		(effects
@@ -1062,7 +1062,7 @@
 		)
 		(uuid "2fb31725-75ce-4f0d-87da-2e8cc5b199a1")
 	)
-	(text "• C24/C25 sit on the high-value tap only. The IADC samples\n   0.9 pF at fADC/4: ≈ 4.4 MΩ average load at 250 kHz, close to\n   the 5 MΩ source, so it needs the reservoir. The divider is\n   always on, so the cap is always charged: no wait. τ = 0.5 s\n   only slows tracking (and averages MPPT sampling)\n• Switched tap has no cap: readable ≈ 0.2 ms after SNS_EN;\n   the 50 kΩ source reads ≈ 1 % low at that IADC load\n   (calibrate, or slow the ADC clock)\n• IADC: internal 1.21 V reference, analog gain 0.5 → 2.42 V\n   full scale; inputs stay below AVDD (1.79 V)\n• Humidity check: compare A and B readings over days"
+	(text "• C24/C25 sit on the always-on taps only. The IADC samples\n   0.9 pF at fADC/4 (≈ 4.4 MΩ average load at 250 kHz), so the\n   taps need a reservoir. Always on, so always charged: no wait\n• τ: SRC 1M5+1M5 75 ms, cuts the AEM's 5 ms VOC steps to\n   ≈ 20 mV (no ACMP0 false trips); STO 10M+10M 0.5 s\n• STO switched tap has no cap: readable ≈ 0.2 ms after SNS_EN;\n   the 50 kΩ source reads ≈ 1 % low at that IADC load\n   (calibrate, or slow the ADC clock)\n• IADC: internal 1.21 V reference, analog gain 0.5 → 2.42 V\n   full scale; inputs stay below AVDD (1.79 V)\n• Humidity check: compare JP8 A and B readings over days"
 		(exclude_from_sim no)
 		(at 116.84 86.36 0)
 		(effects
@@ -1073,7 +1073,7 @@
 		)
 		(uuid "7a132034-c59f-4559-88ab-06ef5302ece4")
 	)
-	(text "DIVIDER OPTIONS (per rail)"
+	(text "DIVIDER OPTIONS"
 		(exclude_from_sim no)
 		(at 116.84 127 0)
 		(effects
@@ -1085,7 +1085,7 @@
 		)
 		(uuid "c92247fb-2f88-4710-ab35-c0f2747d79ce")
 	)
-	(text "Switched: divider plus U6/U7's 0.5 µA; R14 adds 1.8 µA on SNS_EN. Off, U6/U7 add 10 nA typ.\nBoth dividers stay fitted; the jumper picks which one reaches the ADC."
+	(text "Switched (STO only): divider plus U7's 0.5 µA; R14 adds 1.2 µA on SNS_EN. Off, U7 adds 10 nA typ.\nOn STO both dividers stay fitted; JP8 picks which one reaches the ADC."
 		(exclude_from_sim no)
 		(at 116.84 140.97 0)
 		(effects
@@ -1096,7 +1096,7 @@
 		)
 		(uuid "c9a25318-8eb0-42b7-a47d-52e7731d8e02")
 	)
-	(text "SRC DIVIDERS (strong light)"
+	(text "SRC DIVIDER (strong light)"
 		(exclude_from_sim no)
 		(at 25.4 35.56 0)
 		(effects
@@ -1107,12 +1107,6 @@
 			(justify left bottom)
 		)
 		(uuid "ce7be1b2-772c-4ad8-b0da-027418222634")
-	)
-	(junction
-		(at 33.02 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "33d9ab72-4e5d-4815-b39a-d96819c5874f")
 	)
 	(junction
 		(at 76.2 53.34)
@@ -1139,12 +1133,6 @@
 		(uuid "841dea5f-c426-4fe2-9d48-d1aeab1b94b2")
 	)
 	(junction
-		(at 53.34 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8a1771f9-2ad5-4124-810b-a409cbcd3b1f")
-	)
-	(junction
 		(at 33.02 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1163,20 +1151,12 @@
 		(uuid "de87fe41-2c31-4679-99e5-995987aef8d6")
 	)
 	(no_connect
-		(at 50.8 53.34)
-		(uuid "5621cbd2-1d2a-45a4-a749-a6c5a70830d5")
-	)
-	(no_connect
 		(at 50.8 109.22)
 		(uuid "87f12eea-a37e-44e1-810f-7febe7538cee")
 	)
 	(no_connect
 		(at 50.8 111.76)
 		(uuid "adf90f8e-79da-4045-80e2-4843d4fa8330")
-	)
-	(no_connect
-		(at 50.8 55.88)
-		(uuid "d92db244-cab9-401a-b286-420e623ad390")
 	)
 	(wire
 		(pts
@@ -1187,16 +1167,6 @@
 			(type default)
 		)
 		(uuid "02a4e967-faf2-464f-ae86-4f1b30cbea70")
-	)
-	(wire
-		(pts
-			(xy 71.12 58.42) (xy 68.58 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08e9a0ee-a487-4f2f-bb24-4dacc79e7c9b")
 	)
 	(wire
 		(pts
@@ -1217,16 +1187,6 @@
 			(type default)
 		)
 		(uuid "2a43c3fa-21dd-4c19-a0b1-c5b2e2b83f2a")
-	)
-	(wire
-		(pts
-			(xy 33.02 50.8) (xy 35.56 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3bbd1d18-6230-43fc-b058-2a65735ab36f")
 	)
 	(wire
 		(pts
@@ -1280,7 +1240,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 53.34) (xy 71.12 58.42)
+			(xy 71.12 53.34) (xy 71.12 71.12)
 		)
 		(stroke
 			(width 0)
@@ -1320,16 +1280,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 58.42) (xy 58.42 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c3515af-abaf-40d5-965e-bb3e084eb22a")
-	)
-	(wire
-		(pts
 			(xy 71.12 114.3) (xy 68.58 114.3)
 		)
 		(stroke
@@ -1357,16 +1307,6 @@
 			(type default)
 		)
 		(uuid "a9a287fb-3f4d-492d-b383-6844c981d432")
-	)
-	(wire
-		(pts
-			(xy 35.56 55.88) (xy 30.48 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aac893ba-6692-42e9-9362-112e2a48784c")
 	)
 	(wire
 		(pts
@@ -1410,16 +1350,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 50.8) (xy 53.34 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c88b2e79-22d1-4cfa-9a58-c8f64e636941")
-	)
-	(wire
-		(pts
 			(xy 63.5 127) (xy 91.44 127)
 		)
 		(stroke
@@ -1440,16 +1370,6 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 45.72) (xy 33.02 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f118c674-cd56-4d5c-8e3f-b8de207d2f83")
-	)
-	(wire
-		(pts
 			(xy 45.72 154.94) (xy 50.8 154.94)
 		)
 		(stroke
@@ -1460,17 +1380,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 62.23) (xy 63.5 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f7856802-4317-42af-9b0c-94b271de4266")
-	)
-	(wire
-		(pts
-			(xy 63.5 71.12) (xy 91.44 71.12)
+			(xy 71.12 71.12) (xy 91.44 71.12)
 		)
 		(stroke
 			(width 0)
@@ -1517,7 +1427,7 @@
 				)
 				(uuid "93447f4b-d464-4e3a-a563-63eaf9d6a919")
 			)
-			(table_cell "JP7 / JP8"
+			(table_cell "JP8 (STO)"
 				(exclude_from_sim no)
 				(at 144.78 128.27 0)
 				(size 25.4 3.81)
@@ -1585,7 +1495,7 @@
 				)
 				(uuid "d078fae0-ed05-4f13-94e8-d123259599c8")
 			)
-			(table_cell "High-value (default)"
+			(table_cell "Always-on"
 				(exclude_from_sim no)
 				(at 116.84 132.08 0)
 				(size 27.94 3.81)
@@ -1602,7 +1512,7 @@
 				)
 				(uuid "496fd7a5-a18d-4281-9112-00b13b73e9a8")
 			)
-			(table_cell "A–C"
+			(table_cell "A–C (default)"
 				(exclude_from_sim no)
 				(at 144.78 132.08 0)
 				(size 25.4 3.81)
@@ -1619,7 +1529,7 @@
 				)
 				(uuid "21689eb4-654b-4ad8-8096-04a2920deb02")
 			)
-			(table_cell "10M + 10M"
+			(table_cell "SRC 1M5+1M5, STO 10M+10M"
 				(exclude_from_sim no)
 				(at 170.18 132.08 0)
 				(size 33.02 3.81)
@@ -1653,7 +1563,7 @@
 				)
 				(uuid "90665320-2c65-4571-a9c9-fb6baa5e9d19")
 			)
-			(table_cell "0.15–0.17 µA, always"
+			(table_cell "SRC 1.1 µA, STO 0.15 µA"
 				(exclude_from_sim no)
 				(at 233.68 132.08 0)
 				(size 43.18 3.81)
@@ -1704,7 +1614,7 @@
 				)
 				(uuid "0d0d7d0e-b4d3-41d5-b6f0-669efad4036a")
 			)
-			(table_cell "100k + 100k"
+			(table_cell "STO: 100k + 100k"
 				(exclude_from_sim no)
 				(at 170.18 135.89 0)
 				(size 33.02 3.81)
@@ -1756,16 +1666,6 @@
 				(uuid "b751fcfc-b581-49af-bfb1-fd808413a926")
 			)
 		)
-	)
-	(label "SNS_EN"
-		(at 30.48 55.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "57281345-adfb-4562-924e-f22fb22ea82a")
 	)
 	(label "SNS_EN"
 		(at 50.8 154.94 0)
@@ -1841,83 +1741,6 @@
 			(justify right)
 		)
 		(uuid "b25e0893-da4b-4fb0-a654-678613d2570d")
-	)
-	(symbol
-		(lib_id "minchu:GND")
-		(at 43.18 60.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "13d43854-8d8e-4723-a9f0-9c279238a573")
-		(property "Reference" "#PWR035"
-			(at 43.18 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 43.18 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 43.18 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 43.18 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 43.18 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f21d03ab-17e0-4e9d-8002-639f129cd42f")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/85293012-d1e4-4bdc-a7e7-bcd18dcf9865"
-					(reference "#PWR035")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "minchu:GND")
@@ -2102,313 +1925,6 @@
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/85293012-d1e4-4bdc-a7e7-bcd18dcf9865"
 					(reference "TP10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "minchu:SolderJumper_3_Open")
-		(at 63.5 58.42 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1f230705-75bf-448b-80aa-e1ec6427d666")
-		(property "Reference" "JP7"
-			(at 63.5 53.975 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "A–C"
-			(at 63.5 55.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "minchu:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm"
-			(at 63.5 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "3-pad solder jumper"
-			(at 63.5 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" "A–C: high-value divider (default); B–C: switched divider"
-			(at 63.5 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC_PN" ""
-			(at 63.5 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" ""
-			(at 63.5 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c79e178c-e7a5-4d57-88a4-7520338bad91")
-		)
-		(pin "2"
-			(uuid "e032294a-6fec-4e02-810e-26fcb3f0458c")
-		)
-		(pin "3"
-			(uuid "abe8c2d3-d84c-4a74-8651-bb6cd7ba6cd5")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/85293012-d1e4-4bdc-a7e7-bcd18dcf9865"
-					(reference "JP7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "minchu:R")
-		(at 53.34 54.61 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "21126de6-36da-4e38-a908-1a204fb8a1d5")
-		(property "Reference" "R15"
-			(at 55.88 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 55.88 55.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "minchu:R_0603_1608Metric"
-			(at 53.34 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100kΩ ±1% 100mW 0603 thick film resistor"
-			(at 53.34 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" "Switched divider top, 1 %"
-			(at 53.34 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC_PN" "C25803"
-			(at 53.34 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" "0603WAF1003T5E"
-			(at 53.34 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1892dee2-d48f-46b4-ae2c-80a076a4bf1f")
-		)
-		(pin "2"
-			(uuid "8807de18-2828-49a2-bc4a-eaf53d887ecd")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/85293012-d1e4-4bdc-a7e7-bcd18dcf9865"
-					(reference "R15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "minchu:GND")
-		(at 53.34 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "23f3d29f-24d5-43cf-97c5-8afb1c3e7aba")
-		(property "Reference" "#PWR038"
-			(at 53.34 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 53.34 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 53.34 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 53.34 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6c898bb6-7e8a-4060-adf1-b81508dff113")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/85293012-d1e4-4bdc-a7e7-bcd18dcf9865"
-					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -2719,7 +2235,7 @@
 				)
 			)
 		)
-		(property "Function" "A–C: high-value divider (default); B–C: switched divider"
+		(property "Function" "A–C: always-on divider (default); B–C: switched divider"
 			(at 63.5 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -2792,7 +2308,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10M"
+		(property "Value" "1M5"
 			(at 78.74 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2825,7 +2341,7 @@
 				)
 			)
 		)
-		(property "Description" "10MΩ ±1% 100mW 0603 thick film resistor"
+		(property "Description" "1.5MΩ ±1% 100mW 0603 thick film resistor"
 			(at 76.2 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -2836,7 +2352,7 @@
 				)
 			)
 		)
-		(property "Function" "High-value divider top, 1 %"
+		(property "Function" "Always-on SRC divider top, 1 %"
 			(at 76.2 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -2847,7 +2363,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C7250"
+		(property "JLC_PN" "C4172"
 			(at 76.2 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -2858,7 +2374,7 @@
 				)
 			)
 		)
-		(property "PN" "0603WAF1005T5E"
+		(property "PN" "0603WAF1504T5E"
 			(at 76.2 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -3230,132 +2746,6 @@
 		)
 	)
 	(symbol
-		(lib_id "minchu:TPS22917")
-		(at 43.18 53.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "704f6b56-562c-4a89-a89d-050e9116d430")
-		(property "Reference" "U6"
-			(at 38.1 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TPS22917"
-			(at 38.1 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "minchu:SOT-23-6"
-			(at 43.18 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 43.18 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Load switch, 1-5.5V, 2A, 80mΩ, 10nA off, SOT-23-6"
-			(at 43.18 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" "TPS22917DBVR load switch, SOT-23-6"
-			(at 43.18 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC_PN" "C2681320"
-			(at 43.18 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" "TPS22917DBVR"
-			(at 43.18 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "61cb4d87-d895-4f78-9d18-59fa47caf580")
-		)
-		(pin "2"
-			(uuid "7f4017a8-bf65-4853-8d93-dbf20f6502bd")
-		)
-		(pin "3"
-			(uuid "59aa4078-9a48-449a-84ca-804849904f19")
-		)
-		(pin "4"
-			(uuid "61f0623e-8528-4a64-b044-732eb17eed02")
-		)
-		(pin "5"
-			(uuid "7702521c-fd82-41d2-8f2c-0f077fe7788a")
-		)
-		(pin "6"
-			(uuid "77eaf866-b599-4d35-9168-b0a07e61dfa4")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/85293012-d1e4-4bdc-a7e7-bcd18dcf9865"
-					(reference "U6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "minchu:R")
 		(at 53.34 118.11 0)
 		(unit 1)
@@ -3470,120 +2860,6 @@
 		)
 	)
 	(symbol
-		(lib_id "minchu:R")
-		(at 53.34 62.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7d4cff5a-72ab-4b18-b385-75c01c053e4d")
-		(property "Reference" "R16"
-			(at 55.88 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 55.88 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "minchu:R_0603_1608Metric"
-			(at 53.34 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100kΩ ±1% 100mW 0603 thick film resistor"
-			(at 53.34 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" "Switched divider bottom, 1 %"
-			(at 53.34 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC_PN" "C25803"
-			(at 53.34 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" "0603WAF1003T5E"
-			(at 53.34 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4062bb07-c772-4aa9-bd96-ba0814beb2cc")
-		)
-		(pin "2"
-			(uuid "ec84ce94-6a8a-4b2e-89a3-98d289df8f22")
-		)
-		(instances
-			(project "Minchu-eval"
-				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/85293012-d1e4-4bdc-a7e7-bcd18dcf9865"
-					(reference "R16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "minchu:C")
 		(at 88.9 57.15 0)
 		(unit 1)
@@ -3649,7 +2925,7 @@
 				)
 			)
 		)
-		(property "Function" "Reservoir for the 5 MΩ divider: supplies the IADC sampling charge"
+		(property "Function" "SRC tap reservoir: IADC sampling charge; τ 75 ms filters MPPT VOC steps"
 			(at 88.9 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3796,7 +3072,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10M"
+		(property "Value" "1M5"
 			(at 78.74 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3829,7 +3105,7 @@
 				)
 			)
 		)
-		(property "Description" "10MΩ ±1% 100mW 0603 thick film resistor"
+		(property "Description" "1.5MΩ ±1% 100mW 0603 thick film resistor"
 			(at 76.2 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3840,7 +3116,7 @@
 				)
 			)
 		)
-		(property "Function" "High-value divider bottom, 1 %"
+		(property "Function" "Always-on SRC divider bottom, 1 %"
 			(at 76.2 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3851,7 +3127,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C7250"
+		(property "JLC_PN" "C4172"
 			(at 76.2 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3862,7 +3138,7 @@
 				)
 			)
 		)
-		(property "PN" "0603WAF1005T5E"
+		(property "PN" "0603WAF1504T5E"
 			(at 76.2 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -4403,7 +3679,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "1M5"
 			(at 43.18 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4436,7 +3712,7 @@
 				)
 			)
 		)
-		(property "Description" "1MΩ ±1% 100mW 0603 thick film resistor"
+		(property "Description" "1.5MΩ ±1% 100mW 0603 thick film resistor"
 			(at 45.72 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -4458,7 +3734,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C22935"
+		(property "JLC_PN" "C4172"
 			(at 45.72 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -4469,7 +3745,7 @@
 				)
 			)
 		)
-		(property "PN" "0603WAF1004T5E"
+		(property "PN" "0603WAF1504T5E"
 			(at 45.72 158.75 0)
 			(hide yes)
 			(show_name no)

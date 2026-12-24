@@ -10,10 +10,10 @@ cable, not by the BG27. The same cable's 3.3 V can power the board through SRC f
 
 | Pin | Signal | Peripheral, lowest EM | Use |
 |---|---|---|---|
-| PA00 | SNS_SRC | IADC0 + ACMP0, EM2 | SRC divider tap (÷2). With JP7 on A–C, ACMP0 can wake from EM2 on strong light. |
+| PA00 | SNS_SRC | IADC0 + ACMP0, EM2 | SRC divider tap (÷2, always on). ACMP0 can wake from EM2 on strong light. |
 | PA01 | SWCLK | Debug | Mini Simplicity (J2). |
 | PA02 | SWDIO | Debug | Mini Simplicity (J2). |
-| PA03 | SNS_EN | GPIO out, EM0 | High = TPS22917s on, powering the switched dividers (JP7/JP8 on B–C). VOUT settles 120–200 µs after. |
+| PA03 | SNS_EN | GPIO out, EM0 | High = TPS22917 (U7) on, powering the STO switched divider (JP8 on B–C). VOUT settles 120–200 µs after. |
 | PA04 | LED0 | LETIMER0.OUT0, EM2 | D1 cathode: **low = LED on**. |
 | PA05 | ACC_INT1 | EXTI5, EM4WU0 | ADXL366 INT1, push-pull. |
 | PA06 | LED1 | LETIMER0.OUT1, EM2 | D2 cathode, low = on. |
@@ -42,11 +42,14 @@ cable, not by the BG27. The same cable's 3.3 V can power the board through SRC f
 
 - **ADXL366:** issue a soft reset (0x52 → SOFT_RESET) on every MCU boot; a slowly decaying rail may
   not meet its power-on-reset conditions.
-- **Sensing dividers** (JP7/JP8 pick which one reaches the pins):
+- **Sensing dividers** (SRC: always-on only; STO: JP8 picks which one reaches PB02):
   | Divider | Ready | Note |
   |---|---|---|
-  | High-value, 10M + 10M (default) | Always: C24/C25 hold the tap | τ = 0.5 s, so it tracks slowly |
-  | Switched, 100k + 100k | ≈ 0.2 ms after SNS_EN goes high | Reads ≈ 1 % low at the IADC's load: calibrate, or slow the ADC clock |
+  | Always-on (default): SRC 1M5 + 1M5, STO 10M + 10M | Always: C24/C25 hold the tap | SRC τ = 75 ms, STO τ = 0.5 s |
+  | Switched, STO only, 100k + 100k | ≈ 0.2 ms after SNS_EN goes high | Reads ≈ 1 % low at the IADC's load: calibrate, or slow the ADC clock |
+- **SRC tap and MPPT:** the AEM10330 opens the cell for 5.19 ms every 280 ms to sample VOC. At the
+  SRC tap (τ 75 ms) each sample shows as a ≈ 20 mV bump. Read SRC as a short burst, or take the
+  median of a few readings spread over > 280 ms. With the bank full, SRC rests at VOC (≈ 25 % higher).
 - **IADC:** internal 1.21 V reference with analog gain 0.5, so 2.42 V full scale. The taps stay
   below AVDD (1V79).
 - **Status pins:** ST_LOAD is on a test point only (the BG27 runs only while LOAD is on).

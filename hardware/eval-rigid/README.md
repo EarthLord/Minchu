@@ -42,7 +42,7 @@ refer to it).
 | Bulk MLCC on the STO pin, 47 µF | Whether it's needed, and whether 47 µF keeps STO clear of VOVDIS in the dark | item 2 |
 | JP1: EN_SLEEP to GND | (test utility) Sleep off for programming and bench tests | item 3 |
 | Source switch: solar cell or Qwiic 3.3 V (SPDT, break-before-make; ferrite, bulk cap, series resistor) | (test utility) | item 3 |
-| High-value and GPIO-switched sensing dividers on VSTO and SRC, picked by solder jumpers JP7/JP8 (default high-value) | Whether high-value dividers are reliable enough | item 3 |
+| Sensing dividers: SRC always-on 1M5 + 1M5 (also ACMP0 wake); STO high-value and GPIO-switched, picked by solder jumper JP8 (default high-value) | Whether high-value dividers are reliable enough | item 3 |
 | 3 LEDs with test points on the GPIO side | Glitter waveforms and timing | item 6 |
 | 500 Ω trimmer in series with each LED, jumper across it | Whether a current-limit resistor is needed | item 6 |
 | ADXL366 / ADXL367 on one footprint | Whether the step counter is useful | ADR-0006 |
@@ -139,8 +139,7 @@ on the silkscreen. Slide-switch positions name the pins the slider connects.
 | JP1 | harvester | 2-pin header | Open: EN_SLEEP pulled up, SLEEP on | Fitted: EN_SLEEP low, SLEEP off | Fit for programming and bench tests. |
 | JP2–JP5 | harvester | 2-pad solder, open | Open: custom pins float, divider draws nothing | All closed: custom thresholds (R9–R12) | Close all four together, with SW3 at 1-2. |
 | JP6 | storage | 2-pin header | Open | Fitted: R13 (10R) drains the bank | Close every SW4 switch first; ≈ 10 s. |
-| JP7 | sensing | 3-pad solder, A–C bridged | A–C: high-value divider on SNS_SRC (also ACMP0 wake) | B–C: switched divider (SNS_EN) | Cut the A–C trace before bridging B–C. |
-| JP8 | sensing | 3-pad solder, A–C bridged | A–C: high-value divider on SNS_STO | B–C: switched divider (SNS_EN) | As JP7. |
+| JP8 | sensing | 3-pad solder, A–C bridged | A–C: high-value divider on SNS_STO | B–C: switched divider (SNS_EN) | Cut the A–C trace before bridging B–C. |
 | JP9–JP11 | mcu, accel, leds | 2-pin header | Fitted: 1V79 to mcu (JP9), accel (JP10), leds (JP11) | Open: that block unpowered, or ammeter across the pins | Needs 3 shunts at assembly. The mcu block needs JP9 to run. JP11 carries the LED current only with SW5 at 1-2. |
 | JP16 | boost | 2-pin header | Fitted: boost U10 powered and enabled (EN tied to its input) | Open: boost off, or ammeter across the pins for its input current | Needs a shunt at assembly. Pull it for EM2 baselines with SW5 at 1-2. |
 | SW5 | leds | SPDT slide, break-before-make | 1-2: LED anodes (VLED) on 1V79 through JP11, as on the earring | 2-3: VLED on VBOOST (2.0 V) | Break-before-make keeps VBOOST off the 1V79 rail while switching. |

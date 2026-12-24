@@ -4,6 +4,13 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-24: Sensing: SRC always-on divider R19/R20 changed from 10M to 1M5 (C4172, extended);
+  C24 stays 100n, so τ = 75 ms. Lower impedance for humidity tolerance; 75 ms filters the
+  AEM10330's VOC sampling steps so ACMP0 doesn't trip on them. The SRC switched divider is removed
+  (U6, R15, R16, JP7): the R19/R20 tap goes straight to SNS_SRC (PA00). STO keeps both dividers
+  and JP8. R14 (SNS_EN pull-down) and R24 (accel CS pull-up) also 1M → 1M5, so no 1M part is left.
+  Sheet notes, DESIGN-NOTES and READMEs updated.
+
 - 2026-12-24: SW2 (LOAD voltage): LOAD_CFG0 and LOAD_CFG1 swapped on the switch to ease routing
   (pin 2 is now LOAD_CFG0, pin 5 LOAD_CFG1). The slider positions trade places: 1.79 V (default) is
   now 2-3 + 5-6, and 2.50 V is 1-2 + 4-5. The strap levels per voltage are unchanged. Harvester

@@ -186,22 +186,34 @@ Firmware-relevant rules from these notes are collected in
      - **Open question:** multi-megaohm dividers can drift with humidity and sweat, which is one
        reason the AEM10330's pin straps were preferred over resistor strings. Alternatives: a
        low-value divider switched on by a GPIO only while measuring, or the AEM10330 status pins.
-       **Eval board:** fit both the high-value and the GPIO-switched dividers and compare.
-     - **Eval board, as drawn:** per rail, a 10 MΩ + 10 MΩ divider (always on, 0.15–0.17 µA) and a
-       100 kΩ + 100 kΩ divider switched on the rail side by a TPS22917 load switch (off 10 nA typ,
-       on 0.5 µA, ON high from 1 V) driven by SNS_EN. Both have a ratio of 0.5 (3.3 V reads
-       1.65 V). A 3-pad solder jumper per rail picks which tap reaches the ADC (high-value by
-       default). The switch sits on the rail side because a low-side switch would leave the ADC pin
-       at the rail voltage, above IOVDD, while off. No input cap on the switch, so SRC stays bare.
-       SNS_EN has a 1 MΩ pull-down in addition to the switch's smart pull-down, which lets go once
-       ON has been driven high. Only the always-on SRC divider can feed ACMP0 while the BG27
-       sleeps. IADC: internal 1.21 V reference with analog gain 0.5 (2.42 V full scale).
-     - **100 nF only on the high-value tap.** The IADC samples 0.9 pF (gain 0.5) at fADC/4, an
-       average load of ≈ 4.4 MΩ at 250 kHz, close to the divider's 5 MΩ, so it needs the
-       reservoir. Since that divider is always on, the cap is always charged and needs no wait;
-       its 0.5 s time constant only slows tracking. The switched tap has no cap: it is readable
-       ≈ 0.2 ms after SNS_EN goes high, and its 50 kΩ source reads ≈ 1 % low at that IADC load
-       (calibrate, or slow the ADC clock).
+       **Eval board:** fit both the high-value and the GPIO-switched dividers on STO and compare.
+     - **Eval board, as drawn:**
+       - SRC: one always-on divider, 1.5 MΩ + 1.5 MΩ with 100 nF at the tap, straight to PA00
+         (IADC0 and ACMP0). 1.1 µA at 3.3 V, all from the cell.
+       - STO: an always-on 10 MΩ + 10 MΩ divider with 100 nF (0.15 µA from storage) and a
+         100 kΩ + 100 kΩ divider switched on the rail side by U7, a TPS22917 load switch (off 10 nA
+         typ, on 0.5 µA, ON high from 1 V) driven by SNS_EN. JP8 picks which tap reaches PB02
+         (always-on by default). The switch sits on the rail side because a low-side switch would
+         leave the ADC pin at the rail voltage, above IOVDD, while off.
+       - All dividers have a ratio of 0.5 (3.3 V reads 1.65 V). SNS_EN has a 1.5 MΩ pull-down in
+         addition to the switch's smart pull-down, which lets go once ON has been driven high.
+         IADC: internal 1.21 V reference with analog gain 0.5 (2.42 V full scale).
+     - **100 nF on the always-on taps.** The IADC samples 0.9 pF (gain 0.5) at fADC/4, an
+       average load of ≈ 4.4 MΩ at 250 kHz, comparable to the 0.75–5 MΩ source, so it needs the
+       reservoir. Since the divider is always on, the cap is always charged and needs no wait.
+       STO's 0.5 s time constant only slows tracking.
+     - **Why SRC is 1.5 MΩ + 1.5 MΩ, not 10 MΩ + 10 MΩ** (2026-12-24). The cell feeds it, so the
+       1.1 µA costs storage nothing in the dark and ≈ 1.4 % of harvest in room light (~80 µA); it is
+       negligible under a torch. In exchange, leakage from humidity shifts it about seven times
+       less, and τ = 75 ms tracks light in ~0.2 s. τ is kept well above 5 ms: the AEM10330 lets SRC
+       rise to VOC for 5.19 ms every 280 ms. With τ = 5 ms that step (≈ 0.28 V at the tap in bright
+       light) would reach ≈ 0.18 V, enough to trip ACMP0 several times a second near threshold.
+       At 75 ms it is ≈ 20 mV. STO stays 10 MΩ + 10 MΩ: it drains storage all night.
+     - **Why SRC has no switched divider.** At 1.5 MΩ the humidity concern is much smaller, PA00
+       must stay on an always-on tap for the ACMP0 wake, and U3 (INA228 VBUS through the U1 buffer)
+       already gives an unfiltered SRC reading.
+     - **STO switched tap has no cap:** it is readable ≈ 0.2 ms after SNS_EN goes high, and its
+       50 kΩ source reads ≈ 1 % low at that IADC load (calibrate, or slow the ADC clock).
 
 4. **Accelerometer: ADI ADXL366** (`adxl366.pdf`, 12-terminal LGA 2.2 × 2.3 × 0.87 mm)
    - **VS and VDDIO both on the AEM10330 1.79 V rail** (part range 1.1–3.6 V). Resistance between VS and
@@ -217,9 +229,9 @@ Firmware-relevant rules from these notes are collected in
        they can still interrupt in EM2/EM3 (RM: "All EM4 wake-up pins are also available as
        interrupts in EM0/1/2/3"), but they can't feed PRS or LETIMER in EM2.
      - INT pins are push-pull with bus keepers, so no pull resistors are needed.
-     - **Eval board:** test points on INT1, INT2 and the four SPI lines, and a 1 MΩ pull-up on CS
+     - **Eval board:** test points on INT1, INT2 and the four SPI lines, and a 1.5 MΩ pull-up on CS
        so the part stays deselected while the BG27 pins float (reset, programming). Bus keepers
-       cover only SCLK, INT1 and INT2. The pull-up draws 1.8 µA only while CS is low.
+       cover only SCLK, INT1 and INT2. The pull-up draws 1.2 µA only while CS is low.
    - Interface: **SPI, 4-wire**, mode 0, 1–8 MHz, on port C pins.
      I²C is the fallback if pins run short.
    - Power-on reset: VS must fall below VRESET (50 mV) for ≥ 300 ms before power returns, and rise
