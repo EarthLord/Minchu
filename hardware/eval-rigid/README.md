@@ -133,7 +133,7 @@ on the silkscreen. Slide-switch positions name the pins the slider connects.
 | Ref | Sheet | Kind | Default | Other setting | Notes |
 |---|---|---|---|---|---|
 | SW1 | source | SPDT slide, break-before-make | 2-3: solar cell | 1-2: Qwiic 3.3 V → SRC | Qwiic powers the board for programming; the debugger doesn't. |
-| SW2 | harvester | DPDT slide | 1-2 + 4-5: LOAD_CFG = H L, 1.79 V | 2-3 + 5-6: L H, 2.50 V | Re-read every 1.3 s. The BG27 DC-DC stays unused at 2.5 V too. |
+| SW2 | harvester | DPDT slide | 2-3 + 5-6: LOAD_CFG = H L, 1.79 V | 1-2 + 4-5: L H, 2.50 V | Re-read every 1.3 s. The BG27 DC-DC stays unused at 2.5 V too. |
 | SW3 | harvester | SPDT slide | 2-3: STO_CFG = L H L H, 2.95 V preset | 1-2: L H H H, custom | Custom also needs JP2–JP5 closed. |
 | SW4 | storage | 10-way DIP | Per test (C13 is always in) | Switch k adds C(13+k) | Change with the bank drained, or all caps at the same voltage. |
 | JP1 | harvester | 2-pin header | Open: EN_SLEEP pulled up, SLEEP on | Fitted: EN_SLEEP low, SLEEP off | Fit for programming and bench tests. |

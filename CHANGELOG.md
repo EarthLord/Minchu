@@ -4,6 +4,11 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-24: SW2 (LOAD voltage): LOAD_CFG0 and LOAD_CFG1 swapped on the switch to ease routing
+  (pin 2 is now LOAD_CFG0, pin 5 LOAD_CFG1). The slider positions trade places: 1.79 V (default) is
+  now 2-3 + 5-6, and 2.50 V is 1-2 + 4-5. The strap levels per voltage are unchanged. Harvester
+  sheet note and README configuration table updated.
+
 - 2026-12-21: Accel SPI data lines renamed MOSI → COPI and MISO → CIPO (bus ACC_SPI{SCLK COPI
   CIPO CS}, labels, TP13/TP14 values, PCB net names, firmware pin map, design notes).
 

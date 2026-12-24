@@ -2581,7 +2581,7 @@
 		)
 		(uuid "8131df0e-7676-410b-8784-b2290ca61a9f")
 	)
-	(text "SW2, LOAD voltage (open throw reads H)\n1-2 + 4-5: LOAD_CFG = H L, 1.79 V (default)\n2-3 + 5-6: LOAD_CFG = L H, 2.50 V"
+	(text "SW2, LOAD voltage (open throw reads H)\n2-3 + 5-6: LOAD_CFG = H L, 1.79 V (default)\n1-2 + 4-5: LOAD_CFG = L H, 2.50 V"
 		(exclude_from_sim no)
 		(at 185.166 72.136 0)
 		(effects
@@ -19908,12 +19908,12 @@
 		(uuid "5c219ed6-b6f2-434d-b200-fefc5d1939d8")
 	)
 	(label "LOAD_CFG0"
-		(at 226.06 50.8 0)
+		(at 205.74 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "6c81ed0c-7ba9-4c41-aa36-672d6cf0c061")
 	)
@@ -20018,12 +20018,12 @@
 		(uuid "af0aabad-ceff-46ce-80bd-02f65e43664f")
 	)
 	(label "LOAD_CFG1"
-		(at 205.74 50.8 180)
+		(at 226.06 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "bfdbbcce-4963-4ca5-8895-23da2be12730")
 	)
