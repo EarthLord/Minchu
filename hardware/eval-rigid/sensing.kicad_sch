@@ -419,7 +419,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "minchu:SolderJumper_3_Open"
+		(symbol "minchu:SolderJumper_3_Bridged12"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -439,7 +439,7 @@
 					)
 				)
 			)
-			(property "Value" "SolderJumper_3_Open"
+			(property "Value" "SolderJumper_3_Bridged12"
 				(at 0 2.794 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -471,31 +471,9 @@
 					)
 				)
 			)
-			(property "Description" "Solder Jumper, 3-pole, open"
+			(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
 				(at 0 -12.7 0)
 				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property private "KLC_S5.1" "This is a generic symbol, it has fp-filter, but no default footprint"
-				(at 0 -17.78 0)
-				(show_name yes)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property private "KLC_S3.3" "Graphical-Symbol: thickness is 6mm, fill is background"
-				(at 0 -20.32 0)
-				(show_name yes)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
@@ -515,7 +493,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SolderJumper*Open*"
+			(property "ki_fp_filters" "SolderJumper*Bridged12*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -526,7 +504,7 @@
 					)
 				)
 			)
-			(symbol "SolderJumper_3_Open_0_1"
+			(symbol "SolderJumper_3_Bridged12_0_1"
 				(polyline
 					(pts
 						(xy -2.54 0) (xy -2.032 0)
@@ -544,11 +522,22 @@
 						(xy -1.016 1.016) (xy -1.016 -1.016)
 					)
 					(stroke
-						(width 0.1524)
+						(width 0)
 						(type default)
 					)
 					(fill
 						(type none)
+					)
+				)
+				(rectangle
+					(start -1.016 0.508)
+					(end -0.508 -0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
 					)
 				)
 				(arc
@@ -556,7 +545,7 @@
 					(mid -2.0276 0)
 					(end -1.016 1.016)
 					(stroke
-						(width 0.1524)
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -567,7 +556,7 @@
 					(start -0.508 1.016)
 					(end 0.508 -1.016)
 					(stroke
-						(width 0.1524)
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -591,7 +580,7 @@
 					(mid 2.0276 0)
 					(end 1.016 -1.016)
 					(stroke
-						(width 0.1524)
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -603,7 +592,7 @@
 						(xy 1.016 1.016) (xy 1.016 -1.016)
 					)
 					(stroke
-						(width 0.1524)
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -623,7 +612,7 @@
 					)
 				)
 			)
-			(symbol "SolderJumper_3_Open_1_1"
+			(symbol "SolderJumper_3_Bridged12_1_1"
 				(pin passive line
 					(at -5.08 0 0)
 					(length 2.54)
@@ -681,7 +670,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "minchu:TPS22917"
+		(symbol "minchu:TPS22916"
 			(pin_names
 				(offset 0.254)
 			)
@@ -701,7 +690,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "TPS22917"
+			(property "Value" "TPS22916"
 				(at -5.08 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -723,7 +712,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22917.pdf"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22916.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -734,7 +723,7 @@
 					)
 				)
 			)
-			(property "Description" "Load switch, 1-5.5 V, 2 A, P-MOSFET, ultra-low leakage (ISD 10 nA typ, IQ 0.5 uA), active-high ON with smart pull-down, reverse current blocking. TPS22917DBVR, SOT-23-6 (DBV)"
+			(property "Description" "Load switch, 1-5.5 V, 2 A, 60 mOhm P-MOSFET, ultra-low leakage (ISD 10 nA typ, IQ 0.5 uA), active-high ON with smart pull-down, quick output discharge (not on N versions), reverse current blocking. TPS22916xYFP, DSBGA-4 (YFP) 0.78 x 0.78 mm, 0.4 mm pitch"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -745,7 +734,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "load switch high side TPS22917"
+			(property "ki_keywords" "load switch high side TPS22916 WCSP DSBGA"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -756,7 +745,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SOT?23*"
+			(property "ki_fp_filters" "Texas*DSBGA*4*0.4mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -767,7 +756,7 @@
 					)
 				)
 			)
-			(symbol "TPS22917_0_1"
+			(symbol "TPS22916_0_1"
 				(rectangle
 					(start -5.08 5.08)
 					(end 5.08 -5.08)
@@ -780,7 +769,7 @@
 					)
 				)
 			)
-			(symbol "TPS22917_1_1"
+			(symbol "TPS22916_1_1"
 				(pin power_in line
 					(at -7.62 2.54 0)
 					(length 2.54)
@@ -791,7 +780,7 @@
 							)
 						)
 					)
-					(number "1"
+					(number "A2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -809,7 +798,7 @@
 							)
 						)
 					)
-					(number "2"
+					(number "B1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -827,43 +816,7 @@
 							)
 						)
 					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -2.54 180)
-					(length 2.54)
-					(name "CT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "QOD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
+					(number "B2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -881,7 +834,7 @@
 							)
 						)
 					)
-					(number "6"
+					(number "A1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1051,7 +1004,7 @@
 		)
 		(uuid "2b688d7f-17fd-4630-970b-2a53437e9a87")
 	)
-	(text "• U7 TPS22917: ON high ≥ 1 V, so the 1.79 V GPIO drives it.\n   Off 10 nA typ (≤ 100 nA to 85 °C), on 0.5 µA\n• Rail-side switch: the ADC pin sits at 0 V while off. A low-side\n   switch would leave it at the rail, above IOVDD\n• VOUT is up 120–200 µs after ON (CT open). QOD open: the\n   200 kΩ divider discharges VOUT\n• No input cap: the load is µA\n• Smart pull-down holds ON low at power-up; R14 also keeps it\n   low if the BG27 resets with SNS_EN high\n• Below 1 V on STO the switch is unspecified"
+	(text "• U7 TPS22916B: ON high ≥ 1 V, so the 1.79 V GPIO drives it.\n   Off 10 nA typ (≤ 100 nA to 85 °C), on 0.5 µA\n• Rail-side switch: the ADC pin sits at 0 V while off. A low-side\n   switch would leave it at the rail, above IOVDD\n• B (fast) version: VOUT up 140–250 µs after ON (3.6–1.8 V).\n   QOD (150 Ω) discharges VOUT when off\n• No input cap: the load is µA\n• Smart pull-down (≈ 750 kΩ) holds ON low at power-up; R14\n   also keeps it low if the BG27 resets with SNS_EN high\n• Below 1 V on STO the switch is unspecified"
 		(exclude_from_sim no)
 		(at 116.84 53.34 0)
 		(effects
@@ -1062,7 +1015,7 @@
 		)
 		(uuid "2fb31725-75ce-4f0d-87da-2e8cc5b199a1")
 	)
-	(text "• C24/C25 sit on the always-on taps only. The IADC samples\n   0.9 pF at fADC/4 (≈ 4.4 MΩ average load at 250 kHz), so the\n   taps need a reservoir. Always on, so always charged: no wait\n• τ: SRC 1M5+1M5 75 ms, cuts the AEM's 5 ms VOC steps to\n   ≈ 20 mV (no ACMP0 false trips); STO 10M+10M 0.5 s\n• STO switched tap has no cap: readable ≈ 0.2 ms after SNS_EN;\n   the 50 kΩ source reads ≈ 1 % low at that IADC load\n   (calibrate, or slow the ADC clock)\n• IADC: internal 1.21 V reference, analog gain 0.5 → 2.42 V\n   full scale; inputs stay below AVDD (1.79 V)\n• Humidity check: compare JP8 A and B readings over days"
+	(text "• C24/C25 sit on the always-on taps only. The IADC samples\n   0.9 pF at fADC/4 (≈ 4.4 MΩ average load at 250 kHz), so the\n   taps need a reservoir. Always on, so always charged: no wait\n• τ: SRC 1M5+1M5 75 ms, cuts the AEM's 5 ms VOC steps to\n   ≈ 20 mV (no ACMP0 false trips); STO 10M+10M 0.5 s\n• STO switched tap has no cap: readable ≈ 0.3 ms after SNS_EN;\n   the 50 kΩ source reads ≈ 1 % low at that IADC load\n   (calibrate, or slow the ADC clock)\n• IADC: internal 1.21 V reference, analog gain 0.5 → 2.42 V\n   full scale; inputs stay below AVDD (1.79 V)\n• Humidity check: compare JP8 A–C and B–C readings over days"
 		(exclude_from_sim no)
 		(at 116.84 86.36 0)
 		(effects
@@ -1085,7 +1038,7 @@
 		)
 		(uuid "c92247fb-2f88-4710-ab35-c0f2747d79ce")
 	)
-	(text "Switched (STO only): divider plus U7's 0.5 µA; R14 adds 1.2 µA on SNS_EN. Off, U7 adds 10 nA typ.\nOn STO both dividers stay fitted; JP8 picks which one reaches the ADC."
+	(text "Switched (STO only): divider plus U7's 0.5 µA; R14 adds 1.2 µA on SNS_EN. Off, U7 adds 10 nA typ.\nOn STO both dividers stay fitted; JP8 picks which one reaches the ADC (A–C, switched, bridged in copper)."
 		(exclude_from_sim no)
 		(at 116.84 140.97 0)
 		(effects
@@ -1150,14 +1103,6 @@
 		(color 0 0 0 0)
 		(uuid "de87fe41-2c31-4679-99e5-995987aef8d6")
 	)
-	(no_connect
-		(at 50.8 109.22)
-		(uuid "87f12eea-a37e-44e1-810f-7febe7538cee")
-	)
-	(no_connect
-		(at 50.8 111.76)
-		(uuid "adf90f8e-79da-4045-80e2-4843d4fa8330")
-	)
 	(wire
 		(pts
 			(xy 91.44 127) (xy 99.06 127)
@@ -1187,16 +1132,6 @@
 			(type default)
 		)
 		(uuid "2a43c3fa-21dd-4c19-a0b1-c5b2e2b83f2a")
-	)
-	(wire
-		(pts
-			(xy 33.02 45.72) (xy 76.2 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3edc6554-8afc-42bc-93c0-982ab22c2d37")
 	)
 	(wire
 		(pts
@@ -1270,7 +1205,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 45.72) (xy 33.02 45.72)
+			(xy 30.48 45.72) (xy 76.2 45.72)
 		)
 		(stroke
 			(width 0)
@@ -1512,7 +1447,7 @@
 				)
 				(uuid "496fd7a5-a18d-4281-9112-00b13b73e9a8")
 			)
-			(table_cell "A–C (default)"
+			(table_cell "B–C"
 				(exclude_from_sim no)
 				(at 144.78 132.08 0)
 				(size 25.4 3.81)
@@ -1597,7 +1532,7 @@
 				)
 				(uuid "fbdc5662-a060-4a60-a5b7-89bbf04e3c0f")
 			)
-			(table_cell "B–C"
+			(table_cell "A–C (default)"
 				(exclude_from_sim no)
 				(at 144.78 135.89 0)
 				(size 25.4 3.81)
@@ -2045,7 +1980,7 @@
 		)
 	)
 	(symbol
-		(lib_id "minchu:TPS22917")
+		(lib_id "minchu:TPS22916")
 		(at 43.18 109.22 0)
 		(unit 1)
 		(body_style 1)
@@ -2066,7 +2001,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TPS22917"
+		(property "Value" "TPS22916B"
 			(at 38.1 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2077,7 +2012,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "minchu:SOT-23-6"
+		(property "Footprint" "minchu:Texas_DSBGA-4_0.78x0.78mm_Layout2x2_P0.4mm"
 			(at 43.18 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -2088,7 +2023,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22916.pdf"
 			(at 43.18 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -2099,7 +2034,7 @@
 				)
 			)
 		)
-		(property "Description" "Load switch, 1-5.5V, 2A, 80mΩ, 10nA off, SOT-23-6"
+		(property "Description" "Load switch, 1-5.5V, 2A, 60mΩ, 10nA off, fast turn-on, QOD, DSBGA-4 0.78 mm"
 			(at 43.18 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -2110,7 +2045,7 @@
 				)
 			)
 		)
-		(property "Function" "TPS22917DBVR load switch, SOT-23-6"
+		(property "Function" "Switches the STO 100k + 100k divider on with SNS_EN"
 			(at 43.18 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -2121,7 +2056,7 @@
 				)
 			)
 		)
-		(property "JLC_PN" "C2681320"
+		(property "JLC_PN" "C2150095"
 			(at 43.18 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -2132,7 +2067,7 @@
 				)
 			)
 		)
-		(property "PN" "TPS22917DBVR"
+		(property "PN" "TPS22916BYFPR"
 			(at 43.18 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -2143,22 +2078,16 @@
 				)
 			)
 		)
-		(pin "1"
+		(pin "A2"
 			(uuid "aef4078d-f6f8-4a11-bd22-7639c3d1cc91")
 		)
-		(pin "2"
+		(pin "B1"
 			(uuid "2b9bd9ff-60f8-4df4-90a0-601fe274d7f9")
 		)
-		(pin "3"
+		(pin "B2"
 			(uuid "7d0e46b0-c83b-491b-b2ac-ba2717f548ea")
 		)
-		(pin "4"
-			(uuid "256aad3a-1950-4982-a1fa-27efe52f853f")
-		)
-		(pin "5"
-			(uuid "62378ea6-ef14-4ddd-99c3-b75b2397e14e")
-		)
-		(pin "6"
+		(pin "A1"
 			(uuid "83e49de2-9ce2-489d-8b95-28a0b6f0fdd6")
 		)
 		(instances
@@ -2171,9 +2100,8 @@
 		)
 	)
 	(symbol
-		(lib_id "minchu:SolderJumper_3_Open")
+		(lib_id "minchu:SolderJumper_3_Bridged12")
 		(at 63.5 114.3 0)
-		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2224,7 +2152,7 @@
 				)
 			)
 		)
-		(property "Description" "3-pad solder jumper"
+		(property "Description" "3-pad solder jumper, A–C bridged in copper"
 			(at 63.5 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -2235,7 +2163,7 @@
 				)
 			)
 		)
-		(property "Function" "A–C: always-on divider (default); B–C: switched divider"
+		(property "Function" "A–C (copper, default): switched divider; B–C: always-on 10M divider"
 			(at 63.5 114.3 0)
 			(hide yes)
 			(show_name no)

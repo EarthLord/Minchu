@@ -24,7 +24,8 @@ model is in `3D_models/`.
 | `MSOP-10_3x3mm_P0.5mm` | INA228 (DGS, VSSOP-10) | TI DGS0010A | JEDEC MO-187 BA; TI's land is 1.45 × 0.30, KiCad's 1.5 × 0.35. |
 | `SOT-353_SC-70-5` | OPA376 (DCK, OPA376AIDCKR) | TI DCK | Standard SC70-5. DCK pins differ from DBV: 1 +IN, 2 V−, 3 −IN, 4 OUT, 5 V+; the `OPA376` symbol is numbered for DCK. |
 | `SOT-23-5` | Unused (was OPA376 DBV) | TI DBV | Kept for reference. |
-| `SOT-23-6` | TPS22917 (DBV) | TI DBV | Standard. |
+| `SOT-23-6` | Unused (was TPS22917, DBV) | TI DBV | Kept for reference. |
+| `Texas_DSBGA-4_0.78x0.78mm_Layout2x2_P0.4mm` | U7 (TPS22916BYFPR, YFP) | TI YFP0004, TPS22916 datasheet rev F | **Modified** copy of KiCad's `Texas_PicoStar_BGA-4_0.758x0.758mm_Layout2x2_P0.4mm` (same Ø 0.23 NSMD land at 0.4 mm): mask margin 0.05, paste 0.25 mm squares per TI's 0.1 mm stencil (was the round pad), fab, silk and courtyard (±0.85) redrawn for the 0.78 × 0.78 body. 3D model is the stock `WLP-4_0.83x0.83mm_P0.4mm` (stand-in). |
 | `JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical` | J1 Qwiic connector | JST SH | Used with the `Conn_01x04_MountingPin` symbol: the two `MP` tabs are on GND. |
 | `JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal` | Unused (was J1) | JST SH | Exact part. |
 | `PinHeader_2x05_P1.27mm_Vertical_SMD` | Mini Simplicity (FTSH-105-01-L-DV-K-P) | Generic 2 × 5, 1.27 mm SMD | KiCad has no Samtec FTSH footprint. Check pads against Samtec's FTSH-105 land pattern before ordering. |
@@ -50,7 +51,7 @@ model is in `3D_models/`.
 | `Logo_Minchu_QR_15mm_Flex_*`, `Logo_Minchu_QR_19mm_Flex_*` | Project logo for flex with black coverlay | — | Two bolts: `CopperBolt` (bare copper), `PolyimideBolt` (coverlay opening, no copper, F.Cu rule area). Bare copper outer line in four bars. Board-only. |
 | `Logo_Minchu_Mark_5mm_*`, `Logo_Minchu_Mark_10mm_*` | Small mark, same diamond and bolt without the code | — | Four finishes: `SilkScreen`, `CopperMask`, `CopperBare`, `GoldSilk`. Board-only. |
 | `PinHeader_1x02_P2.54mm_Vertical` | 2-pin header jumpers (PZ254V-11-02P): JP1, JP6, JP9–JP11, JP13–JP16 | Generic 1 × 2, 2.54 mm | |
-| `SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm` | 3-pad jumpers defaulting to A–C | KiCad Jumper library | Pads 1–2 (A–C) bridged by a trace. |
+| `SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm` | 3-pad jumpers defaulting to A–C (JP8) | KiCad Jumper library | Pads 1–2 (A–C) bridged by a trace. Use with the `SolderJumper_3_Bridged12` symbol, which draws the same bridge. |
 | `SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm` | Unused (was JP11, JP12 for the LFXO) | KiCad Jumper library | KiCad has no pads 2–3 bridged version: solder B–C at assembly. |
 | `Potentiometer_Bourns_TC33X_Vertical` | LED trimmers (TC33X-2-501E) | Bourns TC33 | Exact part. |
 | `SW_SPDT_Wurth_WS-SLSU_450404015514` | SW1, SW3, SW5 (Würth 450404015514) | Würth datasheet rev 002.000, recommended land pattern | Copy of `SW_SPDT_Shouhan_MSK12C02` (same pin positions: pin 2 0.75 mm off-centre toward pin 3, pegs at ±1.5). Changed to Würth's land: signal pads 0.7 × 1.1 at y −2.05 (outer edge 2.6 from the pegs), frame tabs 1.0 × 0.8 at ±3.75, ±1.15, peg holes Ø 0.9. Frame tabs unnumbered; the frame floats. The MSK12C02 also fits. 3D model is the MSK stand-in. |
@@ -63,6 +64,13 @@ model is in `3D_models/`.
 
 Symbols `SolderJumper_2_Bridged` and `SolderJumper_2_Open` are KiCad's Jumper-library symbols, redrawn
 with the same line style as `SolderJumper_3_Open`.
+
+Symbol `SolderJumper_3_Bridged12` is KiCad's Jumper-library symbol, unchanged: pins 1 (A) and 2 (C)
+are drawn bridged, matching the bridged footprint.
+
+Symbol `TPS22916` is a copy of `TPS22917` with the CT and QOD pins removed and the pins numbered for
+the YFP balls (A1 VOUT, A2 VIN, B1 GND, B2 ON); the pin positions are unchanged, so it drops into
+the same wiring. It fits every TPS22916x YFP version.
 
 Symbol `TPS61299_YBH` is a copy of `TPS22917` with the box widened and pins redrawn for the YBH
 balls (A1 VIN, B1 SW, C1 EN, A2 GND, B2 VOUT, C2 VSEL); it fits every TPS61299x YBH version.

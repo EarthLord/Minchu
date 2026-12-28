@@ -4,6 +4,13 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-28: Sensing: U7 load switch TPS22917DBVR (SOT-23-6) → TPS22916BYFPR (DSBGA-4, C2150095):
+  same leakage and ON threshold, fast turn-on (140–250 µs), output discharge. New `TPS22916`
+  symbol and `Texas_DSBGA-4_0.78x0.78mm_Layout2x2_P0.4mm` footprint in the shared library.
+  JP8 now uses the `SolderJumper_3_Bridged12` symbol, so the schematic shows the copper bridge, and
+  the bridged pads (A–C) now carry the switched divider: STO is read through U7 by default, the
+  10M + 10M tap by cutting A–C and bridging B–C. Sheet notes, DESIGN-NOTES and READMEs updated.
+
 - 2026-12-24: Sensing: SRC always-on divider R19/R20 changed from 10M to 1M5 (C4172, extended);
   C24 stays 100n, so τ = 75 ms. Lower impedance for humidity tolerance; 75 ms filters the
   AEM10330's VOC sampling steps so ACMP0 doesn't trip on them. The SRC switched divider is removed

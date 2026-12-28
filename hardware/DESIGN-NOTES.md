@@ -191,9 +191,11 @@ Firmware-relevant rules from these notes are collected in
        - SRC: one always-on divider, 1.5 MΩ + 1.5 MΩ with 100 nF at the tap, straight to PA00
          (IADC0 and ACMP0). 1.1 µA at 3.3 V, all from the cell.
        - STO: an always-on 10 MΩ + 10 MΩ divider with 100 nF (0.15 µA from storage) and a
-         100 kΩ + 100 kΩ divider switched on the rail side by U7, a TPS22917 load switch (off 10 nA
-         typ, on 0.5 µA, ON high from 1 V) driven by SNS_EN. JP8 picks which tap reaches PB02
-         (always-on by default). The switch sits on the rail side because a low-side switch would
+         100 kΩ + 100 kΩ divider switched on the rail side by U7, a TPS22916B load switch (YFP
+         DSBGA-4 0.78 × 0.78 mm; off 10 nA typ, on 0.5 µA, ON high from 1 V, 60 mΩ, fast turn-on
+         140–250 µs, 150 Ω output discharge) driven by SNS_EN. JP8 picks which tap reaches PB02:
+         A–C (switched) is bridged in copper by default; cut it and bridge B–C for the always-on
+         tap. The 10M divider draws its 0.15 µA either way. The switch sits on the rail side because a low-side switch would
          leave the ADC pin at the rail voltage, above IOVDD, while off.
        - All dividers have a ratio of 0.5 (3.3 V reads 1.65 V). SNS_EN has a 1.5 MΩ pull-down in
          addition to the switch's smart pull-down, which lets go once ON has been driven high.
@@ -212,8 +214,12 @@ Firmware-relevant rules from these notes are collected in
      - **Why SRC has no switched divider.** At 1.5 MΩ the humidity concern is much smaller, PA00
        must stay on an always-on tap for the ACMP0 wake, and U3 (INA228 VBUS through the U1 buffer)
        already gives an unfiltered SRC reading.
-     - **STO switched tap has no cap:** it is readable ≈ 0.2 ms after SNS_EN goes high, and its
+     - **STO switched tap has no cap:** it is readable ≈ 0.3 ms after SNS_EN goes high, and its
        50 kΩ source reads ≈ 1 % low at that IADC load (calibrate, or slow the ADC clock).
+     - **Why TPS22916B, not TPS22917** (2026-12-28): same 10 nA off / 0.5 µA on and 1 V ON
+       threshold, in a 0.78 mm WCSP instead of SOT-23-6, with no CT or QOD pins to tie off. B is the
+       fast, active-high version with output discharge (C is ≈ 10× slower to turn on, N has no
+       discharge, L is active-low with 10× the off current). JLC C2150095.
 
 4. **Accelerometer: ADI ADXL366** (`adxl366.pdf`, 12-terminal LGA 2.2 × 2.3 × 0.87 mm)
    - **VS and VDDIO both on the AEM10330 1.79 V rail** (part range 1.1–3.6 V). Resistance between VS and

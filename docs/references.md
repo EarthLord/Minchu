@@ -17,7 +17,8 @@ Always check the vendor site for the latest revision.
 | AN0002.2: Series 2 hardware design considerations | Silicon Labs | [PDF](https://www.silabs.com/documents/public/application-notes/an0002.2-efr32-efm32-series-2-hardware-design-considerations.pdf) | `an0002.2-efr32-efm32-series-2-hardware-design-considerations.pdf` |
 | QBLP655R-R03-S2897 LED | QT Brightek | [PDF](https://www.qt-brightek.com/datasheet/QBLP655R-R03-S2897.pdf) | `QBLP655R-R03-S2897.pdf` |
 | INA228 power monitor | Texas Instruments | [PDF](https://www.ti.com/lit/ds/symlink/ina228.pdf) | `ina228.pdf` |
-| TPS22917 load switch | Texas Instruments | [PDF](https://www.ti.com/lit/ds/symlink/tps22917.pdf) | `tps22917.pdf` |
+| TPS22916 load switch (U7) | Texas Instruments | [PDF](https://www.ti.com/lit/ds/symlink/tps22916.pdf) | `tps22916.pdf` |
+| TPS22917 load switch (was U6/U7) | Texas Instruments | [PDF](https://www.ti.com/lit/ds/symlink/tps22917.pdf) | `tps22917.pdf` |
 | TPS61299 / TPS612994 boost converter (U10, eval LED boost) | Texas Instruments | [PDF](https://www.ti.com/lit/ds/symlink/tps61299.pdf) | `tps61299.pdf` |
 | OPA376 op-amp (VBUS buffers) | Texas Instruments | [PDF](https://www.ti.com/lit/ds/symlink/opa376.pdf) | — |
 | ANT2012LL13R2400A 2.4 GHz chip antenna | Pulse / Yageo | [PDF](https://www.farnell.com/datasheets/3760943.pdf) | `ANT2012LL13R2400A.pdf` |
