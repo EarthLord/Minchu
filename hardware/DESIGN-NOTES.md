@@ -235,7 +235,7 @@ Firmware-relevant rules from these notes are collected in
        can't feed PRS or LETIMER in EM2.
      - **INT2 → PB01 (GPIO.EM4WU3, EXTI 1)**: wakes from EM4 and can also feed PRS/LETIMER in EM2.
        Map the function that drives the LEDs directly (e.g. activity) to INT2.
-     - This frees PA05 (EM4WU0) for EN_SLEEP and lets the SPI move up one pin to PC01–PC04.
+     - This frees PA05 (EM4WU0) and lets the SPI move up one pin to PC01–PC04.
      - INT pins are push-pull with bus keepers, so no pull resistors are needed.
      - **Eval board:** test points on INT1, INT2 and the four SPI lines, and a 1.5 MΩ pull-up on CS
        so the part stays deselected while the BG27 pins float (reset, programming). Bus keepers
@@ -358,12 +358,18 @@ Firmware-relevant rules from these notes are collected in
      - **Earring:** charge from light, or use a rail test pad only if e-peas confirms that
        back-feeding LOAD is allowed.
    - Pin plan. **Eval board (final, GPIO map table on the mcu sheet):**
+     - Allocation follows the placement (2026-12-29). SWCLK/SWDIO (PA01/PA02) and RESETn all run
+       to J2 at the top right, which fences in PA00 and PB00–PB02. PA00 keeps SNS_SRC, whose
+       divider (R19/R20, TP9, C24) now sits inside that area under J2; the SRC feed into R19 is
+       the one track that has to cross SWD. PB00–PB02 carry slow signals that change layer at the
+       pin (SNS_EN, INT2, SNS_STO). The top-row pins left of SWD fan out straight up: PA03–PA05
+       to the LEDs in the same left-to-right order as D1–D3, PA06 west to R8 and the harvester.
      - PA00 SNS_SRC: IADC0 and ACMP0 (analog bus AEVEN0 → IADC0, AEVEN1 → ACMP0). ACMP0 compares it
        with its 1.25 V reference divider in EM2 (≈ 81 nA + 66 nA) and wakes the BG27 on strong
        light, so no periodic ADC sampling is needed.
-     - PA01/PA02 SWCLK/SWDIO; PA03 SNS_EN (SWV dropped).
-     - PA04, PA06, PB00 LED0–2: LETIMER0.OUT0/OUT1 and a PRS channel, all usable in EM2.
-     - PA05 EN_SLEEP (output state held in EM2).
+     - PA01/PA02 SWCLK/SWDIO (SWV on PA03 dropped).
+     - PA05, PA04, PA03 LED0, LED1, LED2: LETIMER0.OUT0/OUT1 and a PRS channel, all usable in EM2.
+     - PA06 EN_SLEEP (output state held in EM2); PB00 SNS_EN.
      - PC00 ACC_INT1 (EXTI0, EM4WU6); PB01 ACC_INT2 (EXTI1, EM4WU3). EXTI0–3 map only to
        pins 0–3 and EXTI4–7 to pins 4–7; these use EXTI0 and EXTI1, so they don't clash.
      - PB02 SNS_STO: IADC0 (analog bus BEVEN0 → IADC0).

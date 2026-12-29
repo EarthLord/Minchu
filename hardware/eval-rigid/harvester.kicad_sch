@@ -20184,7 +20184,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ST_STO_OVDIS"
+		(property "Value" "ST_OV"
 			(at 218.44 151.638 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20909,7 +20909,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ST_STO_RDY"
+		(property "Value" "ST_RDY"
 			(at 218.44 131.318 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23753,7 +23753,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ST_LOAD"
+		(property "Value" "ST_LD"
 			(at 218.44 121.158 0)
 			(show_name no)
 			(do_not_autoplace no)

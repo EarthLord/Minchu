@@ -4,6 +4,12 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-29: BG27 pin map reworked for the placement: LED0 PA04 → PA05, LED1 PA06 → PA04,
+  LED2 PB00 → PA03, EN_SLEEP PA05 → PA06, SNS_EN PA03 → PB00 (SNS_SRC stays on PA00, with its
+  divider moved under J2). The LEDs fan straight up from the top row in D1–D3 order; PB00–PB02,
+  fenced in by the SWD and RESETn tracks, carry slow signals that change layer at the pin.
+  mcu sheet labels and GPIO table, DESIGN-NOTES and firmware README updated.
+
 - 2026-12-29: BG27 pin map: ACC_INT1 PA05 → PC00 (EM4WU6); accel SPI shifted up one pin (CS PC01,
   CIPO PC02, COPI PC03, SCLK PC04); EN_SLEEP PC04 → PA05. INT2 stays on PB01 and is the one that
   can feed PRS/LETIMER in EM2. mcu sheet labels and GPIO table, accel sheet note, DESIGN-NOTES and

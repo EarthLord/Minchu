@@ -3599,7 +3599,7 @@
 		)
 		(uuid "27458175-c58f-49f2-b045-9db0c63372a8")
 	)
-	(text "• J2 pins: 1 VTARGET, 2 GND, 3 RST, 7 SWDIO, 8 SWCLK\n• VTARGET only senses 1V79 for I/O levels. Never switch on\n   the debugger's 3.3 V target supply: it back-feeds 1V79\n• SWO, VCOM and PTI unused (PA03 is SNS_EN)\n• RESETn has an internal pull-up"
+	(text "• J2 pins: 1 VTARGET, 2 GND, 3 RST, 7 SWDIO, 8 SWCLK\n• VTARGET only senses 1V79 for I/O levels. Never switch on\n   the debugger's 3.3 V target supply: it back-feeds 1V79\n• SWO, VCOM and PTI unused (PA03 is LED2)\n• RESETn has an internal pull-up"
 		(exclude_from_sim no)
 		(at 30.48 135.89 0)
 		(effects
@@ -3877,7 +3877,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 88.9) (xy 167.64 88.9)
+			(xy 157.48 88.9) (xy 162.56 88.9)
 		)
 		(stroke
 			(width 0)
@@ -4067,7 +4067,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 96.52) (xy 162.56 96.52)
+			(xy 157.48 96.52) (xy 167.64 96.52)
 		)
 		(stroke
 			(width 0)
@@ -4217,7 +4217,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 93.98) (xy 167.64 93.98)
+			(xy 157.48 93.98) (xy 162.56 93.98)
 		)
 		(stroke
 			(width 0)
@@ -4357,7 +4357,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 101.6) (xy 162.56 101.6)
+			(xy 157.48 101.6) (xy 167.64 101.6)
 		)
 		(stroke
 			(width 0)
@@ -6840,7 +6840,7 @@
 				)
 				(uuid "ef734a82-f9e3-4a3e-b6e9-b07aa3344348")
 			)
-			(table_cell "SNS_EN"
+			(table_cell "LED2"
 				(exclude_from_sim no)
 				(at 38.1 172.72 0)
 				(size 27.94 3.81)
@@ -6857,7 +6857,7 @@
 				)
 				(uuid "94ad032e-575d-4bf9-b696-1cc7919f3cb5")
 			)
-			(table_cell "GPIO out, EM0"
+			(table_cell "PRS async, EM2"
 				(exclude_from_sim no)
 				(at 66.04 172.72 0)
 				(size 33.02 3.81)
@@ -6891,7 +6891,7 @@
 				)
 				(uuid "6bc96dc5-fca0-4244-8c4f-0c0d41d5355e")
 			)
-			(table_cell "LED0"
+			(table_cell "LED1"
 				(exclude_from_sim no)
 				(at 38.1 176.53 0)
 				(size 27.94 3.81)
@@ -6908,7 +6908,7 @@
 				)
 				(uuid "8c8e3aac-0e62-4816-89ad-ec3b321361b3")
 			)
-			(table_cell "LETIMER0.OUT0, EM2"
+			(table_cell "LETIMER0.OUT1, EM2"
 				(exclude_from_sim no)
 				(at 66.04 176.53 0)
 				(size 33.02 3.81)
@@ -6942,7 +6942,7 @@
 				)
 				(uuid "51f2e831-10cd-4a47-9111-419df4002549")
 			)
-			(table_cell "EN_SLEEP"
+			(table_cell "LED0"
 				(exclude_from_sim no)
 				(at 38.1 180.34 0)
 				(size 27.94 3.81)
@@ -6959,7 +6959,7 @@
 				)
 				(uuid "d17f14b2-2841-4de4-b398-0b906bf7d1c5")
 			)
-			(table_cell "GPIO out, held in EM2"
+			(table_cell "LETIMER0.OUT0, EM2"
 				(exclude_from_sim no)
 				(at 66.04 180.34 0)
 				(size 33.02 3.81)
@@ -6993,7 +6993,7 @@
 				)
 				(uuid "848f18cc-c092-46d1-8f18-112de90df856")
 			)
-			(table_cell "LED1"
+			(table_cell "EN_SLEEP"
 				(exclude_from_sim no)
 				(at 38.1 184.15 0)
 				(size 27.94 3.81)
@@ -7010,7 +7010,7 @@
 				)
 				(uuid "a7665683-e5ed-4b6d-b25d-48b8dd8847f2")
 			)
-			(table_cell "LETIMER0.OUT1, EM2"
+			(table_cell "GPIO out, held in EM2"
 				(exclude_from_sim no)
 				(at 66.04 184.15 0)
 				(size 33.02 3.81)
@@ -7044,7 +7044,7 @@
 				)
 				(uuid "5feaadc0-37b5-49fa-988c-93fd83cbc732")
 			)
-			(table_cell "LED2"
+			(table_cell "SNS_EN"
 				(exclude_from_sim no)
 				(at 38.1 187.96 0)
 				(size 27.94 3.81)
@@ -7061,7 +7061,7 @@
 				)
 				(uuid "557b8b8d-62c5-47cf-8c35-5ec66ce2f7d9")
 			)
-			(table_cell "PRS async, EM2"
+			(table_cell "GPIO out, EM0"
 				(exclude_from_sim no)
 				(at 66.04 187.96 0)
 				(size 33.02 3.81)
@@ -7696,7 +7696,7 @@
 		(uuid "03c400c3-44ed-4950-acb6-c468cecd01cc")
 	)
 	(label "LED2"
-		(at 162.56 101.6 0)
+		(at 162.56 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7766,7 +7766,7 @@
 		(uuid "41ced15c-944d-4e4f-90e3-076b3e33c695")
 	)
 	(label "LED0"
-		(at 162.56 91.44 0)
+		(at 162.56 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7886,7 +7886,7 @@
 		(uuid "b0f8744f-c338-4989-a1e2-bb3a3d023fc0")
 	)
 	(label "LED1"
-		(at 162.56 96.52 0)
+		(at 162.56 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8002,7 +8002,7 @@
 	)
 	(hierarchical_label "EN_SLEEP"
 		(shape output)
-		(at 167.64 93.98 0)
+		(at 167.64 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8024,7 +8024,7 @@
 	)
 	(hierarchical_label "SNS_EN"
 		(shape output)
-		(at 167.64 88.9 0)
+		(at 167.64 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)

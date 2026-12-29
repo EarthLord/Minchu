@@ -13,11 +13,11 @@ cable, not by the BG27. The same cable's 3.3 V can power the board through SRC f
 | PA00 | SNS_SRC | IADC0 + ACMP0, EM2 | SRC divider tap (÷2, always on). ACMP0 can wake from EM2 on strong light. |
 | PA01 | SWCLK | Debug | Mini Simplicity (J2). |
 | PA02 | SWDIO | Debug | Mini Simplicity (J2). |
-| PA03 | SNS_EN | GPIO out, EM0 | High = TPS22916B (U7) on, powering the STO switched divider (JP8 A–C, the default). VOUT settles 140–250 µs after. |
-| PA04 | LED0 | LETIMER0.OUT0, EM2 | D1 cathode: **low = LED on**. |
-| PA05 | EN_SLEEP | GPIO out, held in EM2 | AEM10330 SLEEP control. Pulled up (SLEEP on); drive **low** while there is light and before LED or radio bursts. |
-| PA06 | LED1 | LETIMER0.OUT1, EM2 | D2 cathode, low = on. |
-| PB00 | LED2 | PRS async, EM2 | D3 cathode, low = on. |
+| PA03 | LED2 | PRS async, EM2 | D3 cathode: **low = LED on**. |
+| PA04 | LED1 | LETIMER0.OUT1, EM2 | D2 cathode, low = on. |
+| PA05 | LED0 | LETIMER0.OUT0, EM2 | D1 cathode, low = on. |
+| PA06 | EN_SLEEP | GPIO out, held in EM2 | AEM10330 SLEEP control. Pulled up (SLEEP on); drive **low** while there is light and before LED or radio bursts. |
+| PB00 | SNS_EN | GPIO out, EM0 | High = TPS22916B (U7) on, powering the STO switched divider (JP8 A–C, the default). VOUT settles 140–250 µs after. |
 | PB01 | ACC_INT2 | EXTI1, EM4WU3 | ADXL366 INT2, push-pull. The only accel interrupt that can feed PRS/LETIMER in EM2: map that function to INT2. |
 | PB02 | SNS_STO | IADC0, EM2 | STO divider tap (÷2). |
 | PC00 | ACC_INT1 | EXTI0, EM4WU6 | ADXL366 INT1, push-pull. Port C: interrupts in EM2/EM3 only through EM4WU6 (EM4WUEN), and no PRS. |
