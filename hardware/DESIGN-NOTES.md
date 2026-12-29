@@ -227,13 +227,15 @@ Firmware-relevant rules from these notes are collected in
    - Decoupling: 0.1 µF on VS, 0.1 µF on VDDIO, and **0.2 µF (use 0.22 µF) on VREG_OUT**. The last
      one is required. All 0201; VREG_OUT uses a 10 V X5R ±10 % part (≥ 0.198 µF before DC bias).
    - ADC_IN: unconnected or to GND.
-   - **INT1 and INT2 both go to EM4WU-capable pins** on the BG27 QFN32. Use the two that are also on
-     ports A/B, so the same signals can feed PRS/LETIMER in EM2:
-     - **INT1 → PA05 (GPIO.EM4WU0, EXTI 5)**
-     - **INT2 → PB01 (GPIO.EM4WU3, EXTI 1)**
-     - The other QFN32 EM4WU pins, PC00 (EM4WU6) and PC05 (EM4WU7), are on port C. As EM4WU pins
-       they can still interrupt in EM2/EM3 (RM: "All EM4 wake-up pins are also available as
-       interrupts in EM0/1/2/3"), but they can't feed PRS or LETIMER in EM2.
+   - **INT1 and INT2 both go to EM4WU-capable pins** on the BG27 QFN32, one on port B and one on
+     port C (2026-12-29). The ADXL366 can route any of its interrupt sources to either pin, so only
+     one of them needs the port A/B path to PRS/LETIMER in EM2:
+     - **INT1 → PC00 (GPIO.EM4WU6, EXTI 0)**: wakes from EM4, and interrupts in EM2/EM3 as an
+       EM4WU pin (RM: "All EM4 wake-up pins are also available as interrupts in EM0/1/2/3"), but
+       can't feed PRS or LETIMER in EM2.
+     - **INT2 → PB01 (GPIO.EM4WU3, EXTI 1)**: wakes from EM4 and can also feed PRS/LETIMER in EM2.
+       Map the function that drives the LEDs directly (e.g. activity) to INT2.
+     - This frees PA05 (EM4WU0) for EN_SLEEP and lets the SPI move up one pin to PC01–PC04.
      - INT pins are push-pull with bus keepers, so no pull resistors are needed.
      - **Eval board:** test points on INT1, INT2 and the four SPI lines, and a 1.5 MΩ pull-up on CS
        so the part stays deselected while the BG27 pins float (reset, programming). Bus keepers
@@ -361,13 +363,15 @@ Firmware-relevant rules from these notes are collected in
        light, so no periodic ADC sampling is needed.
      - PA01/PA02 SWCLK/SWDIO; PA03 SNS_EN (SWV dropped).
      - PA04, PA06, PB00 LED0–2: LETIMER0.OUT0/OUT1 and a PRS channel, all usable in EM2.
-     - PA05 ACC_INT1 (EXTI5, EM4WU0); PB01 ACC_INT2 (EXTI1, EM4WU3). EXTI0–3 map only to
-       pins 0–3 and EXTI4–7 to pins 4–7, so these don't clash.
+     - PA05 EN_SLEEP (output state held in EM2).
+     - PC00 ACC_INT1 (EXTI0, EM4WU6); PB01 ACC_INT2 (EXTI1, EM4WU3). EXTI0–3 map only to
+       pins 0–3 and EXTI4–7 to pins 4–7; these use EXTI0 and EXTI1, so they don't clash.
      - PB02 SNS_STO: IADC0 (analog bus BEVEN0 → IADC0).
-     - PC00–PC03 SPI on USART0 (EM0/EM1 only; port C keeps the A/B pins free).
-       Order PC00 CS, PC01 CIPO, PC02 COPI, PC03 SCLK matches the ADXL366 pads as placed, so the
-       four tracks don't cross. USART0 can route to any port C pin.
-     - PC04 EN_SLEEP (output state held in EM2); PC05 ST_STO_RDY (EM4WU7, optional EM4 wake).
+     - PC01–PC04 SPI on USART0 (EM0/EM1 only; port C keeps the A/B pins free).
+       Order PC01 CS, PC02 CIPO, PC03 COPI, PC04 SCLK: the same order as before (shifted up one
+       pin for INT1 on PC00), which matches the ADXL366 pads as placed. USART0 can route to any
+       port C pin.
+     - PC05 ST_STO_RDY (EM4WU7, optional EM4 wake).
      - PD00/PD01: LFXO crystal, or slow debug outputs probed at its tabs with the LFXO off (see Clocks).
      - **Earring:** same scheme; LEDs on PA00, PA04, PA06, PB00, PB02 (+ PA03 if SWV is dropped).
 

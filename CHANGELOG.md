@@ -4,6 +4,11 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-29: BG27 pin map: ACC_INT1 PA05 → PC00 (EM4WU6); accel SPI shifted up one pin (CS PC01,
+  CIPO PC02, COPI PC03, SCLK PC04); EN_SLEEP PC04 → PA05. INT2 stays on PB01 and is the one that
+  can feed PRS/LETIMER in EM2. mcu sheet labels and GPIO table, accel sheet note, DESIGN-NOTES and
+  firmware READMEs updated. PCB needs F8 and the MCU–accel tracks rerouted.
+
 - 2026-12-28: Sensing: U7 load switch TPS22917DBVR (SOT-23-6) → TPS22916BYFPR (DSBGA-4, C2150095):
   same leakage and ON threshold, fast turn-on (140–250 µs), output discharge. New `TPS22916`
   symbol and `Texas_DSBGA-4_0.78x0.78mm_Layout2x2_P0.4mm` footprint in the shared library.

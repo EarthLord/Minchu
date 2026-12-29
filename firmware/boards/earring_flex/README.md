@@ -11,7 +11,8 @@ Firmware rules that come from the hardware design. Source and full detail:
 - Drive AEM10330 **EN_SLEEP** from a GPIO (proposed PD00). It is pulled up, so SLEEP is on by
   default, and nothing is harvested in SLEEP: pull it low whenever light is available and before
   LED or radio bursts (item 3).
-- AEM10330 status pins ST_LOAD / ST_STO_RDY go to GPIOs (proposed PC04/PC05); ST_STO_OVDIS to a
+- AEM10330 status pins ST_LOAD / ST_STO_RDY go to GPIOs (proposed PC05 for ST_STO_RDY; PC04 is now
+  SCLK, so ST_LOAD needs another pin); ST_STO_OVDIS to a
   spare port A/B pin. ST_STO is not connected: it swings to VSTO (item 3).
 - Supercap voltage is read on the IADC through a high-value divider (proposed PD01); a second
   divider from the solar cell detects strong light (item 3).
@@ -34,8 +35,9 @@ Firmware rules that come from the hardware design. Source and full detail:
 
 - **Soft-reset on every boot** (write 0x52 to SOFT_RESET). A slowly decaying rail may not meet its
   power-on-reset condition.
-- 4-wire SPI, mode 0, 1–8 MHz, on port C (proposed PC00–PC03).
-- INT1 → PA05 (EM4WU0, EXTI 5); INT2 → PB01 (EM4WU3, EXTI 1). Push-pull, no pull resistors.
+- 4-wire SPI, mode 0, 1–8 MHz, on port C (proposed PC01–PC04, as on the eval board).
+- INT1 → PC00 (EM4WU6, EXTI 0); INT2 → PB01 (EM4WU3, EXTI 1). Push-pull, no pull resistors. Only
+  INT2 can feed PRS/LETIMER in EM2, so map the LED-driving interrupt to INT2.
 
 ## LEDs (item 6)
 
