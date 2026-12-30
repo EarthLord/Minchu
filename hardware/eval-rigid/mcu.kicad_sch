@@ -2690,6 +2690,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "minchu:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "minchu:R"
 			(pin_numbers
 				(hide yes)
@@ -3579,7 +3694,7 @@
 	)
 	(text "IOVDD"
 		(exclude_from_sim no)
-		(at 90.17 53.34 0)
+		(at 88.9 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3680,6 +3795,17 @@
 		)
 		(uuid "9bdbdb33-aac2-4546-9a1c-a0f7d9950691")
 	)
+	(text "DVDD"
+		(exclude_from_sim no)
+		(at 101.6 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "9c946c51-d2da-41f6-baa8-2a4cedaaa201")
+	)
 	(text "VREGVDD"
 		(exclude_from_sim no)
 		(at 44.45 53.34 0)
@@ -3738,6 +3864,12 @@
 		(uuid "4badcd8d-ca91-43a8-bf1e-ab776483d928")
 	)
 	(junction
+		(at 102.87 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "66055ab0-b220-417d-9cc8-c7c38cc428bf")
+	)
+	(junction
 		(at 205.74 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3784,12 +3916,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d95e13af-3e6d-4050-bf4b-40e621be19c4")
-	)
-	(junction
-		(at 101.6 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d9c69d7f-beae-400f-82e5-f3315b777209")
 	)
 	(no_connect
 		(at 68.58 121.92)
@@ -4017,6 +4143,16 @@
 	)
 	(wire
 		(pts
+			(xy 102.87 38.1) (xy 154.94 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5336639b-caf0-42b5-903b-71e2aaf297c2")
+	)
+	(wire
+		(pts
 			(xy 157.48 106.68) (xy 167.64 106.68)
 		)
 		(stroke
@@ -4087,16 +4223,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 38.1) (xy 101.6 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "749f3551-e062-4091-95c5-21d4c58a0be0")
-	)
-	(wire
-		(pts
 			(xy 116.84 101.6) (xy 104.14 101.6)
 		)
 		(stroke
@@ -4117,7 +4243,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 38.1) (xy 154.94 38.1)
+			(xy 91.44 38.1) (xy 102.87 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4267,16 +4393,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 53.34) (xy 111.76 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab1a76c6-ed7d-488f-ad3f-78ac0ff27a5d")
-	)
-	(wire
-		(pts
 			(xy 135.89 73.66) (xy 135.89 71.12)
 		)
 		(stroke
@@ -4304,16 +4420,6 @@
 			(type default)
 		)
 		(uuid "ad7cdff8-bc99-411b-8bf6-de9605309d06")
-	)
-	(wire
-		(pts
-			(xy 91.44 38.1) (xy 101.6 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b62ac8dc-dd36-4dbe-b492-b97831649400")
 	)
 	(wire
 		(pts
@@ -7715,6 +7821,26 @@
 		)
 		(uuid "1f7c684d-485a-4284-a499-015524812ad3")
 	)
+	(label "1V79"
+		(at 132.08 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "30b20410-64dd-4f15-a8b4-c0c47dea5b1a")
+	)
+	(label "PAVDD"
+		(at 165.1 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "331ec602-0103-4b30-a769-f264499e6d16")
+	)
 	(label "RFVDD"
 		(at 143.51 71.12 90)
 		(effects
@@ -7734,6 +7860,16 @@
 			(justify right bottom)
 		)
 		(uuid "3a31ee15-6231-4012-99e6-800fe4b4ebf5")
+	)
+	(label "1V79"
+		(at 135.89 71.12 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3cfdfddf-a140-4b64-8d1f-fd82f19afb43")
 	)
 	(label "PD01"
 		(at 162.56 132.08 0)
@@ -7815,15 +7951,15 @@
 		)
 		(uuid "6a69469a-5c72-4074-aace-6e588a62c630")
 	)
-	(label "DVDD"
-		(at 135.89 71.12 90)
+	(label "RFVDD"
+		(at 143.51 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "a031c3c7-510d-4648-99d8-bb928cf43d00")
+		(uuid "7ea48bfb-27c9-4044-b854-5d9e76dd89f3")
 	)
 	(label "1V79"
 		(at 139.7 71.12 90)
@@ -7894,16 +8030,6 @@
 			(justify left bottom)
 		)
 		(uuid "b78dba4d-deae-4a7a-a54d-7111286b764e")
-	)
-	(label "DVDD"
-		(at 101.6 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bf2c81d2-5461-4df3-80fd-789af5ba1381")
 	)
 	(label "SWDIO"
 		(at 50.8 127 180)
@@ -8288,7 +8414,7 @@
 	)
 	(symbol
 		(lib_id "minchu:GND")
-		(at 111.76 60.96 0)
+		(at 102.87 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8298,7 +8424,7 @@
 		(dnp no)
 		(uuid "12fa489c-bc6c-4c9e-bc6f-aa046fdff592")
 		(property "Reference" "#PWR054"
-			(at 111.76 67.31 0)
+			(at 102.87 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8309,7 +8435,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 111.76 64.77 0)
+			(at 102.87 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8319,7 +8445,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 111.76 60.96 0)
+			(at 102.87 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8330,7 +8456,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 60.96 0)
+			(at 102.87 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8341,7 +8467,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 111.76 60.96 0)
+			(at 102.87 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9086,6 +9212,83 @@
 		)
 	)
 	(symbol
+		(lib_id "minchu:PWR_FLAG")
+		(at 132.08 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3ca7a3f3-550d-435a-a737-3b30aa15524f")
+		(property "Reference" "#FLG05"
+			(at 132.08 59.055 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 132.08 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 132.08 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "749291c7-76f1-42d8-a85e-c00e82c847ee")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
+					(reference "#FLG05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "minchu:GND")
 		(at 69.85 80.01 0)
 		(unit 1)
@@ -9385,6 +9588,83 @@
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
 					(reference "JP9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "minchu:PWR_FLAG")
+		(at 165.1 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4d516e0e-699c-4a11-a1c7-ebefa639bbea")
+		(property "Reference" "#FLG07"
+			(at 165.1 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 165.1 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 165.1 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 165.1 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "930a54ea-d65f-4c40-88f7-008ad6977b9d")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
+					(reference "#FLG07")
 					(unit 1)
 				)
 			)
@@ -9945,7 +10225,7 @@
 	)
 	(symbol
 		(lib_id "minchu:C")
-		(at 111.76 57.15 0)
+		(at 102.87 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9955,7 +10235,7 @@
 		(dnp no)
 		(uuid "655a88f8-a79a-418b-b404-f10b75179769")
 		(property "Reference" "C36"
-			(at 114.3 55.88 0)
+			(at 105.41 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9966,7 +10246,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 114.3 58.42 0)
+			(at 105.41 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9977,7 +10257,7 @@
 			)
 		)
 		(property "Footprint" "minchu:C_0201_0603Metric"
-			(at 111.76 57.15 0)
+			(at 102.87 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9988,7 +10268,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 57.15 0)
+			(at 102.87 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9999,7 +10279,7 @@
 			)
 		)
 		(property "Description" "100nF 16V X5R ±10% 0201 MLCC"
-			(at 111.76 57.15 0)
+			(at 102.87 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10010,7 +10290,7 @@
 			)
 		)
 		(property "Function" "DVDD"
-			(at 111.76 57.15 0)
+			(at 102.87 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10021,7 +10301,7 @@
 			)
 		)
 		(property "JLC_PN" "C307380"
-			(at 111.76 57.15 0)
+			(at 102.87 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10032,7 +10312,7 @@
 			)
 		)
 		(property "PN" "CL03A104KO3NNNC"
-			(at 111.76 57.15 0)
+			(at 102.87 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10206,6 +10486,83 @@
 			(project "Minchu-eval"
 				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
 					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "minchu:PWR_FLAG")
+		(at 143.51 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7b77b910-854d-4c53-9f34-a311561d6038")
+		(property "Reference" "#FLG06"
+			(at 143.51 59.055 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 143.51 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 143.51 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "10cef317-8f22-43da-ab72-128726b15d16")
+		)
+		(instances
+			(project "Minchu-eval"
+				(path "/0458bebc-0d15-4ded-b04f-380d9f79f2ce/99f2d184-5201-4301-99e8-d6e2eb7dab5c/89c4a836-4922-4819-9a76-34d9c6838879"
+					(reference "#FLG06")
 					(unit 1)
 				)
 			)

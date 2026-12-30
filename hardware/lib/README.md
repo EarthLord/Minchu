@@ -65,6 +65,9 @@ model is in `3D_models/`.
 Symbols `SolderJumper_2_Bridged` and `SolderJumper_2_Open` are KiCad's Jumper-library symbols, redrawn
 with the same line style as `SolderJumper_3_Open`.
 
+Symbol `PWR_FLAG` is KiCad's power-library symbol, unchanged; it marks rails fed through jumpers,
+ferrites or connectors as driven, for ERC.
+
 Symbol `SolderJumper_3_Bridged12` is KiCad's Jumper-library symbol, unchanged: pins 1 (A) and 2 (C)
 are drawn bridged, matching the bridged footprint.
 

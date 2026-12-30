@@ -165,7 +165,9 @@ Firmware-relevant rules from these notes are collected in
        disables sleep for programming and bench tests.
    - External parts:
      - LDCDC 10 µH (≥ 1 A peak, ≥ 10 MHz SRF, low DCR).
-     - CSRC 22 µF (≥ 13 µF after derating).
+     - CSRC 22 µF (≥ 13 µF after derating): C9 is a 10 V part (Murata GRM188R61A226ME15D, as in
+       e-peas's reference BOM), since SRC reaches 3.3 V on the Qwiic supply and a 6.3 V 0603 part
+       can derate below 13 µF there.
      - CINT 10 µF (≥ 5 µF).
      - CLOAD 47 µF (≥ 13 µF).
      - Layout: short LIN/LOUT with no ground pour under the inductor, and caps tight to the pins.

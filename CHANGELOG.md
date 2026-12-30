@@ -4,6 +4,11 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-30: Schematic review against the azonenberg schematic checklist. PWR_FLAG symbols added
+  (GND, QWIIC_3V3, SRC, STO, and the mcu, RFVDD, PAVDD, accel and boost 1V79 nets after their
+  jumpers and ferrites) to clear ERC "power input not driven" errors; `PWR_FLAG` added to the shared
+  library. C9 (CSRC) changed to a 10 V 22 µF 0603 (GRM188R61A226ME15D, C84419) for DC-bias margin.
+
 - 2026-12-29: BG27 pin map reworked for the placement: LED0 PA04 → PA05, LED1 PA06 → PA04,
   LED2 PB00 → PA03, EN_SLEEP PA05 → PA06, SNS_EN PA03 → PB00 (SNS_SRC stays on PA00, with its
   divider moved under J2). The LEDs fan straight up from the top row in D1–D3 order; PB00–PB02,
