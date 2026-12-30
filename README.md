@@ -75,7 +75,8 @@ flowchart TB
 | [`hardware/`](hardware/) | KiCad projects: `earring-flex` (the earring itself), `eval-rigid` (bench/eval board), shared `lib/` |
 | [`firmware/`](firmware/) | EFR32BG27 firmware: board support, shared libraries, the earring app and test apps |
 | [`mechanical/`](mechanical/) | Enclosure, ear hook, assembly fixtures (anything that isn't a PCB) |
-| [`tools/`](tools/) | PC/phone-side tools: power logger, analysis scripts, configuration app |
+| [`web/`](web/) | Web app that sets the glitter patterns over BLE, published at `earthlord.github.io/minchu` |
+| [`tools/`](tools/) | PC-side tools: fab outputs, power logger, analysis scripts |
 | [`validation/`](validation/) | Bench tests: plans, raw data, analysis and reports |
 
 ## How this project is documented

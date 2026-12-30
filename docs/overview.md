@@ -41,4 +41,5 @@ right above the solar cell.
 | Understand why each part was chosen | [decisions/](decisions/) |
 | See the energy maths | [power-budget.md](power-budget.md) |
 | See the detailed circuit choices for both boards | [../hardware/DESIGN-NOTES.md](../hardware/DESIGN-NOTES.md) |
+| See how the phone talks to the earring | [ble-protocol.md](ble-protocol.md) |
 | Find datasheets | [references.md](references.md) |

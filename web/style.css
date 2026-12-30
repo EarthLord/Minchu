@@ -1,0 +1,20 @@
+/* Ink and yellow are the logo's colours (assets/logo/README.md). */
+:root { --ink: #161a1d; --panel: #22282c; --text: #f2f2ee; --dim: #a9b1b6; --yellow: #ffc629; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0 auto; max-width: 34rem; padding: 1.5rem 1.25rem 3rem;
+  background: var(--ink); color: var(--text); font: 1.0625rem/1.5 system-ui, sans-serif;
+}
+h1 { margin: 0; font-size: 1.75rem; line-height: 1.2; }
+.brand { width: 5rem; height: 5rem; display: block; margin: 1rem 0; }
+.panel { background: var(--panel); border-radius: 0.75rem; padding: 1rem; margin: 1.5rem 0; overflow-wrap: anywhere; }
+.panel p { margin: 0; }
+.panel p + p { margin-top: 0.5rem; }
+.button {
+  display: inline-block; min-height: 3rem; padding: 0.7rem 1.25rem; border: 0; border-radius: 0.75rem;
+  background: var(--yellow); color: var(--ink); font: inherit; font-weight: 600; text-decoration: none;
+}
+.panel .button { margin-top: 1rem; }
+.button:disabled { opacity: 0.45; }
+.dim a { color: var(--dim); }

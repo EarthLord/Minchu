@@ -9,6 +9,14 @@ Board revisions and firmware releases in one timeline. Newest first.
   jumpers and ferrites) to clear ERC "power input not driven" errors; `PWR_FLAG` added to the shared
   library. C9 (CSRC) changed to a 10 V 22 µF 0603 (GRM188R61A226ME15D, C84419) for DC-bias margin.
 
+- 2026-12-30: BLE advertising defined in `docs/ble-protocol.md`: service UUID, name with a two-digit ID,
+  318.75 ms interval, on whenever the light is strong. Not tested on hardware. The web app's scan now lists only devices
+  advertising that UUID.
+
+- 2026-12-30: Web app started in `web/` (was planned as `tools/web-config/`), published to GitHub Pages
+  by `.github/workflows/pages.yml`: it says whether the browser can use Bluetooth, and scans for devices.
+  `docs/ble-protocol.md` added as the place for the protocol.
+
 - 2026-12-29: BG27 pin map reworked for the placement: LED0 PA04 → PA05, LED1 PA06 → PA04,
   LED2 PB00 → PA03, EN_SLEEP PA05 → PA06, SNS_EN PA03 → PB00 (SNS_SRC stays on PA00, with its
   divider moved under J2). The LEDs fan straight up from the top row in D1–D3 order; PB00–PB02,

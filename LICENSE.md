@@ -5,7 +5,7 @@ Minchu uses three licences, one for each kind of material. Full texts are in [`L
 | Material | Licence | SPDX identifier |
 |---|---|---|
 | Hardware: everything in `hardware/` and `mechanical/` (schematics, PCB layouts, libraries, 3D/CAD files, fabrication outputs) | CERN Open Hardware Licence v2, Weakly Reciprocal | `CERN-OHL-W-2.0` |
-| Code: everything in `firmware/` and `tools/`, and scripts in `validation/` | BSD 3-Clause | `BSD-3-Clause` |
+| Code: everything in `firmware/`, `web/` and `tools/`, and scripts in `validation/` | BSD 3-Clause | `BSD-3-Clause` |
 | Documentation: `docs/`, README files, and test plans, reports and data in `validation/` | Creative Commons Attribution-ShareAlike 4.0 International | `CC-BY-SA-4.0` |
 
 Where a file carries its own SPDX header, that header applies.
