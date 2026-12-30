@@ -10,7 +10,7 @@ and `web/ble.js` both follow this page, so change it first.
 | Point | Consequence |
 |---|---|
 | BLE is on only while the solar cell harvests strongly, e.g. under a phone torch | A connection can drop at any time when the torch moves |
-| In strong light only BLE runs, no glitter. Assumes low-duty glitter can't be seen in that light (to be verified) | A new pattern shows on the earring only after the light is taken away |
+| In strong light only BLE runs, no glitter. Assumes low-duty glitter can't be seen in that light (to be verified in [T001](../validation/T001-light-detection/plan.md)) | A new pattern shows on the earring only after the light is taken away |
 | The earring reports supercap charge and accepts glitter settings | Needs at least one readable and one writable characteristic |
 
 ## Advertisement contents
@@ -75,7 +75,7 @@ sunlight, but the user can't tell why the earring has disappeared from the phone
 - Light and supercap thresholds for starting and stopping, from eval board measurements. Stop below the
   start level, so head movement or a shaky torch doesn't switch advertising on and off
 - Whether the solar cell's voltage (SRC) is a good enough measure of light to switch between glitter
-  and BLE
+  and BLE: [T001](../validation/T001-light-detection/plan.md)
 - Characteristic UUIDs
 - Format, units and limits of each setting
 - Protocol version, so an old app and new firmware can recognise each other

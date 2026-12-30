@@ -20,4 +20,4 @@ For very large captures, consider Git LFS.
 
 | Test | What | Board / rev | Firmware | Result | Feeds |
 |---|---|---|---|---|---|
-| (none yet) | | | | | |
+| [T001](T001-light-detection/plan.md) | Telling strong light from the solar cell's voltage | eval-rigid, first build | not written | Planned | Light threshold, [ble-protocol.md](../docs/ble-protocol.md) |

@@ -10,8 +10,9 @@ Board revisions and firmware releases in one timeline. Newest first.
   library. C9 (CSRC) changed to a 10 V 22 µF 0603 (GRM188R61A226ME15D, C84419) for DC-bias margin.
 
 - 2026-12-30: BLE advertising defined in `docs/ble-protocol.md`: service UUID, name with a two-digit ID,
-  318.75 ms interval, on whenever the light is strong. Not tested on hardware. The web app's scan now lists only devices
-  advertising that UUID.
+  318.75 ms interval, on whenever the light is strong, with no glitter then. Not tested on hardware.
+  The web app's scan now lists only devices advertising that UUID. Test plan T001 added for detecting
+  strong light from the solar cell's voltage.
 
 - 2026-12-30: Web app started in `web/` (was planned as `tools/web-config/`), published to GitHub Pages
   by `.github/workflows/pages.yml`: it says whether the browser can use Bluetooth, and scans for devices.
