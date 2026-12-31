@@ -4,10 +4,11 @@ Sets the earring's glitter patterns from a phone, over Web Bluetooth. The logo's
 
 | File | Purpose |
 |---|---|
-| `index.html`, `app.js` | The app, at `earthlord.github.io/minchu`. For now: says whether this browser can use Bluetooth and what to do if not, and scans for Minchus |
+| `index.html`, `app.js` | The app, at `earthlord.github.io/minchu`. For now: says whether this browser can use Bluetooth and what to do if not, turns on the torch, and scans for Minchus |
 | `platform.js` | Names the OS and browser, for the advice text |
 | `ble.js` | All Web Bluetooth calls. Protocol: [docs/ble-protocol.md](../docs/ble-protocol.md) |
-| `https.js` | Moves visitors from HTTP to HTTPS, which Bluetooth needs |
+| `torch.js` | Turns the phone's torch on and off, through the camera |
+| `https.js` | Moves visitors from HTTP to HTTPS, which Bluetooth and the camera need |
 | `icon.svg` | Copy of `assets/logo/minchu-mark-color-on-dark.svg`: only this folder is published |
 
 ## Browsers
@@ -23,7 +24,7 @@ Sets the earring's glitter patterns from a phone, over Web Bluetooth. The logo's
 | Where | How |
 |---|---|
 | On this computer | `python3 -m http.server -d web`, then open `http://localhost:8000` |
-| On a phone | Use the published site. A phone opening the computer's IP address gets no Bluetooth, because that isn't HTTPS |
+| On a phone | Use the published site. A phone opening the computer's IP address gets no Bluetooth or torch, because that isn't HTTPS |
 
 ## Publish
 

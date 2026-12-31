@@ -4,6 +4,9 @@ Board revisions and firmware releases in one timeline. Newest first.
 
 ## Unreleased
 
+- 2026-12-31: Web app: button to turn the phone's torch on and off, with its status. Shown on phones whose
+  browser can use Bluetooth.
+
 - 2026-12-30: Schematic review against the azonenberg schematic checklist. PWR_FLAG symbols added
   (GND, QWIIC_3V3, SRC, STO, and the mcu, RFVDD, PAVDD, accel and boost 1V79 nets after their
   jumpers and ferrites) to clear ERC "power input not driven" errors; `PWR_FLAG` added to the shared
